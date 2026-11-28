@@ -67,7 +67,7 @@ td.a{font-weight:500}
   <label>Öncelik<select id="pri"><option value="">Tümü</option><option value="Y">Yüksek</option><option value="O">Orta</option><option value="D">Düşük</option></select></label>
  </div>
  <div class="row2">
-  <span class="quick" id="quick"><button data-r="1">Bugün</button> <button data-r="7">Son 7 gün</button> <button data-r="30">Son 30 gün</button> <button data-r="0" aria-pressed="true">Tümü</button></span>
+  <span class="quick" id="quick"><button data-r="1">Bugün</button> <button data-r="7" aria-pressed="true">Son 7 gün</button> <button data-r="30">Son 30 gün</button> <button data-r="0">Tümü</button></span>
   <button id="reset">Filtreleri temizle</button>
   <button id="copy" class="pri">Tabloyu kopyala (Excel)</button>
   <span class="count" id="count"></span>
@@ -117,17 +117,19 @@ function status(){
 function merge(list){const m=new Map(all.map(x=>[x.id||x.url,x]));for(const x of list)if(x&&x.title&&x.d)m.set(x.id||x.url,x);all=[...m.values()].sort((a,b)=>b.d.localeCompare(a.d)||rank(a.pri)-rank(b.pri))}
 function setQuick(r){for(const b of document.querySelectorAll("#quick button"))b.setAttribute("aria-pressed",b.dataset.r===String(r));}
 function iso(d){return d.toISOString().slice(0,10)}
-document.getElementById("quick").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;const r=+b.dataset.r;
+function applyQuick(r){
   if(r===0){$("from").value="";$("to").value=""}else{const end=new Date(new Intl.DateTimeFormat("en-CA",{timeZone:"Europe/Istanbul"}).format(new Date())+"T00:00:00Z");const st=new Date(end);st.setUTCDate(st.getUTCDate()-(r-1));$("from").value=iso(st);$("to").value=iso(end)}
-  setQuick(r);table()});
+  setQuick(r)}
+document.getElementById("quick").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;applyQuick(+b.dataset.r);table()});
 for(const id of ["q","topic","pri"])$(id).addEventListener("input",table);
 for(const id of ["from","to"])$(id).addEventListener("input",()=>{setQuick(-1);table()});
-$("reset").addEventListener("click",()=>{$("q").value="";$("from").value="";$("to").value="";$("topic").value="";$("pri").value="";setQuick(0);table()});
+$("reset").addEventListener("click",()=>{$("q").value="";$("from").value="";$("to").value="";$("topic").value="";$("pri").value="";applyQuick(7);table()});
 $("copy").addEventListener("click",async()=>{
   const clean=s=>String(s??"").replace(/[\t\n\r]+/g," ");
   const rows=[["Tarih","Konu","Öncelik","Kaynak","Başlık","Özet","Stratejik çıkarım","TK'ya etkisi","Aksiyon","Link"]].concat(filtered().map(x=>[fmt(x.d),x.topic,PRI[x.pri]||"",x.src,x.title,x.sum,x.strat,x.tk,x.act,x.url]));
   try{await navigator.clipboard.writeText(rows.map(r=>r.map(clean).join("\t")).join("\n"));$("copy").textContent="Kopyalandı — Excel'e yapıştırın"}catch(_){$("copy").textContent="Kopyalanamadı"}
   setTimeout(()=>$("copy").textContent="Tabloyu kopyala (Excel)",2500)});
+applyQuick(7);
 table();
 (async()=>{
   try{const r=await fetch("news.json?t="+Date.now(),{cache:"no-store"});if(!r.ok)throw 0;const j=await r.json();meta={lastRun:j.lastRun};merge(j.items||[])}
