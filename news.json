@@ -1,6 +1,6 @@
 {
  "lastRun": "2026-11-30T12:21:23Z",
- "note": "19 yeni haber eklendi · arşivde toplam 207",
+ "note": "28 yeni haber eklendi · arşivde toplam 216",
  "items": [
   {
    "id": "2026-11-30-air-astana-tokyo-launch",
@@ -339,6 +339,54 @@
    "added": "2026-11-29T09:18:32Z"
   },
   {
+   "id": "2026-11-29-china-southern-can-add-nonstop",
+   "d": "2026-11-29",
+   "src": "AeroRoutes",
+   "srcType": "Medya",
+   "topic": "Yeni Hatlar",
+   "pri": "O",
+   "impact": "-",
+   "url": "https://www.aeroroutes.com/eng/261129-cz1q27add",
+   "title": "China Southern, Guangzhou–Addis Ababa direkt seferlerini 27 Ocak 2027'de başlatıyor",
+   "sum": "China Southern, mevcut haftada 2 seferlik Guangzhou–Changsha–Addis Ababa hizmetine ek olarak 27 Ocak 2027'den itibaren haftada 2 direkt Guangzhou–Addis Ababa seferi ekliyor. Hatta Boeing 787-9 kullanılacak.",
+   "strat": "Çin–Afrika trafiğinde Ethiopian'ın ADD merkezine Çinli taşıyıcıdan ek direkt kapasite geliyor; Star Alliance içi Çin–Afrika koridoru güçleniyor.",
+   "tk": "Güney Çin–Doğu/Batı Afrika O&D'lerinde TK'nın IST üzerinden taşıdığı trafik, ADD aktarmalı ve direkt alternatiflerle daha fazla rekabetle karşılaşır.",
+   "act": "CAN/SZX çıkışlı Afrika trafiğinde TK pazar payının ve getirisinin izlenmesi; Air China codeshare'i ile Çin–Afrika bağlantı ürününün güçlendirilmesinin değerlendirilmesi.",
+   "added": "2026-11-30T04:23:37Z"
+  },
+  {
+   "id": "2026-11-29-iran-turkey-flights-normal",
+   "d": "2026-11-29",
+   "src": "Gulf News",
+   "srcType": "Medya",
+   "topic": "Regülasyon & Hava Sahası",
+   "pri": "Y",
+   "impact": "±",
+   "url": "https://gulfnews.com/world/mena/uae-residents-updates-us-iran-tensions-pakistan-deploys-troops-to-saudi-arabia-and-flight-cancellations-1.500764862",
+   "title": "İran: Türkiye seferleri normal; 10'dan fazla İran havayolu İstanbul, Ankara ve Van'a uçuyor",
+   "sum": "İran Sivil Havacılık Örgütü, Türkiye'ye uçuşların askıya alınmadan normal sürdüğünü, 10'dan fazla İranlı havayolunun İstanbul, Ankara ve Van'a direkt sefer yaptığını açıkladı. Aynı güncellemede Etihad, flydubai, IndiGo ve Akasa'nın Suudi kısıtlamaları sürüyor.",
+   "strat": "Bölgesel savaş ortamında Türkiye, İran için başlıca açık hava kapısı konumunda; İranlı taşıyıcıların Türkiye'ye yoğunlaşması sürüyor.",
+   "tk": "İran–Türkiye pazarında İranlı taşıyıcıların yoğun direkt kapasitesi TK ve AJet'in ücretlerini baskılarken, İran çıkışlı Avrupa/Kuzey Amerika aktarma trafiğinde IST merkezi kilit konumda.",
+   "act": "İran–Türkiye O&D'lerinde İranlı taşıyıcıların frekans ve ücret seviyelerinin takibi; İran çıkışlı aktarma trafiği için TK/AJet kapasite ve fiyat stratejisinin güvenlik koşullarıyla birlikte gözden geçirilmesi.",
+   "added": "2026-11-30T04:23:37Z"
+  },
+  {
+   "id": "2026-11-29-tata-sons-air-india-equity",
+   "d": "2026-11-29",
+   "src": "Nation Press (IANS)",
+   "srcType": "Medya",
+   "topic": "Finansal Sonuçlar",
+   "pri": "D",
+   "impact": "±",
+   "url": "https://www.nationpress.com/business/tata-sons-board-weighs-ipo-chandrasekaran-term",
+   "title": "Tata Sons yönetim kurulu 30 Kasım'da Air India'ya ek sermaye konusunu görüşecek",
+   "sum": "Tata Sons yönetim kurulunun 30 Kasım toplantısında Air India, Tejas Networks ve Agratas'a ek özkaynak aktarımını değerlendirmesi bekleniyor. Tutar ve koşullar açıklanmadı; toplantıda halka arz yol haritası da gündemde.",
+   "strat": "Air India'nın 2026'daki ağır zararları sonrası hissedar desteği, yeniden yapılanma ve filo programının sürdürülebilirliği için belirleyici.",
+   "tk": "Air India'nın finansal olarak güçlenmesi Hindistan–Avrupa/Kuzey Amerika direkt kapasitesinin korunmasını sağlar; aksi durumda kapasite kesintileri Hindistan çıkışlı TK aktarma trafiği için fırsat yaratır.",
+   "act": "Tata Sons kararının ve Air India'nın olası hat/kapasite kararlarının izlenmesi; Hindistan–Avrupa ve Hindistan–Kuzey Amerika trafiğinde TK senaryolarının güncellenmesi.",
+   "added": "2026-11-30T04:23:37Z"
+  },
+  {
    "id": "2026-11-28-iran-war-fuel-hedging",
    "d": "2026-11-28",
    "src": "Al Jazeera",
@@ -449,6 +497,38 @@
    "tk": "Türk havalimanlarında İran uçuşlarına verilen yer hizmetleri kapasitesi azalıyor; THY'nin iştirakleri (TGS, Havaş vb.) ve tedarikçileri için yaptırım uyum incelemesi önem kazanıyor.",
    "act": "THY ve iştiraklerinin İran bağlantılı hizmet sözleşmelerinin yaptırım uyumu açısından taranması; olası operasyonel boşlukların istasyon bazında belirlenmesi.",
    "added": "2026-11-30T12:21:23Z"
+  },
+  {
+   "id": "2026-11-28-dlr-november-flights-tk",
+   "d": "2026-11-28",
+   "src": "Anadolu Ajansı",
+   "srcType": "Medya",
+   "topic": "Utilizasyon & Kapasite",
+   "pri": "Y",
+   "impact": "±",
+   "url": "https://www.aa.com.tr/tr/ekonomi/kuresel-havacilikta-jeopolitik-gelismeler-ve-rekabet-rotayi-degistiriyor/4141191",
+   "title": "DLR: Kasımda THY Avrupa'da 3., dünyada 13.; İstanbul Havalimanı Avrupa'nın en yoğunu",
+   "sum": "DLR Global Aviation Monitor'a göre Kasımda planlanan küresel sefer sayısı yaklaşık 3 milyon (-%0,2), Orta Doğu'da -%13,7. THY 31.072 seferle dünyada 13., Avrupa çıkışlı 25.585 seferle Ryanair ve easyJet'in ardından 3. (-%8,1); Pegasus +%7,2, AJet +%4,8. İstanbul Havalimanı 19.112 seferle Avrupa'da 1., dünyada 10.; Sabiha Gökçen Avrupa'da 9.",
+   "strat": "Orta Doğu'daki savaş Körfez merkezli ve Avrupa ağ taşıyıcılarının kapasitesini düşürürken Türkiye'nin iki merkezi Avrupa sıralamasında güçleniyor.",
+   "tk": "THY'nin Avrupa çıkışlı sefer sayısındaki %8,1'lik düşüş Lufthansa (-%16,9) ve Air France'tan (-%9) daha sınırlı; IST'in Avrupa'nın en yoğun havalimanı olması aktarma merkezi konumunu pekiştiriyor.",
+   "act": "THY sefer düşüşünün bölge/hat bazında kaynaklarının (Orta Doğu kısıtları, kış tarifesi kesintileri) ayrıştırılması; rakiplerin kapasite çekildiği pazarlarda geri dönüş için hazırlık planının yapılması.",
+   "added": "2026-11-30T04:23:37Z"
+  },
+  {
+   "id": "2026-11-28-dca-american-wing-clip",
+   "d": "2026-11-28",
+   "src": "The Peninsula (Washington Post)",
+   "srcType": "Medya",
+   "topic": "Regülasyon & Hava Sahası",
+   "pri": "D",
+   "impact": "±",
+   "url": "https://thepeninsulaqatar.com/article/28/11/2026/two-planes-clip-wings-at-reagan-national-airport",
+   "title": "Reagan National'da iki American Airlines uçağı taksi sırasında kanat sürttü",
+   "sum": "27 Kasım akşamı Washington Reagan National Havalimanı'nda Dallas'a kalkmak üzere taksi yapan bir American Airlines uçağı, Chicago'ya gidecek diğer bir American uçağının kanadına sürttü. Yaralanan olmadı; FAA soruşturma başlattı.",
+   "strat": "ABD'de son haftalarda art arda yaşanan yer olayları ve sistem arızaları FAA'nın ATC ve altyapı modernizasyonu talebini güçlendiriyor.",
+   "tk": "Doğrudan etkisi sınırlı; ancak ABD havalimanlarında yer operasyonu güvenliği ve ATC kısıtları TK'nın ABD gateway'lerinde gecikme riskini artırabilir.",
+   "act": "ABD istasyonlarında yer hizmetleri kuruluşlarıyla taksi ve apron güvenliği prosedürlerinin gözden geçirilmesi; FAA kararlarının operasyonel etkilerinin izlenmesi.",
+   "added": "2026-11-30T04:23:37Z"
   },
   {
    "id": "2026-11-27-tk-nw27-tokyo-aircraft",
@@ -931,6 +1011,22 @@
    "added": "2026-11-30T12:21:23Z"
   },
   {
+   "id": "2026-11-27-turkiye-kore-ucus-haklari",
+   "d": "2026-11-27",
+   "src": "SHGM (Alomaliye)",
+   "srcType": "Kurum",
+   "topic": "Regülasyon & Hava Sahası",
+   "pri": "Y",
+   "impact": "+",
+   "url": "https://www.alomaliye.com/2026/11/27/seul-hattinda-sefer-sayisi-18e-yukseldi/",
+   "title": "Türkiye–Güney Kore uçuş hakları artırıldı: yolcuda haftada 18, kargoda 4 frekans",
+   "sum": "25-26 Kasım'da İstanbul'da yapılan görüşmelerde imzalanan mutabakatla Seul'e mevcut 11 haftalık yolcu frekansına ek olarak her iki tarafın havayollarına Güney Kore noktaları için haftada 7 yeni yolcu frekansı verildi; toplam 18'e çıktı. Kargo frekansları 2'den 4'e yükseldi ve Kore'nin bölgesel havalimanlarına direkt sefer planlamanın yolu açıldı.",
+   "strat": "Kore–Türkiye trafiğinde ikili hak darboğazı genişliyor; bölgesel havalimanlarının açılması Busan gibi ikinci noktalara direkt seferleri mümkün kılıyor.",
+   "tk": "TK için ICN frekans artışı ve PUS gibi ikinci noktalara açılım fırsatı; Turkish Cargo için Kore'ye ek kargo frekansı imkânı. Korean Air'in de ek frekansla İstanbul'da kapasite artırma olasılığı var.",
+   "act": "Ek 7 yolcu ve 2 kargo frekansının ICN ve PUS arasında dağılımına yönelik talep, slot ve uçak (A350/787) senaryolarının hazırlanması; Turkish Cargo ile Kore kargo talebinin birlikte değerlendirilmesi.",
+   "added": "2026-11-30T04:23:37Z"
+  },
+  {
    "id": "2026-11-26-riyadh-air-network-return",
    "d": "2026-11-26",
    "src": "AeroRoutes",
@@ -1347,6 +1443,38 @@
    "added": "2026-11-29T09:18:32Z"
   },
   {
+   "id": "2026-11-26-dubai-airports-foreign-carriers",
+   "d": "2026-11-26",
+   "src": "Khaleej Times",
+   "srcType": "Medya",
+   "topic": "Utilizasyon & Kapasite",
+   "pri": "Y",
+   "impact": "-",
+   "url": "https://www.khaleejtimes.com/business/several-foreign-carriers-weeks-away-from-resuming-operations-says-dubai-airports-ceo",
+   "title": "Dubai Airports CEO'su: Yabancı havayollarının çoğu 2027 başına kadar DXB'ye dönecek",
+   "sum": "Paul Griffiths, birçok yabancı havayolunun DXB'ye dönüş kararından 'haftalar' uzak olduğunu söyledi. DXB 2026'nın ilk 9 ayında 50,4 milyon yolcu taşıdı (-%28,1); Eylül koltuk kapasitesi 8,3 milyonla geçen yılın yaklaşık beşte dördü. 2026 için 71 milyon, 2027 için 100 milyon yolcu bekleniyor; United askıyı gelecek yıla uzattı.",
+   "strat": "Dubai, 'hokey sopası' toparlanma beklentisiyle kapasiteyi korudu; yabancı taşıyıcıların dönüşü Emirates/flydubai aktarma ağını yeniden güçlendirecek.",
+   "tk": "Körfez kesintisi döneminde TK'nın IST üzerinden kazandığı Avrupa–Asya/Afrika aktarma trafiği, DXB'nin 2027'de 100 milyon yolcu hedefine dönmesiyle yeniden rekabete açılır.",
+   "act": "Körfez krizinde TK'ya kayan O&D'lerin listelenmesi ve bu trafiği korumak için 2027 yaz tarifesine yönelik fiyat, ürün ve sadakat (Miles&Smiles) önlemlerinin planlanması.",
+   "added": "2026-11-30T04:23:37Z"
+  },
+  {
+   "id": "2026-11-26-emirates-hiring-continues",
+   "d": "2026-11-26",
+   "src": "Khaleej Times",
+   "srcType": "Medya",
+   "topic": "Utilizasyon & Kapasite",
+   "pri": "D",
+   "impact": "-",
+   "url": "https://www.khaleejtimes.com/business/aviation/emirates-jobs-uae-dubai-airline-hiring-cabin-crew-pilots-2026",
+   "title": "Emirates işe alımı durdurmadı: kabin ekibi ve direkt kaptan dahil 100'ü aşkın ilan",
+   "sum": "Emirates, kariyer sitesinde kabin ekibi ve 'direct entry captain' dahil 100'den fazla pozisyon yayımladı. Yetkili Adnan Kazim, bölgesel gerilime rağmen işten çıkarma yapılmadığını ve büyümenin sürdüğünü vurguladı; BAE'nin 2033'e kadar yaklaşık 22 bin pilot ve ekip ihtiyacı olduğu belirtiliyor.",
+   "strat": "Emirates, toparlanma dönemine ekip kapasitesiyle hazır girmeyi hedefliyor; pilot pazarında rekabet sürecek.",
+   "tk": "Emirates'in yüksek ücret paketleriyle (direkt kaptan için yıllık 1,185 milyon AED'ye kadar) pilot ve kabin ekibi talebi, TK'nın deneyimli personel tutma maliyetini artırabilir.",
+   "act": "TK pilot ve kabin ekibi ayrılma oranlarının Körfez taşıyıcılarının işe alım dönemleriyle birlikte izlenmesi; ücret ve yan hak karşılaştırmasının güncellenmesi.",
+   "added": "2026-11-30T04:23:37Z"
+  },
+  {
    "id": "2026-11-25-air-transat-tk-codeshare-beirut-colombo",
    "d": "2026-11-25",
    "src": "Open Jaw / AeroRoutes",
@@ -1729,6 +1857,22 @@
    "tk": "TK'ya doğrudan etkisi yok; ABD iç pazar bilgisi.",
    "act": "Doğrudan aksiyon gerekmemesi.",
    "added": "2026-11-29T09:18:32Z"
+  },
+  {
+   "id": "2026-11-24-tk-codeshare-mh-latam-tg-kr",
+   "d": "2026-11-24",
+   "src": "AeroRoutes",
+   "srcType": "Medya",
+   "topic": "Anlaşmalar & Ortaklık",
+   "pri": "O",
+   "impact": "+",
+   "url": "https://www.aeroroutes.com/eng/261124-tkcodeshare",
+   "title": "Malaysia Airlines, THAI, LATAM ve Air Cambodia TK codeshare'ini genişletti",
+   "sum": "NW26'da kademeli olarak Malaysia Airlines kodu TK'nın İstanbul–Bordo, Bremen, Katanya, Marsilya, Porto ve Toulouse seferlerine; THAI kodu İstanbul–Belgrad, Ljubljana ve Paris CDG'ye; LATAM kodu İstanbul–Roma'ya; Air Cambodia kodu İstanbul–Paris CDG'ye ekleniyor. Air China ve Sichuan Airlines da Kasım başında TK codeshare'ini genişletmişti.",
+   "strat": "Ortaklar, TK'nın IST merkezini Asya ve Latin Amerika'dan Avrupa'nın ikincil noktalarına açılan kapı olarak kullanıyor; codeshare ağı Avrupa iç uzantı hatlarında yoğunlaşıyor.",
+   "tk": "KUL, BKK, PNH ve Güney Amerika çıkışlı trafikte IST üzerinden Avrupa ikincil noktalarına ek satış kanalı; düşük yoğunluklu Avrupa hatlarında doluluk ve getiriye olumlu katkı.",
+   "act": "Yeni codeshare segmentlerinde ortak satışların O&D bazında izlenmesi; prorate anlaşmalarının ve bağlantı sürelerinin (MCT) optimize edilmesi.",
+   "added": "2026-11-30T04:23:37Z"
   },
   {
    "id": "2026-11-23-saudi-flight-cancellations-status",
