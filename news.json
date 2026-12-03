@@ -64,7 +64,8 @@
    "strat": "Schiphol hareket tavanının ardından Hollanda'da ikincil havalimanlarının geleceği belirsizleşiyor; bu, Hollanda pazarında toplam kapasite arzını daraltma riski taşıyor.",
    "tk": "THY'nin Amsterdam ve Rotterdam bağlantılı Hollanda pazarında (Hollanda–Türkiye etnik ve turistik trafik) slot/kapasite ortamı daha kısıtlı hale gelebilir.",
    "act": "Hollanda'daki havalimanı kapasite tartışmalarının ve Rotterdam'a ilişkin karar sürecinin izlenmesi; Hollanda pazarındaki slot pozisyonunun korunmasına yönelik planlamanın gözden geçirilmesi.",
-   "added": "2026-12-03T12:18:01Z"
+   "added": "2026-12-03T12:18:01Z",
+   "hidden": true
   },
   {
    "id": "2026-12-03-italya-genel-grev-4-aralik",
@@ -128,7 +129,8 @@
    "strat": "Porter'ın Pearson'daki büyümesi Toronto'da Air Canada'ya karşı ikinci bir ağ taşıyıcısının güçlendiğini gösteriyor.",
    "tk": "THY'nin Toronto seferleri için Pearson'da yeni bir iç hat/kısa menzil besleme ortağı potansiyeli doğuyor; Kanada–Türkiye ikili anlaşmasındaki frekans sınırı nedeniyle besleme verimliliği önem taşıyor.",
    "act": "Porter ile Toronto Pearson üzerinden interline/beslemeli satış imkânlarının incelenmesi.",
-   "added": "2026-12-03T04:28:35Z"
+   "added": "2026-12-03T04:28:35Z",
+   "hidden": true
   },
   {
    "id": "2026-12-03-virgin-australia-kabin-ekibi-zam-grev",
@@ -144,7 +146,8 @@
    "strat": "Avustralya'da işgücü maliyetleri yükseliyor; Virgin Australia'nın ortaklı uzun menzil stratejisi (Qatar Airways hissesi) maliyet baskısıyla karşı karşıya.",
    "tk": "Doğrudan etki sınırlı; Avustralya iç hat beslemesinde aksama riski, İstanbul–Melbourne/Sidney yolcularının iç hat bağlantılarını kısa süreli etkileyebilir.",
    "act": "Aralık başındaki olası iş bırakmalar süresince Avustralya iç hat bağlantılı THY yolcularının yeniden rezervasyon süreçlerinin hazır tutulması.",
-   "added": "2026-12-03T04:28:35Z"
+   "added": "2026-12-03T04:28:35Z",
+   "hidden": true
   },
   {
    "id": "2026-12-03-spicejet-hisse-yatirimci-arayisi",
@@ -160,7 +163,8 @@
    "strat": "Küçülen SpiceJet'in finansmanı belirsizliğini koruyor; Hindistan pazarında IndiGo–Air India ikili hâkimiyeti sürüyor.",
    "tk": "Hindistan'da kapasitenin iki büyük gruba yoğunlaşması, THY'nin Hindistan'daki frekans kısıtları altında Avrupa/Amerika aktarmalı trafiğinde fiyat disiplininin korunmasına imkân veriyor.",
    "act": "SpiceJet'in finansman sürecinin ve olası kapasite düşüşlerinin Hindistan pazar paylaşımına etkisinin izlenmesi.",
-   "added": "2026-12-03T04:28:35Z"
+   "added": "2026-12-03T04:28:35Z",
+   "hidden": true
   },
   {
    "id": "2026-12-03-syrian-air-genis-govde-2027",
@@ -208,7 +212,8 @@
    "strat": "Afrikalı taşıyıcılar filo açığını kısa süreli ACMI ile kapatıyor; Avrupa ACMI arzı kış sezonunda Afrika'ya yöneliyor.",
    "tk": "Uganda Airlines'ın bölgesel kapasitesi Entebbe üzerinden Doğu Afrika akışlarında THY'nin İstanbul–Entebbe trafiği için besleme/rekabet unsuru.",
    "act": "Uganda Airlines ile Doğu Afrika bölgesel bağlantılarında interline kapsamının gözden geçirilmesi.",
-   "added": "2026-12-03T04:28:35Z"
+   "added": "2026-12-03T04:28:35Z",
+   "hidden": true
   },
   {
    "id": "2026-12-03-vietnam-airlines-ecs-kore-kargo",
@@ -224,7 +229,8 @@
    "strat": "Asyalı taşıyıcılar GSA modeliyle aktarmalı kargo satışını büyütüyor.",
    "tk": "Kore–Avrupa kargo akışlarında Turkish Cargo için Vietnam üzerinden yeni bir aktarma rakibi ortaya çıkıyor.",
    "act": "Turkish Cargo'nun Kore çıkışlı Avrupa kargo fiyatlamasının ve GSA performansının karşılaştırmalı izlenmesi.",
-   "added": "2026-12-03T04:28:35Z"
+   "added": "2026-12-03T04:28:35Z",
+   "hidden": true
   },
   {
    "id": "2026-12-03-airrajasthan-kargo-havayolu-plani",
@@ -240,7 +246,8 @@
    "strat": "Hindistan kargo pazarındaki hızlı büyüme yeni girişimleri çekiyor ancak plan erken aşamada.",
    "tk": "Hindistan dış hat kargo büyümesi Turkish Cargo için Hindistan–Avrupa/Amerika aktarma talebini destekliyor.",
    "act": "Hindistan dış hat kargo büyümesine paralel Turkish Cargo kapasite tahsisinin değerlendirilmesi; girişimin ilerleyişinin takip edilmesi.",
-   "added": "2026-12-03T04:28:35Z"
+   "added": "2026-12-03T04:28:35Z",
+   "hidden": true
   },
   {
    "id": "2026-12-03-link-airways-west-wyalong",
@@ -256,7 +263,8 @@
    "strat": "Avustralya bölgesel pazarında küçük ölçekli sanal taşıyıcı modeli büyüyor.",
    "tk": "THY için etkisi sınırlı; Sidney bağlantılı bölgesel talepte ihmal edilebilir.",
    "act": "Herhangi bir aksiyon gerekmemesi; bilgi amaçlı izlenmesi.",
-   "added": "2026-12-03T04:28:35Z"
+   "added": "2026-12-03T04:28:35Z",
+   "hidden": true
   },
   {
    "id": "2026-12-02-airbus-boeing-kasim-teslimatlari",
@@ -304,7 +312,8 @@
    "strat": "Avrupa LCC'leri yakıt şokunda kış kapasitesini zayıf hatlardan çekip güçlü pazarlara kaydırıyor; yolcu vergileri ağ kararlarında belirleyici hale geliyor.",
    "tk": "İngiltere bölgesel havalimanlarında kış kapasitesinin azalması, THY'nin Manchester, Birmingham, Edinburgh gibi noktalarındaki aktarmalı ürününe ve Pegasus/SunExpress'in İngiltere–Türkiye kış pazarına sınırlı fırsat yaratabilir.",
    "act": "İngiltere bölgesel pazarlarında kış dönemi ücret ve doluluk verilerinin izlenmesi; boşalan kapasitenin THY/AJet için ek satış fırsatı oluşturup oluşturmadığının incelenmesi.",
-   "added": "2026-12-03T12:18:01Z"
+   "added": "2026-12-03T12:18:01Z",
+   "hidden": true
   },
   {
    "id": "2026-12-02-air-new-zealand-tasman-kapasite",
@@ -320,7 +329,8 @@
    "strat": "Yeni Western Sydney havalimanı ve Tasman talebi, Okyanusya'da bölgesel kapasite yarışını hızlandırıyor.",
    "tk": "THY'nin Sidney/Melbourne operasyonu için Yeni Zelanda bağlantılı beslemede Star Alliance ortağı Air New Zealand'ın genişleyen Tasman ağı ek interline/codeshare fırsatı sunuyor.",
    "act": "Air New Zealand ile Avustralya üzerinden Yeni Zelanda bağlantılı codeshare/interline kapsamının genişletilmesi olanaklarının değerlendirilmesi.",
-   "added": "2026-12-03T12:18:01Z"
+   "added": "2026-12-03T12:18:01Z",
+   "hidden": true
   },
   {
    "id": "2026-12-02-ethiopian-port-harcourt",
@@ -368,7 +378,8 @@
    "strat": "Plus Ultra'nın fiilen tasfiyeye gitmesi, İspanya–Latin Amerika pazarında kalıcı kapasite kaybı ve A330 filosunun piyasaya dönmesi anlamına geliyor.",
    "tk": "Madrid–Latin Amerika (Caracas, Lima, Bogota vb.) hattındaki kapasite boşluğu THY'nin İstanbul aktarmalı Güney Amerika ürünü için sınırlı fırsat; boşalan A330'lar ACMI/kiralama seçeneği olabilir.",
    "act": "Plus Ultra'nın A330 filosunun kiralama piyasasına dönüş takviminin izlenmesi; İspanya–Latin Amerika pazarındaki ücret seyrinin incelenmesi.",
-   "added": "2026-12-03T12:18:01Z"
+   "added": "2026-12-03T12:18:01Z",
+   "hidden": true
   },
   {
    "id": "2026-12-02-rwandair-dort-a330-yeni-hatlar",
@@ -400,7 +411,8 @@
    "strat": "Güney Afrika'da ulusal havayolu girişimlerinin uçak bulmakta zorlanması, bölgesel bağlantıların yetersiz kalmaya devam edeceğini gösteriyor.",
    "tk": "THY'nin Windhoek operasyonu için yerel besleme ortağı arayışında Namibia Air'in gecikmesi kısa vadede interline/codeshare seçeneklerini sınırlıyor.",
    "act": "Windhoek beslemesi için FlyNamibia ve Namibia Air ile olası interline seçeneklerinin izlenmesi.",
-   "added": "2026-12-03T12:18:01Z"
+   "added": "2026-12-03T12:18:01Z",
+   "hidden": true
   },
   {
    "id": "2026-12-02-hunnu-air-ulanbator-osaka",
@@ -416,7 +428,8 @@
    "strat": "Moğolistan–Japonya pazarı yeni taşıyıcılarla genişliyor.",
    "tk": "THY'nin İstanbul–Ulanbator seferleri için Japonya bağlantılı trafikte sınırlı etki.",
    "act": "Ulanbator pazarındaki rekabet ve bağlantı yapısının izlenmesi.",
-   "added": "2026-12-03T04:28:35Z"
+   "added": "2026-12-03T04:28:35Z",
+   "hidden": true
   },
   {
    "id": "2026-12-02-uzbekistan-gatwick-ikinci-sefer",
@@ -496,7 +509,8 @@
    "strat": "Düşük maliyetli taşıyıcılar uzun kuyruk rotalarında rasyonalizasyona gidiyor.",
    "tk": "THY için doğrudan etki yok.",
    "act": "Herhangi bir aksiyon gerekmemesi; bilgi amaçlı izlenmesi.",
-   "added": "2026-12-03T04:28:35Z"
+   "added": "2026-12-03T04:28:35Z",
+   "hidden": true
   },
   {
    "id": "2026-12-02-jetstar-singapur-cekiliyor",
@@ -512,7 +526,8 @@
    "strat": "Qantas Grubu düşük maliyetli uzun menzil kapasitesini Singapur'dan çekip başka pazarlara kaydırıyor.",
    "tk": "Melbourne–Singapur kapasitesinin azalması, THY'nin Singapur aktarmalı ortak ürünleri ve Avustralya–Güneydoğu Asya akışlarında sınırlı olumlu etki yaratabilir.",
    "act": "Avustralya–Singapur kapasite değişiminin THY'nin Melbourne/Sidney seferlerinin ara bağlantı talebine etkisinin izlenmesi.",
-   "added": "2026-12-03T04:28:35Z"
+   "added": "2026-12-03T04:28:35Z",
+   "hidden": true
   },
   {
    "id": "2026-12-02-himalaya-cin-frekans-1q27",
@@ -528,7 +543,8 @@
    "strat": "Nepal–Çin pazarında kapasite ana şehirlere kayıyor.",
    "tk": "THY'nin İstanbul–Katmandu seferleri için doğrudan etki sınırlı.",
    "act": "Bilgi amaçlı izlenmesi.",
-   "added": "2026-12-03T04:28:35Z"
+   "added": "2026-12-03T04:28:35Z",
+   "hidden": true
   },
   {
    "id": "2026-12-02-himalaya-katmandu-sarika",
@@ -544,7 +560,8 @@
    "strat": "Nepal–Körfez işçi trafiğinde kapasite artıyor.",
    "tk": "Nepal–Körfez akışlarında Air Arabia bağlantılı rekabet artıyor; THY'nin Katmandu–İstanbul–Avrupa trafiğine etkisi dolaylı.",
    "act": "Katmandu pazarında Körfez aktarmalı ürünlerin ücret seviyesinin izlenmesi.",
-   "added": "2026-12-03T04:28:35Z"
+   "added": "2026-12-03T04:28:35Z",
+   "hidden": true
   },
   {
    "id": "2026-12-02-air-travel-changsha-bangkok-revize",
@@ -560,7 +577,8 @@
    "strat": "Çin–Tayland pazarında talep zayıflığı küçük taşıyıcıların tarifelerini oynatıyor.",
    "tk": "THY için doğrudan etki yok.",
    "act": "Bilgi amaçlı izlenmesi.",
-   "added": "2026-12-03T04:28:35Z"
+   "added": "2026-12-03T04:28:35Z",
+   "hidden": true
   },
   {
    "id": "2026-12-02-vietjet-western-sydney-ns27",
@@ -576,7 +594,8 @@
    "strat": "Yeni Western Sydney havalimanı uluslararası taşıyıcı çekmeyi sürdürüyor.",
    "tk": "Western Sydney'in uluslararası ağ büyümesi THY'nin Sidney stratejisinde ikinci havalimanı seçeneğini gündeme getiriyor.",
    "act": "Western Sydney havalimanındaki taşıyıcı ve slot gelişmelerinin izlenmesi.",
-   "added": "2026-12-03T04:28:35Z"
+   "added": "2026-12-03T04:28:35Z",
+   "hidden": true
   },
   {
    "id": "2026-12-02-fly-jinnah-al-ain",
@@ -592,7 +611,8 @@
    "strat": "Pakistan–BAE işçi trafiğinde ikincil havalimanlarına açılım sürüyor.",
    "tk": "THY için doğrudan etki sınırlı.",
    "act": "Bilgi amaçlı izlenmesi.",
-   "added": "2026-12-03T04:28:35Z"
+   "added": "2026-12-03T04:28:35Z",
+   "hidden": true
   },
   {
    "id": "2026-12-02-vietjet-hanoi-kolombo",
@@ -608,7 +628,8 @@
    "strat": "Güneydoğu Asya–Güney Asya arasında düşük maliyetli bağlantılar artıyor.",
    "tk": "Kolombo ve Male pazarlarında THY'nin Avrupa bağlantılı trafiğine dolaylı etki.",
    "act": "Bilgi amaçlı izlenmesi.",
-   "added": "2026-12-03T04:28:35Z"
+   "added": "2026-12-03T04:28:35Z",
+   "hidden": true
   },
   {
    "id": "2026-12-02-flyarystan-uralsk-dubai",
@@ -624,7 +645,8 @@
    "strat": "Kazak taşıyıcılar ikincil şehirlerden Körfez'e direkt bağlantıları artırıyor.",
    "tk": "Batı Kazakistan–Körfez akışlarında İstanbul aktarmalı ürüne alternatif artıyor; flydubai'nin Aktau/Atyrau açılışıyla birlikte bölgede rekabet yoğunlaşıyor.",
    "act": "Batı Kazakistan pazarında AJet/THY bağlantı ürününün rekabetçiliğinin değerlendirilmesi.",
-   "added": "2026-12-03T04:28:35Z"
+   "added": "2026-12-03T04:28:35Z",
+   "hidden": true
   },
   {
    "id": "2026-12-02-spicejet-kalkuta-bangkok",
@@ -640,7 +662,8 @@
    "strat": "SpiceJet mali sıkıntıya rağmen seçici uluslararası hatlara dönüyor.",
    "tk": "THY için doğrudan etki yok.",
    "act": "Bilgi amaçlı izlenmesi.",
-   "added": "2026-12-03T04:28:35Z"
+   "added": "2026-12-03T04:28:35Z",
+   "hidden": true
   },
   {
    "id": "2026-12-02-indigo-delhi-kuala-lumpur",
@@ -656,7 +679,8 @@
    "strat": "IndiGo, Hindistan–Güneydoğu Asya ağını hızla yoğunlaştırarak Delhi'yi aktarma merkezine dönüştürüyor.",
    "tk": "IndiGo'nun Delhi üzerinden Avrupa–Güneydoğu Asya aktarma ürünü (kendi geniş gövdeleri ve ortaklarıyla) THY'nin İstanbul–Kuala Lumpur akışına uzun vadede rakip oluyor; THY–IndiGo codeshare'i açısından ise bağlantı fırsatı.",
    "act": "IndiGo ile mevcut codeshare kapsamında Güneydoğu Asya bağlantılarının ortak ürün olarak değerlendirilmesi.",
-   "added": "2026-12-03T04:28:35Z"
+   "added": "2026-12-03T04:28:35Z",
+   "hidden": true
   },
   {
    "id": "2026-12-02-indigo-bengaluru-hanoi",
@@ -672,7 +696,8 @@
    "strat": "IndiGo Vietnam pazarında agresif büyümeyi sürdürüyor.",
    "tk": "THY için doğrudan etki sınırlı.",
    "act": "Bilgi amaçlı izlenmesi.",
-   "added": "2026-12-03T04:28:35Z"
+   "added": "2026-12-03T04:28:35Z",
+   "hidden": true
   },
   {
    "id": "2026-12-02-batik-kuala-lumpur-ho-chi-minh",
@@ -688,7 +713,8 @@
    "strat": "Güneydoğu Asya içi kapasite toparlanmaya devam ediyor.",
    "tk": "THY için doğrudan etki yok.",
    "act": "Bilgi amaçlı izlenmesi.",
-   "added": "2026-12-03T04:28:35Z"
+   "added": "2026-12-03T04:28:35Z",
+   "hidden": true
   },
   {
    "id": "2026-12-02-lufthansa-747-8-allegris",
@@ -720,7 +746,8 @@
    "strat": "SriLankan'ın mali kırılganlığı yılbaşı sezonunda operasyonel risk yaratıyor.",
    "tk": "Olası grev durumunda Avrupa–Kolombo/Male akışlarında THY'nin İstanbul–Kolombo ürününe talep kayması yaşanabilir.",
    "act": "Kolombo ve Male hatlarında olası talep artışına karşı kapasite ve fiyat esnekliğinin hazır tutulması.",
-   "added": "2026-12-03T04:28:35Z"
+   "added": "2026-12-03T04:28:35Z",
+   "hidden": true
   },
   {
    "id": "2026-12-02-abd-vize-teminati-boeing-satislari",
@@ -800,7 +827,8 @@
    "strat": "Havayolları zirve dönemlerde terminal yoğunluğunu ürün yeniliğiyle azaltmaya çalışıyor.",
    "tk": "İstanbul Havalimanı sabah dalgasında benzer bir hizmet THY için yolcu deneyimi ve terminal akışı açısından örnek teşkil ediyor.",
    "act": "İstanbul çıkışlı sabah erken uçuşlar için akşamdan bagaj teslim hizmetinin fizibilitesinin incelenmesi.",
-   "added": "2026-12-03T04:28:35Z"
+   "added": "2026-12-03T04:28:35Z",
+   "hidden": true
   },
   {
    "id": "2026-12-02-air-india-eva-codeshare-taipei-delhi",
@@ -832,7 +860,8 @@
    "strat": "Asya taşıyıcıları yoğun dönemlerde geniş gövdeyi kısa-orta menzilde kullanarak sezonluk talebi karşılıyor.",
    "tk": "TK'nın Japonya ağına (Tokyo, Osaka) doğrudan etkisi sınırlı; Japonya ikincil şehirlerinde talep canlılığına işaret ediyor.",
    "act": "Japonya ikincil şehirlerinin (Sendai, Fukuoka vb.) Asya taşıyıcıları üzerinden interline beslemesinin değerlendirilmesi.",
-   "added": "2026-12-02T12:16:19Z"
+   "added": "2026-12-02T12:16:19Z",
+   "hidden": true
   },
   {
    "id": "2026-12-02-trinity-airways-busan-haneda",
@@ -848,7 +877,8 @@
    "strat": "Kore'de birleşme sonrası (Jin Air/Air Busan/Air Seoul) Busan pazarında yeni oyuncular boşluğu doldurmaya çalışıyor.",
    "tk": "TK'nın Seul ve Tokyo operasyonlarına doğrudan etkisi düşük; Kore–Japonya kısa mesafe pazarında rekabetin yoğunlaştığını gösteriyor.",
    "act": "Kore pazarındaki yeni taşıyıcıların interline/besleme potansiyelinin not edilmesi.",
-   "added": "2026-12-02T12:16:19Z"
+   "added": "2026-12-02T12:16:19Z",
+   "hidden": true
   },
   {
    "id": "2026-12-02-ab-airbaltic-devlet-yardimi-onay",
@@ -880,7 +910,8 @@
    "strat": "Üretim gecikmeleriyle süren uçak darlığı, kiralama sektörüne yeni sermaye çekiyor ve kira bedellerini yüksek tutuyor.",
    "tk": "TK'nın ara dönem dar/geniş gövde kiralamalarında yeni kiralayıcılarla pazarlık alanı oluşabilir; ancak kira oranlarının yüksek seyrinin süreceğine işaret ediyor.",
    "act": "Yeni kurulan kiralama platformlarının (WhiteHorse/Stratos) kısa vadeli uçak tekliflerinin talep edilmesi; kira oranı karşılaştırmasının güncellenmesi.",
-   "added": "2026-12-02T12:16:19Z"
+   "added": "2026-12-02T12:16:19Z",
+   "hidden": true
   },
   {
    "id": "2026-12-02-faa-bedford-ads-b-kongre",
@@ -896,7 +927,8 @@
    "strat": "ABD hava trafik altyapısındaki kırılganlık, ABD varışlı uzun menzil operasyonlarında rötar ve iptal riskini canlı tutuyor.",
    "tk": "TK'nın ABD'deki 20'yi aşkın noktasında (JFK, ORD, IAD, LAX vb.) ATC kaynaklı aksaklık riskini artırıyor; aktarma kaçırma maliyetleri yükselebilir.",
    "act": "ABD varışlı seferlerde ATC kaynaklı rötar senaryoları için tampon blok sürelerinin ve yeniden rezervasyon prosedürlerinin gözden geçirilmesi.",
-   "added": "2026-12-02T12:16:19Z"
+   "added": "2026-12-02T12:16:19Z",
+   "hidden": true
   },
   {
    "id": "2026-12-02-air-china-747-8-jfk-pekin-17-saat",
@@ -912,7 +944,8 @@
    "strat": "Çinli taşıyıcıların ABD hatlarındaki hava sahası kısıtı, maliyet ve blok süresi dezavantajı yaratıyor.",
    "tk": "ABD–Çin trafiğinde Çinli taşıyıcıların rekabet gücünün azalması, IST üzerinden ABD–Asya aktarmalarında TK'ya küçük de olsa fırsat sunuyor.",
    "act": "ABD–Çin O&D'lerinde IST transit ürününün fiyat/süre rekabetçiliğinin analiz edilmesi.",
-   "added": "2026-12-02T12:16:19Z"
+   "added": "2026-12-02T12:16:19Z",
+   "hidden": true
   },
   {
    "id": "2026-12-02-pelita-air-garuda-birlesme-oncesi",
@@ -928,7 +961,8 @@
    "strat": "Endonezya'da devlet taşıyıcılarının tek çatı altında toplanması pazarın konsolidasyonunu ve Garuda'nın pazarlık gücünü artırıyor.",
    "tk": "İstanbul–Cakarta–Denpasar hatlarında Garuda'nın güçlenen iç hat ağı, THY için hem besleme ortaklığı fırsatı hem de rekabet unsuru.",
    "act": "Garuda Indonesia ile iç hat beslemesine yönelik interline/codeshare kapsamının birleşme sonrası yapıya göre yeniden değerlendirilmesi.",
-   "added": "2026-12-02T04:25:52Z"
+   "added": "2026-12-02T04:25:52Z",
+   "hidden": true
   },
   {
    "id": "2026-12-02-jin-air-genel-merkez-busan",
@@ -944,7 +978,8 @@
    "strat": "Kore'de Korean Air grubunun düşük maliyetli kolları tek markada birleşiyor; Busan (Gimhae) bölgesel uluslararası hub olarak güçleniyor.",
    "tk": "THY'nin İstanbul–Seul pazarında Korean Air grubunun konsolide ağı daha güçlü besleme sağlayacak; Busan çıkışlı Orta Asya/Orta Doğu talebi ileride yeni fırsat yaratabilir.",
    "act": "Busan pazarının orta vadeli talep potansiyelinin (İstanbul aktarmalı Avrupa trafiği) incelenmesi; birleşik Jin Air ile interline olanaklarının araştırılması.",
-   "added": "2026-12-02T04:25:52Z"
+   "added": "2026-12-02T04:25:52Z",
+   "hidden": true
   },
   {
    "id": "2026-12-02-air-do-dort-737-800",
@@ -960,7 +995,8 @@
    "strat": "Yeni nesil dar gövde teslimat gecikmeleri, Asya'daki taşıyıcıları ikinci el/kiralık eski nesil 737-800'lere yöneltiyor ve bu uçakların kira değerlerini yukarıda tutuyor.",
    "tk": "THY/AJet filosundaki 737-800'lerin kira uzatma ve çıkış değerleri için olumlu piyasa sinyali.",
    "act": "Filodan çıkışı planlanan 737-800'ler için ikinci el piyasası fiyatlarının güncellenmesi ve çıkış zamanlamasının piyasa koşullarına göre optimize edilmesi.",
-   "added": "2026-12-02T04:25:52Z"
+   "added": "2026-12-02T04:25:52Z",
+   "hidden": true
   },
   {
    "id": "2026-12-02-avrupa-13-havalimaninda-kar-buzlanma",
@@ -1008,7 +1044,8 @@
    "strat": "Yakıt maliyet şoku Avrupa'da küçük taşıyıcıları elemeye devam ediyor; Plus Ultra, Norse ve AnimaWings'in ardından konsolidasyon hızlanıyor.",
    "tk": "Doğrudan etkisi sınırlı; ancak Avrupa'da küçük taşıyıcı çöküşleri ACMI ve ikinci el uçak piyasasında arzı artırıyor.",
    "act": "Avrupa'daki küçük taşıyıcı iflaslarının ACMI ve kiralama piyasasına yansımalarının izlenmesi.",
-   "added": "2026-12-03T12:18:01Z"
+   "added": "2026-12-03T12:18:01Z",
+   "hidden": true
   },
   {
    "id": "2026-12-01-onur-air-yeniden-iflas",
@@ -1088,7 +1125,8 @@
    "strat": "İsrail taşıyıcıları Avrupa'da nokta-nokta ağını genişletmeye devam ediyor.",
    "tk": "TK'nın İsrail operasyonu askıda olduğundan doğrudan etkisi sınırlı; İsrail–Avrupa pazarının yabancı taşıyıcılar olmadan yerel oyunculara kaldığını gösteriyor.",
    "act": "İsrail–Avrupa pazarındaki kapasite dağılımının izlenmesi.",
-   "added": "2026-12-02T12:16:19Z"
+   "added": "2026-12-02T12:16:19Z",
+   "hidden": true
   },
   {
    "id": "2026-12-01-avianca-barranquilla-new-york",
@@ -1104,7 +1142,8 @@
    "strat": "Star ortağı Avianca, Kuzey Amerika ağını ikincil Kolombiya şehirlerinden genişletiyor.",
    "tk": "TK'nın Bogota operasyonu ve Star ortaklığı açısından Kolombiya iç ağına besleme seçeneklerinin artması.",
    "act": "Avianca ile codeshare kapsamındaki Kolombiya iç hat ve Kuzey Amerika segmentlerinin genişletilmesinin değerlendirilmesi.",
-   "added": "2026-12-02T12:16:19Z"
+   "added": "2026-12-02T12:16:19Z",
+   "hidden": true
   },
   {
    "id": "2026-12-01-air-canada-tulum-kisaltti",
@@ -1120,7 +1159,8 @@
    "strat": "Kuzey Amerika taşıyıcıları zayıf performanslı tatil hatlarından kapasite çekiyor.",
    "tk": "Doğrudan etkisi düşük; Air Canada'nın kapasite disiplinine işaret ediyor.",
    "act": "Star ortağı Air Canada'nın kış kapasite değişikliklerinin TK Kanada bağlantılarına etkisinin izlenmesi.",
-   "added": "2026-12-02T12:16:19Z"
+   "added": "2026-12-02T12:16:19Z",
+   "hidden": true
   },
   {
    "id": "2026-12-01-swiss-zurih-seul-haftada-6",
@@ -1152,7 +1192,8 @@
    "strat": "Lufthansa Grubu, Cenevre'de easyJet'e karşı Avrupa içi nokta-nokta ağını güçlendiriyor.",
    "tk": "TK'nın Cenevre operasyonuna doğrudan etkisi düşük; Cenevre pazarında rekabetin arttığını gösteriyor.",
    "act": "Cenevre çıkışlı TK yük faktörü ve ücret seviyelerinin rutin izlemesine dahil edilmesi.",
-   "added": "2026-12-02T12:16:19Z"
+   "added": "2026-12-02T12:16:19Z",
+   "hidden": true
   },
   {
    "id": "2026-12-01-pegasus-dalaman-dusseldorf",
@@ -1184,7 +1225,8 @@
    "strat": "Yeni milli taşıyıcı KM Malta, Avrupa ağını genişletirken Air India gibi uzun menzil ortaklarıyla codeshare kuruyor.",
    "tk": "TK'nın İstanbul–Malta hattına etkisi sınırlı; KM Malta'nın ortaklık stratejisi TK için interline/codeshare fırsatı sunabilir.",
    "act": "KM Malta ile interline/codeshare olasılığının değerlendirilmesi.",
-   "added": "2026-12-02T12:16:19Z"
+   "added": "2026-12-02T12:16:19Z",
+   "hidden": true
   },
   {
    "id": "2026-12-01-alaska-seattle-papeete-frekans-azaltimi",
@@ -1200,7 +1242,8 @@
    "strat": "Hawaiian birleşmesiyle gelen geniş gövde filonun uzun menzil uzak pazarlarda test edildiği görülüyor.",
    "tk": "TK'ya doğrudan etkisi yok; Alaska'nın uzun menzil açılımının kapasite disiplinini gösteriyor.",
    "act": "Bilgi amaçlı takip edilmesi.",
-   "added": "2026-12-02T12:16:19Z"
+   "added": "2026-12-02T12:16:19Z",
+   "hidden": true
   },
   {
    "id": "2026-12-01-el-al-tel-aviv-buenos-aires",
@@ -1232,7 +1275,8 @@
    "strat": "Air Europa, Turkish Airlines'ın azınlık hissesiyle birlikte Madrid hub'ını Avrupa beslemesiyle güçlendiriyor.",
    "tk": "TK'nın Air Europa'daki hissesi açısından olumlu; Düsseldorf'tan Madrid üzerinden Latin Amerika akışı Air Europa'ya besleme sağlıyor.",
    "act": "Air Europa ağ genişlemesinin TK ile planlanan codeshare/ticari işbirliği kapsamında Latin Amerika O&D'leri için değerlendirilmesi.",
-   "added": "2026-12-02T12:16:19Z"
+   "added": "2026-12-02T12:16:19Z",
+   "hidden": true
   },
   {
    "id": "2026-12-01-cathay-jfk-terminal-6-salon",
@@ -1248,7 +1292,8 @@
    "strat": "Premium taşıyıcılar JFK'nin yeni terminallerinde ürün farklılaştırmasına yatırım yapıyor.",
    "tk": "New York–Asya premium trafiğinde rakiplerin yer ürünü güçleniyor; TK'nın JFK yer hizmeti ve salon deneyimi kıyaslanacak.",
    "act": "TK'nın JFK'deki premium yer ürününün (salon, check-in) rakiplerin yeni terminal ürünleriyle kıyaslanması.",
-   "added": "2026-12-02T12:16:19Z"
+   "added": "2026-12-02T12:16:19Z",
+   "hidden": true
   },
   {
    "id": "2026-12-01-jfk-terminal-6-acildi",
@@ -1264,7 +1309,8 @@
    "strat": "JFK'deki terminal yenilemesi, slot ve kapı kapasitesini artırarak uluslararası taşıyıcılara büyüme alanı açıyor.",
    "tk": "TK'nın New York operasyonu için JFK'de rakip ürün kalitesinin yükselmesi ve olası kapı/zaman dilimi esnekliği.",
    "act": "JFK terminal dönüşüm takviminin TK'nın New York frekans ve kapı planlamasına etkisinin değerlendirilmesi.",
-   "added": "2026-12-02T12:16:19Z"
+   "added": "2026-12-02T12:16:19Z",
+   "hidden": true
   },
   {
    "id": "2026-12-01-latam-ilk-e2-hizmete-girdi",
@@ -1280,7 +1326,8 @@
    "strat": "Büyük ağ taşıyıcıları küçük pazarları beslemek için 100-140 koltuk aralığında bölgesel jetlere yöneliyor.",
    "tk": "THY'nin değerlendirdiği 115-130 koltuklu bölgesel jet seçeneği için E195-E2'nin bir ağ taşıyıcısındaki işletim deneyimi referans olabilir.",
    "act": "LATAM'ın E195-E2 işletme verilerinin (utilizasyon, koltuk maliyeti, güvenilirlik) THY bölgesel jet değerlendirmesinde kıyas olarak izlenmesi.",
-   "added": "2026-12-02T12:16:19Z"
+   "added": "2026-12-02T12:16:19Z",
+   "hidden": true
   },
   {
    "id": "2026-12-01-air-france-klm-yeni-isim-sas",
@@ -1312,7 +1359,8 @@
    "strat": "Üreticiler tedarik zinciri darboğazlarını dikey entegrasyonla aşmaya çalışıyor.",
    "tk": "Doğrudan etkisi sınırlı; havacılık tedarik zincirindeki konsolidasyon eğilimini gösteriyor.",
    "act": "Bilgi amaçlı takip edilmesi.",
-   "added": "2026-12-02T12:16:19Z"
+   "added": "2026-12-02T12:16:19Z",
+   "hidden": true
   },
   {
    "id": "2026-12-01-thy-havana-donusu-erteledi",
@@ -1360,7 +1408,8 @@
    "strat": "Dar gövde uzun menzilli uçaklar (A321neo) Güneydoğu Asya–Hindistan arasında yeni direkt bağlantıları ekonomik kılıyor.",
    "tk": "Manila–Hindistan pazarındaki aktarma trafiği zaten sınırlı; asıl etki Filipinler–Orta Doğu/Avrupa akışında PAL'ın Hindistan üzerinden yeni bağlantı seçenekleri sunabilmesi olabilir.",
    "act": "PAL'ın Hindistan hatlarının olası Avrupa bağlantılı interline ortaklıklarının izlenmesi; Manila–İstanbul hattında Filipin işçi (OFW) ve tatil trafiğine etkinin değerlendirilmesi.",
-   "added": "2026-12-02T04:25:52Z"
+   "added": "2026-12-02T04:25:52Z",
+   "hidden": true
   },
   {
    "id": "2026-12-01-emirates-starlink-84-ucak-apex",
@@ -1424,7 +1473,8 @@
    "strat": "Büyük entegratörlerin yeni nesil geniş gövde kargo yatırımları, 2030'lara kadar kargo kapasitesinin büyüyeceğine ve 777-8F teslimat sırasının uzayacağına işaret ediyor.",
    "tk": "Turkish Cargo'nun geniş gövde kargo filo planlamasında 777-8F/A350F teslimat slotları için rekabet artıyor; transatlantik ve Asya–ABD e-ticaret kargosunda FedEx kapasitesi güçleniyor.",
    "act": "Turkish Cargo için 777-8F ve A350F teslimat slot durumunun üreticilerle teyit edilmesi; mevcut 777F kapasitesinin kiralama piyasası değerinin güncellenmesi.",
-   "added": "2026-12-02T04:25:52Z"
+   "added": "2026-12-02T04:25:52Z",
+   "hidden": true
   },
   {
    "id": "2026-12-01-air-canada-tel-aviv-yeniden",
@@ -1456,7 +1506,8 @@
    "strat": "Yakıt maliyeti baskısı altındaki büyük Avrupa grupları personel maliyet tabanını yeniden yapılandırıyor.",
    "tk": "IAG'nin maliyet tabanını düşürmesi Londra–İstanbul ve Avrupa–Asya pazarlarında fiyat rekabet gücünü orta vadede artırabilir.",
    "act": "Avrupa rakiplerinin birim maliyet (CASK) iyileştirme adımlarının çeyreklik rakip analizine dahil edilmesi.",
-   "added": "2026-12-02T04:25:52Z"
+   "added": "2026-12-02T04:25:52Z",
+   "hidden": true
   },
   {
    "id": "2026-12-01-abra-a330-900n-kotu-durum",
@@ -1472,7 +1523,8 @@
    "strat": "Geniş gövde kıtlığında ikinci el/kiralık uçak devirlerinde teknik durum ve teslim şartları uyuşmazlıkları artıyor.",
    "tk": "THY'nin kiralık geniş gövde (A330/787) devirlerinde teslim koşulu denetiminin önemi artıyor.",
    "act": "Kiralık geniş gövde devir sözleşmelerinde teslim koşulu ve kabin/motor durum maddelerinin sıkılaştırılması.",
-   "added": "2026-12-02T04:25:52Z"
+   "added": "2026-12-02T04:25:52Z",
+   "hidden": true
   },
   {
    "id": "2026-12-01-philippines-airasia-isten-cikarma",
@@ -1488,7 +1540,8 @@
    "strat": "Yakıt şoku Asya düşük maliyetlilerinde likidite sıkıntısını derinleştiriyor; kapasite çekilmesi bölgesel fiyatları destekleyebilir.",
    "tk": "AirAsia grubunun zayıflaması Güneydoğu Asya besleme pazarında rekabet baskısını azaltabilir; AirAsia X ile Pegasus codeshare'inin sürdürülebilirliği sorgulanabilir.",
    "act": "AirAsia grubunun finansal durumunun Güneydoğu Asya hatlarında (Kuala Lumpur, Manila) kapasite ve fiyat etkisi açısından izlenmesi.",
-   "added": "2026-12-02T04:25:52Z"
+   "added": "2026-12-02T04:25:52Z",
+   "hidden": true
   },
   {
    "id": "2026-12-01-bermudair-2027-alti-abd-sehri",
@@ -1504,7 +1557,8 @@
    "strat": "Küçük ada taşıyıcıları bağlantılı ağ modeline geçerek ölçek arıyor.",
    "tk": "THY için doğrudan etkisi sınırlı; Kuzey Amerika ağındaki niş taşıyıcı gelişmeleri arasında takip ediliyor.",
    "act": "Kuzey Amerika rakip izleme listesinde BermudAir'in transatlantik bağlantı stratejisinin not edilmesi.",
-   "added": "2026-12-02T04:25:52Z"
+   "added": "2026-12-02T04:25:52Z",
+   "hidden": true
   },
   {
    "id": "2026-12-01-klm-belgrad-hattini-kapatiyor",
@@ -1584,7 +1638,8 @@
    "strat": "Güçlü marka mirasına dayanan küçük ölçekli girişimler, Transatlantik premium/nostalji segmentinde niş arz oluşturabilir; ancak sertifikasyon ve finansman riskleri yüksek.",
    "tk": "Kısa vadede THY'nin Kuzey Amerika–İstanbul ağına doğrudan etkisi sınırlı; olası bir Transatlantik açılım ABD–Avrupa pazarında ek kapasite anlamına gelir.",
    "act": "Girişimin sertifikasyon süreci ve ilk hat tercihlerinin takip listesine alınması.",
-   "added": "2026-12-01T12:17:47Z"
+   "added": "2026-12-01T12:17:47Z",
+   "hidden": true
   },
   {
    "id": "2026-12-01-air-cairo-2029-80-ucak",
@@ -1616,7 +1671,8 @@
    "strat": "Havayollarının sadakat programlarını tamamen bünyeye alması, kredi kartı ve ortaklık gelirlerinin konsolidasyonu ile yüksek marjlı nakit akışı yaratma eğilimini sürdürüyor.",
    "tk": "THY'nin İsrail operasyonu sınırlı olduğundan doğrudan etkisi düşük; Miles&Smiles altyapı yenilemesi açısından sadakat programı değerlemesi ve sahiplik modelleri emsal oluşturur.",
    "act": "Miles&Smiles yeniden yapılanma çalışmasında rakip programların sahiplik ve gelir modellerinin karşılaştırmalı incelenmesi.",
-   "added": "2026-12-01T12:17:47Z"
+   "added": "2026-12-01T12:17:47Z",
+   "hidden": true
   },
   {
    "id": "2026-12-01-qatar-airways-ilk-a321lr-seferleri",
@@ -1664,7 +1720,8 @@
    "strat": "Vietnam'da yeni taşıyıcıların bölgesel uluslararası pazarlara girişi Güneydoğu Asya içi rekabeti artırıyor.",
    "tk": "THY'nin Hanoi, Ho Chi Minh ve Bangkok aktarma ağına beslemede yeni bölgesel oyuncu; Da Nang'ın turistik çekiciliği THY'nin Vietnam ağ değerlendirmesinde öne çıkabilir.",
    "act": "Da Nang'ın Vietnam ağ seçenekleri arasında incelenmesi; Sun PhuQuoc ile interline olanaklarının araştırılması.",
-   "added": "2026-12-01T12:17:47Z"
+   "added": "2026-12-01T12:17:47Z",
+   "hidden": true
   },
   {
    "id": "2026-12-01-dgca-ekim-yolcu-sikayetleri",
@@ -1680,7 +1737,8 @@
    "strat": "Hindistan iç hat pazarında talep zayıflığı ve operasyonel sorunlar sürüyor; yolcu hakları denetimi sıkılaşıyor.",
    "tk": "Hindistan iç hat beslemesinin güvenilirliği THY'nin Delhi ve Mumbai aktarma bağlantılarını dolaylı etkiler; IndiGo codeshare ortaklığında dakiklik verisi olumlu.",
    "act": "IndiGo codeshare bağlantılarında minimum aktarma sürelerinin ve kaçırılan bağlantı oranlarının gözden geçirilmesi.",
-   "added": "2026-12-01T12:17:47Z"
+   "added": "2026-12-01T12:17:47Z",
+   "hidden": true
   },
   {
    "id": "2026-12-01-hindistan-atf-fiyati-yuzde-17-dustu",
@@ -1712,7 +1770,8 @@
    "strat": "Körfez LCC'leri, Batılı taşıyıcıların uzak durduğu Afganistan gibi riskli ama talebi yüksek VFR pazarlarına kapasite ekleyerek ağlarını genişletiyor.",
    "tk": "Afganistan'dan Avrupa ve Türkiye'ye aktarmalı trafikte Şarika bağlantısı, İstanbul üzerinden giden akışlara düşük maliyetli alternatif oluşturur.",
    "act": "Afganistan kaynaklı Avrupa trafiğinde Körfez aktarmalı LCC fiyatlarının izlenmesi; Kabil pazarında mevcut interline/codeshare seçeneklerinin değerlendirilmesi.",
-   "added": "2026-12-01T05:21:50Z"
+   "added": "2026-12-01T05:21:50Z",
+   "hidden": true
   },
   {
    "id": "2026-12-01-air-nz-yakit-maliyeti-kazanc-plani",
@@ -1744,7 +1803,8 @@
    "strat": "Asya'nın en büyük düşük maliyetli grubunda likidite baskısı sürüyor. Olası kapasite kesintileri Güneydoğu Asya'da ücret ortamını sıkılaştırabilir.",
    "tk": "AirAsia'nın küçülmesi, THY'nin Kuala Lumpur, Bangkok ve Cakarta hatlarında besleme ve aktarma bağlantılarını etkileyebilir. Öte yandan bölgedeki ücret seviyelerinin yükselmesi THY'nin Güneydoğu Asya getirisini destekleyebilir.",
    "act": "AirAsia grubunun ağ küçülmesinin İstanbul–KUL/BKK/CGK aktarma akışlarına etkisinin izlenmesi; bölgede alternatif besleme ortaklıklarının (Malaysia Airlines, Thai) güçlendirilmesi.",
-   "added": "2026-12-01T05:21:50Z"
+   "added": "2026-12-01T05:21:50Z",
+   "hidden": true
   },
   {
    "id": "2026-12-01-lufthansa-cargo-navi-mumbai",
@@ -1760,7 +1820,8 @@
    "strat": "Avrupa ve Asya kargo taşıyıcıları, Hindistan'ı stratejik büyüme pazarı olarak görüp yeni havalimanında erken konumlanıyor.",
    "tk": "Turkish Cargo'nun Mumbai kargo operasyonları açısından Navi Mumbai'ye geçiş zamanlaması ve slot ile yer hizmeti koşulları rekabet açısından önem taşıyor. Hindistan–Avrupa kargo akışında Lufthansa Cargo ile doğrudan rekabet söz konusu.",
    "act": "Turkish Cargo'nun Mumbai kargo uçağı operasyonları için Navi Mumbai'ye geçiş maliyet ve faydalarının analiz edilmesi; yeni havalimanında slot ve yer hizmeti koşullarının erkenden güvence altına alınması.",
-   "added": "2026-12-01T05:21:50Z"
+   "added": "2026-12-01T05:21:50Z",
+   "hidden": true
   },
   {
    "id": "2026-11-30-tap-kar-yakit-maliyeti",
@@ -1824,7 +1885,8 @@
    "strat": "Yakıt şokunun Avrupa'daki küçük ve orta ölçekli taşıyıcılar üzerindeki baskısı sürüyor; konsolidasyon ve kapasite disiplini devam ediyor.",
    "tk": "Volotea'nın Türkiye'de sınırlı varlığı olduğundan doğrudan etki düşük; Avrupa'da zayıf taşıyıcılardan çıkacak uçak ve slot arzı fırsat yaratabilir.",
    "act": "Avrupa'daki yeniden yapılanan taşıyıcılardan çıkabilecek dar gövde ve slot fırsatlarının izlenmesi.",
-   "added": "2026-12-01T12:17:47Z"
+   "added": "2026-12-01T12:17:47Z",
+   "hidden": true
   },
   {
    "id": "2026-11-30-animawings-1q27-sonuna-kadar-durdu",
@@ -1840,7 +1902,8 @@
    "strat": "Avrupa'da yakıt maliyeti kaynaklı küçük taşıyıcı çekilmeleri devam ediyor; Romanya pazarında arz azalıyor.",
    "tk": "Romanya–Türkiye ve Romanya üzerinden bölgesel bağlantılarda arz düşüşü THY ve AJet'in Bükreş ve diğer Romanya hatlarında doluluk için fırsat yaratabilir.",
    "act": "Bükreş, Kluj ve Yaş hatlarında kış dönemi kapasite ve fiyatlamanın arz boşluğuna göre gözden geçirilmesi.",
-   "added": "2026-12-01T12:17:47Z"
+   "added": "2026-12-01T12:17:47Z",
+   "hidden": true
   },
   {
    "id": "2026-11-30-manta-air-atr-operasyonunu-bitirdi",
@@ -1856,7 +1919,8 @@
    "strat": "Maldivler iç hat ve resort transfer ağında arz daralıyor; turistik bağlantıların güvenilirliği etkilenebilir.",
    "tk": "THY'nin İstanbul–Male hattında uçan yolcuların ada transfer seçenekleri daralabilir; etkisi sınırlı.",
    "act": "Male bağlantılı paket ürünlerde iç hat transfer ortaklarının durumunun teyit edilmesi.",
-   "added": "2026-12-01T12:17:47Z"
+   "added": "2026-12-01T12:17:47Z",
+   "hidden": true
   },
   {
    "id": "2026-11-30-qantas-bolgesel-hat-ucretleri-uyarisi",
@@ -1872,7 +1936,8 @@
    "strat": "Avustralya'da bölgesel havacılık maliyetleri ve düzenlemesi tartışması sürüyor; uluslararası operasyonlara doğrudan etkisi sınırlı.",
    "tk": "THY'nin Melbourne/Sidney operasyonuna doğrudan etkisi yok; Avustralya iç hat beslemesi için ortak maliyetleri açısından izlenebilir.",
    "act": "Avustralya regülasyon gelişmelerinin genel takip listesinde tutulması.",
-   "added": "2026-12-01T12:17:47Z"
+   "added": "2026-12-01T12:17:47Z",
+   "hidden": true
   },
   {
    "id": "2026-11-30-airbaltic-9a-gider-artisi",
@@ -1904,7 +1969,8 @@
    "strat": "Havalimanı kapasite projelerindeki gecikme, Seattle'da terminal ve kapı kısıtlarını uzatarak yeni uluslararası taşıyıcıların girişini zorlaştırabilir.",
    "tk": "THY'nin İstanbul–Seattle operasyonu için terminal/kapı kapasitesi ve olası frekans artışları açısından risk oluşturur.",
    "act": "Seattle'da yaz 2027 frekans planı için havalimanı otoritesiyle kapı ve terminal kapasitesinin teyit edilmesi.",
-   "added": "2026-12-01T12:17:47Z"
+   "added": "2026-12-01T12:17:47Z",
+   "hidden": true
   },
   {
    "id": "2026-11-30-latam-delta-jv-tamamlayici",
@@ -1920,7 +1986,8 @@
    "strat": "Kuzey–Güney Amerika JV'si, Güney Amerika'da Delta–LATAM ekseninin güçlendiğini ve Avrupa bağlantılarında da ortaklık derinleşmesi potansiyelini gösteriyor.",
    "tk": "THY'nin São Paulo, Buenos Aires, Bogotá ve Caracas hatlarındaki aktarma trafiği, LATAM–Delta ve LATAM'ın Avrupa ortaklıkları ile rekabet eder; THY'nin LATAM ile mevcut codeshare'i açısından ilişki dengesi önem kazanır.",
    "act": "LATAM ile codeshare kapsamının genişletilmesi olanaklarının değerlendirilmesi; Güney Amerika–Orta Doğu/Asya O&D'lerinde rekabetçi bağlantı sürelerinin gözden geçirilmesi.",
-   "added": "2026-12-01T12:17:47Z"
+   "added": "2026-12-01T12:17:47Z",
+   "hidden": true
   },
   {
    "id": "2026-11-30-air-nz-christchurch-perth",
@@ -1936,7 +2003,8 @@
    "strat": "Okyanusya içi ikincil şehir bağlantıları yenilenmiş 787 kabinleriyle güçlendiriliyor; Perth, Avustralya batı kapısı olarak önem kazanıyor.",
    "tk": "THY'nin Avustralya ağı açısından Perth'in Okyanusya bağlantı noktası olarak güçlenmesi, olası bir İstanbul–Perth açılımında Yeni Zelanda besleme potansiyelini artırır.",
    "act": "Perth'in THY uzun vadeli ağ değerlendirme listesine alınması ve Yeni Zelanda beslemesi için Air New Zealand ile işbirliği olanaklarının incelenmesi.",
-   "added": "2026-12-01T12:17:47Z"
+   "added": "2026-12-01T12:17:47Z",
+   "hidden": true
   },
   {
    "id": "2026-11-30-gol-sao-paulo-el-calafate-ushuaia",
@@ -1952,7 +2020,8 @@
    "strat": "Brezilyalı taşıyıcıların Patagonya turizm pazarına doğrudan girişi bölgesel turizm akışını São Paulo hub'ına çekiyor.",
    "tk": "THY'nin İstanbul–São Paulo hattında Patagonya'ya bağlantı sunan Gol ağı, interline/codeshare ile Türkiye ve Orta Doğu'dan Patagonya turizm talebine ürün sağlar.",
    "act": "Gol ile interline kapsamında São Paulo üzerinden Patagonya bağlantılarının satışa açılmasının değerlendirilmesi.",
-   "added": "2026-12-01T12:17:47Z"
+   "added": "2026-12-01T12:17:47Z",
+   "hidden": true
   },
   {
    "id": "2026-11-30-thy-yeni-hedge-modeli-2027-yuzde-30",
@@ -2176,7 +2245,8 @@
    "strat": "Avrupa LCC'leri Cezayir pazarına noktadan noktaya erişimi artırıyor; Cezayir'in Avrupa bağlantıları çeşitleniyor.",
    "tk": "Etki sınırlı; THY'nin Cezayir–Avrupa aktarma trafiğinde (ör. Cezayir–İspanya) küçük ölçekli direkt alternatif doğuyor.",
    "act": "Cezayir pazarında Avrupa LCC'lerinin direkt hat sayısının izlenmesi.",
-   "added": "2026-12-01T05:21:50Z"
+   "added": "2026-12-01T05:21:50Z",
+   "hidden": true
   },
   {
    "id": "2026-11-30-gol-a330neo-certified",
@@ -2192,7 +2262,8 @@
    "strat": "Abra grubu altında Gol'ün geniş gövdeye geçişi, Brezilya'dan Avrupa ve ABD'ye uzun menzil rekabetini artırabilir.",
    "tk": "THY'nin İstanbul–São Paulo pazarında Gol'ün olası Avrupa uzun menzil açılımı orta vadede rekabet ve ortaklık fırsatı yaratabilir; Rio (Galeão) besleme trafiği için codeshare potansiyeli değerlendirilebilir.",
    "act": "Gol'ün 2027 uzun menzil hat planlarının takip edilmesi; Brezilya iç hat beslemesi için iş birliği olanaklarının incelenmesi.",
-   "added": "2026-12-01T05:21:50Z"
+   "added": "2026-12-01T05:21:50Z",
+   "hidden": true
   },
   {
    "id": "2026-11-30-thai-bangkok-shanghai-third-daily",
@@ -2208,7 +2279,8 @@
    "strat": "Star Alliance ortağı THAI, Çin–Güneydoğu Asya trafiğinde dar gövdeyle frekans derinliği oluşturuyor.",
    "tk": "THY'nin Bangkok hattındaki THAI codeshare'i üzerinden Şanghay bağlantıları için ek aktarma olanağı; İstanbul–Bangkok–Şanghay akışında bağlantı seçenekleri artıyor.",
    "act": "THAI codeshare kapsamında yeni TG604/605 seferlerinin bağlantı penceresine göre değerlendirilmesi.",
-   "added": "2026-12-01T05:21:50Z"
+   "added": "2026-12-01T05:21:50Z",
+   "hidden": true
   },
   {
    "id": "2026-11-30-delta-lax-manila-daily",
@@ -2224,7 +2296,8 @@
    "strat": "ABD taşıyıcıları Filipinler pazarında transpasifik direkt kapasiteyi artırıyor.",
    "tk": "THY'nin İstanbul–Manila hattının ABD bağlantılı Filipinli diaspora trafiğinde (ör. Los Angeles–Manila) rekabet artıyor, ancak THY'nin ana akışı Avrupa ve Orta Doğu–Manila olduğundan etki sınırlı.",
    "act": "Manila hattında Kuzey Amerika kaynaklı aktarma payının izlenmesi.",
-   "added": "2026-12-01T05:21:50Z"
+   "added": "2026-12-01T05:21:50Z",
+   "hidden": true
   },
   {
    "id": "2026-11-30-air-china-beijing-vientiane",
@@ -2240,7 +2313,8 @@
    "strat": "Çinli taşıyıcılar Kuşak-Yol bağlantılı Güneydoğu Asya ikincil pazarlarında ağlarını genişletiyor.",
    "tk": "THY'nin uçmadığı Laos pazarında Star Alliance ağı üzerinden Pekin aktarmalı bağlantı olanağı doğuyor; etki sınırlı.",
    "act": "Air China ile Pekin ötesi codeshare kapsamına Vientiane'nin eklenmesinin değerlendirilmesi.",
-   "added": "2026-12-01T05:21:50Z"
+   "added": "2026-12-01T05:21:50Z",
+   "hidden": true
   },
   {
    "id": "2026-11-30-ba-a380-dallas-shortened",
@@ -2256,7 +2330,8 @@
    "strat": "Transatlantik talepte sezonsallık ve A380'in yüksek yakıt maliyeti, büyük gövde kapasitesinin zirve aylara sıkıştırılmasına yol açıyor.",
    "tk": "THY'nin İstanbul–Dallas hattında Avrupa aktarmalı rakip kapasite omuz sezonlarda azalıyor; Dallas pazarında hafif olumlu.",
    "act": "Dallas hattında omuz sezon (Nisan–Mayıs, Eylül–Ekim 2027) kapasite ve fiyatlama planının gözden geçirilmesi.",
-   "added": "2026-12-01T05:21:50Z"
+   "added": "2026-12-01T05:21:50Z",
+   "hidden": true
   },
   {
    "id": "2026-11-30-cpk-atc-tower-design",
@@ -2352,7 +2427,8 @@
    "strat": "Kış operasyonlarında A220 ve GTF motorlu filolar için operasyonel risk artıyor. EASA'nın benzer bir adım atması halinde Avrupa'daki A220 operatörleri (Swiss, airBaltic, Air France) kış dakikliğinde sorun yaşayabilir.",
    "tk": "THY filosunda A220 bulunmuyor. Ancak A320neo ailesindeki PW1100G-JM (GTF) motorları için benzer buzlanma kaynaklı kısıtların gündeme gelme ihtimali izlenmeli. Zürih ve Cenevre gibi Swiss A220 ağındaki ortak pazarlarda rakip operasyonlarında kesinti olabilir.",
    "act": "FAA direktifinin GTF motor ailesinin genelini kapsayıp kapsamadığının teknik birimlerle incelenmesi; EASA'nın olası benzer adımlarının takip edilmesi.",
-   "added": "2026-12-01T05:21:50Z"
+   "added": "2026-12-01T05:21:50Z",
+   "hidden": true
   },
   {
    "id": "2026-11-30-iata-willie-walsh-sorusturmasi",
@@ -2368,7 +2444,8 @@
    "strat": "Soruşturma, THY'nin önemli codeshare ortağı IndiGo'nun üst yönetiminde itibar ve yönetişim riski yaratıyor. IATA'nın yeni yönetimi döneminde kurumsal öncelikler de değişebilir.",
    "tk": "THY–IndiGo codeshare ortaklığı (İstanbul–Delhi/Mumbai ve Hindistan iç hat beslemesi) açısından IndiGo yönetimindeki olası bir belirsizlik izlenmeli. Ortaklığın operasyonel işleyişine kısa vadede bir etkisi beklenmiyor.",
    "act": "IndiGo yönetimindeki gelişmelerin ortaklık yönetişimi açısından izlenmesi; ortaklık yol haritası ve genişleme adımlarının zamanlamasının gerektiğinde gözden geçirilmesi.",
-   "added": "2026-12-01T05:21:50Z"
+   "added": "2026-12-01T05:21:50Z",
+   "hidden": true
   },
   {
    "id": "2026-11-30-tk-2027-fleet-growth",
@@ -2496,7 +2573,8 @@
    "strat": "Phuket kış talebi güçlü; direkt Avrupa kapasitesi artıyor.",
    "tk": "Londra–Phuket'te THY'nin İstanbul aktarmalı ürününe rekabet baskısı.",
    "act": "İngiltere–Phuket O&D'de THY payının izlenmesi; NW27 için HKT frekans ve gövde planının gözden geçirilmesi.",
-   "added": "2026-11-30T12:21:23Z"
+   "added": "2026-11-30T12:21:23Z",
+   "hidden": true
   },
   {
    "id": "2026-11-30-af-seoul-extra-flights",
@@ -2528,7 +2606,8 @@
    "strat": "Uzun menzilde ürün standardı ve ücretsiz/yüksek hızlı bağlantı rekabet unsuru olmaya devam ediyor.",
    "tk": "Star Alliance ortağının ürün yenilemesi; THY'nin Crystal/kabin ve bağlantı yatırımları için kıyas noktası.",
    "act": "THY geniş gövde filosunda uydu tabanlı bağlantı seçeneklerinin rakip uygulamalarla kıyaslanması.",
-   "added": "2026-11-30T12:21:23Z"
+   "added": "2026-11-30T12:21:23Z",
+   "hidden": true
   },
   {
    "id": "2026-11-30-indigo-srinagar-incident",
@@ -2544,7 +2623,8 @@
    "strat": "Hindistan iç hat operasyonlarında kış görüş koşulları aksama riski yaratıyor.",
    "tk": "Doğrudan etkisi sınırlı; IndiGo codeshare beslemesinde kısa süreli aksama olabilir.",
    "act": "IndiGo ortak uçuş bağlantılarında kış dönemi aksaklık verilerinin izlenmesi.",
-   "added": "2026-11-30T12:21:23Z"
+   "added": "2026-11-30T12:21:23Z",
+   "hidden": true
   },
   {
    "id": "2026-11-30-flynas-faisalabad-jeddah",
@@ -2560,7 +2640,8 @@
    "strat": "Pakistan–Suudi işçi ve umre trafiğinde Suudi LCC'lerinin ikincil şehirlere yayılması sürüyor.",
    "tk": "flynas THY'nin codeshare ortağı; Pakistan–Suudi trafiği THY için dolaylı, ancak flynas ağının büyümesi ortak uçuş fırsatlarını artırıyor.",
    "act": "flynas ile mevcut codeshare kapsamında Pakistan ve Suudi bağlantılı yeni noktaların değerlendirilmesi.",
-   "added": "2026-11-30T12:21:23Z"
+   "added": "2026-11-30T12:21:23Z",
+   "hidden": true
   },
   {
    "id": "2026-11-30-breeze-cyber-monday",
@@ -2576,7 +2657,8 @@
    "strat": "ABD'de yakıt maliyetlerine rağmen kış dönemi talebini canlandırmak için agresif kampanyalar sürüyor.",
    "tk": "Doğrudan etkisi sınırlı; ABD iç hat fiyat ortamının Kuzey Amerika aktarmalı ücretlere dolaylı etkisi bulunuyor.",
    "act": "Kuzey Amerika satışlarında Cyber Monday/Travel Tuesday kampanya etkinliğinin rakip uygulamalarla kıyaslanması.",
-   "added": "2026-11-30T12:21:23Z"
+   "added": "2026-11-30T12:21:23Z",
+   "hidden": true
   },
   {
    "id": "2026-11-30-air-astana-tokyo-launch",
@@ -2640,7 +2722,8 @@
    "strat": "Avustralya–Avrupa akışında Asya hub'ları (SIN) Körfez hub'larından pay kazanıyor.",
    "tk": "Avustralya–Avrupa O&D'lerinde (SYD/MEL–Avrupa) SIN aktarmalı rakip ürün güçleniyor; TK'nın Avustralya hattı için rekabet ortamı sertleşiyor.",
    "act": "Avustralya–Avrupa O&D'lerinde Asya hub'ları üzerinden kayan payın TK ağ planı açısından incelenmesi.",
-   "added": "2026-11-30T05:55:48Z"
+   "added": "2026-11-30T05:55:48Z",
+   "hidden": true
   },
   {
    "id": "2026-11-29-china-southern-can-add-nonstop",
@@ -2720,7 +2803,8 @@
    "strat": "Etihad, Maldivler'de son mil (resort adası) bağlantısını sadakat programına bağlayarak tatil segmentinde paket değeri yaratıyor.",
    "tk": "IST–MLE hattında TK, Miles&Smiles ile ada içi bağlantı sunamıyor; Körfez üzerinden AUH aktarmalı Avrupa–Maldivler tatil trafiğinde Etihad'ın cazibesi artıyor.",
    "act": "Maldivian ve diğer yerel ada taşıyıcılarıyla interline/Miles&Smiles harcama ortaklığı olanaklarının araştırılması.",
-   "added": "2026-11-29T09:18:32Z"
+   "added": "2026-11-29T09:18:32Z",
+   "hidden": true
   },
   {
    "id": "2026-11-29-ftl-a330p2f-delivery",
@@ -2736,7 +2820,8 @@
    "strat": "Dönüştürülmüş A330P2F'ler Avrupa–Asya kargo pazarında yeni ve küçük oyuncular için düşük giriş maliyeti sağlıyor.",
    "tk": "Avrupa–Vietnam kargo pazarında Turkish Cargo için yeni bir rakip doğuyor; CDG–HAN hattında direkt freighter kapasitesi artıyor.",
    "act": "Avrupa–Vietnam kargo akışlarında Turkish Cargo fiyat ve doluluk etkisinin takip edilmesi.",
-   "added": "2026-11-29T09:18:32Z"
+   "added": "2026-11-29T09:18:32Z",
+   "hidden": true
   },
   {
    "id": "2026-11-29-air-nz-otp-october",
@@ -2752,7 +2837,8 @@
    "strat": "Operasyonel güvenilirlik, yakıt ve kapasite baskısı altında havayolları için önemli bir ürün farklılaştırıcısı olmaya devam ediyor.",
    "tk": "TK'nın IST hub dakiklik performansının Cirium aylık sıralamalarında rakiplerle kıyaslanması için referans veri.",
    "act": "Cirium aylık dakiklik sıralamalarında TK ve Körfez rakiplerinin konumunun düzenli raporlanması.",
-   "added": "2026-11-29T09:18:32Z"
+   "added": "2026-11-29T09:18:32Z",
+   "hidden": true
   },
   {
    "id": "2026-11-28-fugo-ground-handling-sanctions",
@@ -2816,7 +2902,8 @@
    "strat": "ABD'de son haftalarda art arda yaşanan yer olayları ve sistem arızaları FAA'nın ATC ve altyapı modernizasyonu talebini güçlendiriyor.",
    "tk": "Doğrudan etkisi sınırlı; ancak ABD havalimanlarında yer operasyonu güvenliği ve ATC kısıtları TK'nın ABD gateway'lerinde gecikme riskini artırabilir.",
    "act": "ABD istasyonlarında yer hizmetleri kuruluşlarıyla taksi ve apron güvenliği prosedürlerinin gözden geçirilmesi; FAA kararlarının operasyonel etkilerinin izlenmesi.",
-   "added": "2026-11-30T04:23:37Z"
+   "added": "2026-11-30T04:23:37Z",
+   "hidden": true
   },
   {
    "id": "2026-11-28-iran-war-fuel-hedging",
@@ -2880,7 +2967,8 @@
    "strat": "ABD'de taşıyıcı sayısının azalması ücretleri destekliyor; ortak seçenekleri daralıyor.",
    "tk": "ABD iç hat besleme ve interline seçenekleri azalıyor; mevcut ortaklıkların değeri artıyor.",
    "act": "ABD'deki interline/besleme ortaklarının konsolidasyon sonrası durumunun gözden geçirilmesi.",
-   "added": "2026-11-28T10:08:45Z"
+   "added": "2026-11-28T10:08:45Z",
+   "hidden": true
   },
   {
    "id": "2026-11-28-us-thanksgiving-storm",
@@ -2896,7 +2984,8 @@
    "strat": "Yoğun bayram dönemindeki hava koşulları ABD doğu kıyısı operasyonlarını aksatıyor.",
    "tk": "JFK, EWR, IAD gibi doğu kıyısı istasyonlarında bağlantı kaçırma ve rötar riski.",
    "act": "ABD doğu kıyısı istasyonlarında hafta sonu operasyon durumunun ve misafir yeniden konaklama planının gözden geçirilmesi.",
-   "added": "2026-11-28T10:08:45Z"
+   "added": "2026-11-28T10:08:45Z",
+   "hidden": true
   },
   {
    "id": "2026-11-27-reuters-fuel-shock-factbox",
@@ -2960,7 +3049,8 @@
    "strat": "Chapter 11 sürecindeki airBaltic'in kısa vadeli likiditesi güvenceye alınıyor ancak küçülme sürüyor.",
    "tk": "Riga ve Baltık pazarında airBaltic'in küçülmesi THY'nin RIX, TLL, VNO hatlarında payını artırabilir.",
    "act": "Baltık hatlarında airBaltic kapasite değişikliklerinin izlenmesi; ACMI/wet lease kapasitesi arayışında airBaltic A220 filosunun bir seçenek olarak incelenmesi.",
-   "added": "2026-11-30T12:21:23Z"
+   "added": "2026-11-30T12:21:23Z",
+   "hidden": true
   },
   {
    "id": "2026-11-27-aegean-egyptair-codeshare",
@@ -3040,7 +3130,8 @@
    "strat": "LATAM, iç pazar beslemesini güçlendirerek GRU hub'ındaki uzun menzil akışlarını destekliyor.",
    "tk": "GRU üzerinden Brezilya iç noktalarına bağlantı genişliyor; TK'nın IST–GRU seferleri için LATAM ile olası interline kapsamı potansiyel taşıyor.",
    "act": "LATAM ile interline/SPA kapsamının yeni iç noktalarla genişletilmesi olanağının araştırılması.",
-   "added": "2026-11-29T09:18:32Z"
+   "added": "2026-11-29T09:18:32Z",
+   "hidden": true
   },
   {
    "id": "2026-11-27-qantaslink-albury-gold-coast",
@@ -3056,7 +3147,8 @@
    "strat": "Avustralya iç pazarında bölgesel–tatil noktası bağlantıları talep odaklı sezonluk kapasiteyle büyüyor.",
    "tk": "TK'ya doğrudan etkisi sınırlı; Avustralya iç ağ bilgisi olarak arşivlenmesi.",
    "act": "Doğrudan aksiyon gerekmemesi; Avustralya pazar notlarına eklenmesi.",
-   "added": "2026-11-29T09:18:32Z"
+   "added": "2026-11-29T09:18:32Z",
+   "hidden": true
   },
   {
    "id": "2026-11-27-ryanair-linz-girona",
@@ -3072,7 +3164,8 @@
    "strat": "Ryanair, ikincil Avrupa havalimanlarında küçük ölçekli büyümeyi sürdürüyor.",
    "tk": "TK'ya doğrudan etkisi sınırlı; Avusturya pazarında LCC varlığının izlenmesi açısından not.",
    "act": "Avusturya ikincil havalimanlarındaki LCC kapasite gelişiminin pazar notlarına eklenmesi.",
-   "added": "2026-11-29T09:18:32Z"
+   "added": "2026-11-29T09:18:32Z",
+   "hidden": true
   },
   {
    "id": "2026-11-27-aerolineas-curacao-cartagena",
@@ -3088,7 +3181,8 @@
    "strat": "Arjantin'den Karayipler'e tatil kapasitesi yıl geneline yayılıyor.",
    "tk": "TK'nın EZE/Karayip pazarlarına doğrudan etkisi sınırlı; Latin Amerika iç bağlantı bilgisi.",
    "act": "Doğrudan aksiyon gerekmemesi; Latin Amerika ağ notlarına eklenmesi.",
-   "added": "2026-11-29T09:18:32Z"
+   "added": "2026-11-29T09:18:32Z",
+   "hidden": true
   },
   {
    "id": "2026-11-27-batik-trichy",
@@ -3104,7 +3198,8 @@
    "strat": "Malezya–Güney Hindistan VFR/işçi trafiğinde LCC kapasitesi artıyor.",
    "tk": "TK'ya doğrudan etkisi sınırlı; Güney Hindistan–Güneydoğu Asya pazar yapısı bilgisi.",
    "act": "Doğrudan aksiyon gerekmemesi; Hindistan ağ notlarına eklenmesi.",
-   "added": "2026-11-29T09:18:32Z"
+   "added": "2026-11-29T09:18:32Z",
+   "hidden": true
   },
   {
    "id": "2026-11-27-norse-atlantic-bankruptcy",
@@ -3152,7 +3247,8 @@
    "strat": "EASA kapasitesi, yeni uçak tipleri ve tadilatların (kabin, yakıt verimliliği) devreye alınma hızını belirliyor.",
    "tk": "Yeni kabin ürünü ve tip tadilatlarında EASA onay sürelerinin uzaması THY'nin ürün takvimlerini geciktirebilir.",
    "act": "Planlanan kabin ve tadilat projelerinde EASA onay sürelerinin takvimlere tampon olarak yansıtılması.",
-   "added": "2026-11-28T09:15:49Z"
+   "added": "2026-11-28T09:15:49Z",
+   "hidden": true
   },
   {
    "id": "2026-11-27-tui-gatwick-zanzibar-nw27",
@@ -3168,7 +3264,8 @@
    "strat": "Zanzibar, Avrupa tatil pazarında hızla büyüyen bir uzun menzil destinasyonu haline geliyor; doğrudan charter kapasitesi aktarmalı trafiği azaltabilir.",
    "tk": "THY'nin İngiltere–Zanzibar aktarmalı trafiğinde (LGW/LHR–IST–ZNZ) doğrudan rekabet.",
    "act": "İngiltere çıkışlı Zanzibar trafiğinde THY payının ve fiyat seviyesinin NW27 öncesi gözden geçirilmesi.",
-   "added": "2026-11-28T09:15:49Z"
+   "added": "2026-11-28T09:15:49Z",
+   "hidden": true
   },
   {
    "id": "2026-11-27-hk-express-nantong",
@@ -3184,7 +3281,8 @@
    "strat": "Cathay Group, Hong Kong merkezini Çin anakarasındaki ikincil şehirlerle besleyerek uzun menzil transfer trafiğini güçlendiriyor.",
    "tk": "Çin ikincil şehirlerinden Avrupa'ya HKG üzerinden aktarma seçenekleri artıyor; THY'nin Çin ağı için dolaylı rekabet.",
    "act": "Çin ikincil şehir pazarlarında HKG aktarmalı rekabetin O&D verileriyle izlenmesi.",
-   "added": "2026-11-28T09:15:49Z"
+   "added": "2026-11-28T09:15:49Z",
+   "hidden": true
   },
   {
    "id": "2026-11-27-starflyer-kitakyushu-taipei",
@@ -3200,7 +3298,8 @@
    "strat": "Japonya–Tayvan bölgesel pazarında kapasite büyümesi sürüyor.",
    "tk": "Doğrudan etkisi sınırlı; Japonya bölgesel pazarlarındaki talep canlılığının göstergesi.",
    "act": "Japonya–Tayvan pazar büyümesinin Asya ağ planlamasında arka plan verisi olarak izlenmesi.",
-   "added": "2026-11-28T09:15:49Z"
+   "added": "2026-11-28T09:15:49Z",
+   "hidden": true
   },
   {
    "id": "2026-11-27-starflyer-kitakyushu-kaohsiung",
@@ -3216,7 +3315,8 @@
    "strat": "Japon bölgesel taşıyıcıları Tayvan'ın ikincil şehirlerine açılarak uluslararası ağlarını genişletiyor.",
    "tk": "Doğrudan etkisi sınırlı; Tayvan pazarındaki kapasite artışının genel göstergesi.",
    "act": "Tayvan pazarına yönelik kapasite eğilimlerinin TPE hattı talep tahminlerinde dikkate alınması.",
-   "added": "2026-11-28T09:15:49Z"
+   "added": "2026-11-28T09:15:49Z",
+   "hidden": true
   },
   {
    "id": "2026-11-27-tk-nw27-tokyo-aircraft",
@@ -3280,7 +3380,8 @@
    "strat": "Mısır'da düşük maliyetli kapasite artıyor.",
    "tk": "CAI çıkışlı Körfez ve bölgesel O&D'lerde fiyat baskısı oluşabilir; IST–CAI talebine dolaylı etki.",
    "act": "Kahire pazarında LCC kapasitesinin aylık izlenmesi.",
-   "added": "2026-11-27T13:22:27Z"
+   "added": "2026-11-27T13:22:27Z",
+   "hidden": true
   },
   {
    "id": "2026-11-27-air-algerie-warsaw",
@@ -3296,7 +3397,8 @@
    "strat": "Kuzey Afrika–Orta/Doğu Avrupa arasında direkt bağlantılar artıyor.",
    "tk": "ALG–WAW O&D'sinde IST aktarmalı THY trafiği direkt seçenekle karşılaşacak.",
    "act": "ALG–WAW aktarma hacminin kontrol edilmesi; NS27 fiyatlamasında direkt rakibin dikkate alınması.",
-   "added": "2026-11-27T13:22:27Z"
+   "added": "2026-11-27T13:22:27Z",
+   "hidden": true
   },
   {
    "id": "2026-11-27-nouvelair-stockholm",
@@ -3312,7 +3414,8 @@
    "strat": "İskandinavya–Kuzey Afrika tatil pazarında direkt arz artıyor.",
    "tk": "ARN–TUN/MIR O&D'lerinde IST aktarmalı trafik sınırlı ölçüde etkilenebilir.",
    "act": "İskandinavya–Tunus aktarma payının izlenmesi.",
-   "added": "2026-11-27T13:22:27Z"
+   "added": "2026-11-27T13:22:27Z",
+   "hidden": true
   },
   {
    "id": "2026-11-27-norse-787-lease-terminations",
@@ -3376,7 +3479,8 @@
    "strat": "Hub havalimanları maliyet desteğiyle trafiği korumaya çalışıyor; AMS'nin rekabet gücü artıyor.",
    "tk": "AMS üzerinden aktarmada KLM'nin maliyet dezavantajı kısmen azalıyor.",
    "act": "AMS hattında havalimanı maliyetlerinin ve olası teşviklerin gözden geçirilmesi.",
-   "added": "2026-11-27T12:00:00Z"
+   "added": "2026-11-27T12:00:00Z",
+   "hidden": true
   },
   {
    "id": "2026-11-27-kenya-airways-profit-warning",
@@ -3392,7 +3496,8 @@
    "strat": "Doğu Afrika'nın ana hub taşıyıcısı zayıflıyor; bölgede kapasite artışı yavaşlayabilir.",
    "tk": "Doğu Afrika–Avrupa trafiğinde TK'nın konumu güçlenebilir; NBO hattında rekabet baskısı azalır.",
    "act": "NBO ve Doğu Afrika O&D'lerinde KQ kapasite kesintilerinin izlenmesi; fırsat oluşması halinde frekans artışının değerlendirilmesi.",
-   "added": "2026-11-27T12:00:00Z"
+   "added": "2026-11-27T12:00:00Z",
+   "hidden": true
   },
   {
    "id": "2026-11-26-dubai-airports-foreign-carriers",
@@ -3424,7 +3529,8 @@
    "strat": "Emirates, toparlanma dönemine ekip kapasitesiyle hazır girmeyi hedefliyor; pilot pazarında rekabet sürecek.",
    "tk": "Emirates'in yüksek ücret paketleriyle (direkt kaptan için yıllık 1,185 milyon AED'ye kadar) pilot ve kabin ekibi talebi, TK'nın deneyimli personel tutma maliyetini artırabilir.",
    "act": "TK pilot ve kabin ekibi ayrılma oranlarının Körfez taşıyıcılarının işe alım dönemleriyle birlikte izlenmesi; ücret ve yan hak karşılaştırmasının güncellenmesi.",
-   "added": "2026-11-30T04:23:37Z"
+   "added": "2026-11-30T04:23:37Z",
+   "hidden": true
   },
   {
    "id": "2026-11-26-easyjet-six-2027-routes",
@@ -3440,7 +3546,8 @@
    "strat": "easyJet, Yunan adaları ve Paris Orly ile İngiltere çıkışlı tatil ve kısa mesafe ağını genişletiyor.",
    "tk": "İngiltere–Yunanistan tatil pazarındaki büyüme, aynı müşteri tabanını hedefleyen İngiltere–Türkiye kıyı (SunExpress/AJet) trafiğiyle rekabet ediyor.",
    "act": "İngiltere–Ege tatil pazarında Yunan adalarına karşı Türkiye kıyı noktalarının kapasite payının izlenmesi.",
-   "added": "2026-11-29T09:18:32Z"
+   "added": "2026-11-29T09:18:32Z",
+   "hidden": true
   },
   {
    "id": "2026-11-26-loganair-iom-belfast",
@@ -3456,7 +3563,8 @@
    "strat": "İngiltere bölgesel pazarında küçük ölçekli bağlantı onarımı.",
    "tk": "TK'ya doğrudan etkisi yok; bilgi amaçlı arşiv kaydı.",
    "act": "Doğrudan aksiyon gerekmemesi.",
-   "added": "2026-11-29T09:18:32Z"
+   "added": "2026-11-29T09:18:32Z",
+   "hidden": true
   },
   {
    "id": "2026-11-26-copa-porlamar",
@@ -3472,7 +3580,8 @@
    "strat": "Venezuela pazarı yeniden açılıyor; Copa ve Arajet gibi taşıyıcılar bölgesel hub'lar üzerinden kapasite ekliyor.",
    "tk": "Star Alliance ortağı Copa'nın Venezuela ağı, TK'nın Latin Amerika bağlantıları (PTY üzerinden) için ileri bağlantı imkânı sunuyor.",
    "act": "Copa ile codeshare/interline kapsamına Venezuela noktalarının eklenmesi olanağının incelenmesi.",
-   "added": "2026-11-29T09:18:32Z"
+   "added": "2026-11-29T09:18:32Z",
+   "hidden": true
   },
   {
    "id": "2026-11-26-kuwait-drone-attack-diversions",
@@ -3552,7 +3661,8 @@
    "strat": "İtalya'da bölgesel/PSO pazarı büyüyor.",
    "tk": "THY ağına doğrudan etkisi yok.",
    "act": "Bilgi amaçlı takip.",
-   "added": "2026-11-27T13:30:59Z"
+   "added": "2026-11-27T13:30:59Z",
+   "hidden": true
   },
   {
    "id": "2026-11-26-air-corsica-bordeaux",
@@ -3568,7 +3678,8 @@
    "strat": "Fransa iç pazarında bölgesel bağlantılar artıyor.",
    "tk": "THY ağına doğrudan etkisi yok.",
    "act": "Bilgi amaçlı takip.",
-   "added": "2026-11-27T13:30:59Z"
+   "added": "2026-11-27T13:30:59Z",
+   "hidden": true
   },
   {
    "id": "2026-11-26-chalair-madrid-seo-de-urgel",
@@ -3584,7 +3695,8 @@
    "strat": "Andorra bölgesine kış turizmi bağlantısı güçleniyor.",
    "tk": "THY ağına doğrudan etkisi yok; MAD aktarmalı Andorra trafiği için bilgi.",
    "act": "Bilgi amaçlı takip.",
-   "added": "2026-11-27T13:30:59Z"
+   "added": "2026-11-27T13:30:59Z",
+   "hidden": true
   },
   {
    "id": "2026-11-26-dubai-al-maktoum-contracts",
@@ -3632,7 +3744,8 @@
    "strat": "Pegasus'un Orta Avrupa'daki yeni platformu tur operatörü pazarında büyümeyi sürdürüyor.",
    "tk": "Pegasus grubunun Avrupa içi charter gücü artıyor; Polonya tatil pazarında Türkiye'ye rakip destinasyonlara da kapasite gidiyor.",
    "act": "Pegasus/Smartwings'in Polonya ve Çekya NS27 planlarının aylık izlenmesi.",
-   "added": "2026-11-27T13:22:27Z"
+   "added": "2026-11-27T13:22:27Z",
+   "hidden": true
   },
   {
    "id": "2026-11-26-virgin-australia-doha-2nd-daily",
@@ -3696,7 +3809,8 @@
    "strat": "Afrika taşıyıcıları uzun menzil dönüşü için ACMI'ye yöneliyor; Avrupa ACMI geniş gövde kapasitesi sıkışıyor.",
    "tk": "Harare–Londra direkt seçeneği, IST aktarmalı Zimbabve–Birleşik Krallık trafiğini zayıflatabilir; ACMI geniş gövde arzı daralıyor.",
    "act": "Afrika–İngiltere aktarma payının izlenmesi; kış döneminde ACMI geniş gövde ihtiyacı olursa piyasa müsaitliğinin erken kontrol edilmesi.",
-   "added": "2026-11-27T13:22:27Z"
+   "added": "2026-11-27T13:22:27Z",
+   "hidden": true
   },
   {
    "id": "2026-11-26-air-cairo-cologne",
@@ -3712,7 +3826,8 @@
    "strat": "Almanya–Mısır tatil pazarında charter/LCC kapasitesi büyüyor.",
    "tk": "CGN–Mısır O&D'lerinde IST aktarma ve SunExpress tatil trafiğiyle rekabet artar.",
    "act": "Almanya–Mısır kapasitesinin NS27 için takip edilmesi; SunExpress/AJet ile paylaşılması.",
-   "added": "2026-11-27T13:22:27Z"
+   "added": "2026-11-27T13:22:27Z",
+   "hidden": true
   },
   {
    "id": "2026-11-26-luxair-riga",
@@ -3728,7 +3843,8 @@
    "strat": "Küçük Avrupa hub'ları noktadan noktaya bağlantılarını çeşitlendiriyor.",
    "tk": "THY ağı açısından sınırlı etki; LUX–RIX trafiğinde IST aktarması zaten marjinal.",
    "act": "Bilgi amaçlı takip.",
-   "added": "2026-11-27T13:22:27Z"
+   "added": "2026-11-27T13:22:27Z",
+   "hidden": true
   },
   {
    "id": "2026-11-26-royal-jordanian-dallas",
@@ -3744,7 +3860,8 @@
    "strat": "Levant–ABD pazarında kapasite dalgalanıyor.",
    "tk": "AMM/Levant–ABD O&D'lerinde IST–DFW aktarma talebine sınırlı etki.",
    "act": "Levant–ABD ücretlerinin kontrol edilmesi.",
-   "added": "2026-11-27T13:22:27Z"
+   "added": "2026-11-27T13:22:27Z",
+   "hidden": true
   },
   {
    "id": "2026-11-26-norse-atlantic-suspends",
@@ -3888,7 +4005,8 @@
    "strat": "Lufthansa Grubu'nun LCC kolu Almanya–İtalya noktadan noktaya ağını genişletiyor.",
    "tk": "TK'ya doğrudan etkisi sınırlı; SunExpress ortağı Eurowings'in kapasite önceliklerine dair sinyal.",
    "act": "Doğrudan aksiyon gerekmemesi; Eurowings ağ planı notlarına eklenmesi.",
-   "added": "2026-11-29T09:18:32Z"
+   "added": "2026-11-29T09:18:32Z",
+   "hidden": true
   },
   {
    "id": "2026-11-25-gulf-air-25-extra-flights",
@@ -3904,7 +4022,8 @@
    "strat": "Körfez taşıyıcıları yılsonu zirvesinde talep toparlanmasını ek seferlerle karşılıyor.",
    "tk": "LHR–Asya ve Avrupa–Maldivler/Sri Lanka akışlarında IST aktarmalı TK ürününe sezonluk rekabet artıyor.",
    "act": "Yılsonu zirvesinde LHR–BKK ve Avrupa–MLE/CMB O&D'lerinde TK fiyatlamasının izlenmesi.",
-   "added": "2026-11-29T09:18:32Z"
+   "added": "2026-11-29T09:18:32Z",
+   "hidden": true
   },
   {
    "id": "2026-11-25-air-transat-tk-codeshare-beirut-colombo",
@@ -3936,7 +4055,8 @@
    "strat": "Havalimanı ve havayolu dijital kanallarına yönelik siber riskler artıyor (son aylarda MAG ve Amadeus vakaları da yaşandı).",
    "tk": "LGW operasyonu doğrudan etkilenmese de THY'nin ortak sistem ve üçüncü taraf entegrasyonlarında siber risk değerlendirmesi önem kazanıyor.",
    "act": "Üçüncü taraf (havalimanı/GDS) entegrasyon risklerinin bilgi güvenliği ekibiyle gözden geçirilmesi.",
-   "added": "2026-11-27T13:22:27Z"
+   "added": "2026-11-27T13:22:27Z",
+   "hidden": true
   },
   {
    "id": "2026-11-25-fitch-leasing-outlook",
@@ -4000,7 +4120,8 @@
    "strat": "Ticaret politikası uçak fiyatlarını ve bölgesel jet tedarik zincirini etkileyebilir.",
    "tk": "Doğrudan etkisi sınırlı; E-Jet işleten ortak/rakiplerin maliyetleri artabilir.",
    "act": "Tarife riskinin filo planı gözlem listesine alınması.",
-   "added": "2026-11-27T12:00:00Z"
+   "added": "2026-11-27T12:00:00Z",
+   "hidden": true
   },
   {
    "id": "2026-11-25-klm-sofia-shannon-milan",
@@ -4016,7 +4137,8 @@
    "strat": "KLM küçük gövdeli E2'lerle ikincil pazarlara açılıyor.",
    "tk": "Bulgaristan–Asya/Afrika aktarma trafiğinde AMS alternatifi güçleniyor; SOF'ta TK rekabeti artar.",
    "act": "SOF O&D'lerinde TK payının ve fiyatının izlenmesi.",
-   "added": "2026-11-27T12:00:00Z"
+   "added": "2026-11-27T12:00:00Z",
+   "hidden": true
   },
   {
    "id": "2026-11-25-easyjet-meta-ai-booking",
@@ -4080,7 +4202,8 @@
    "strat": "Smartwings, Prag'da tarifeli iş/VFR ağına ağırlık vererek charter dışı gelir arıyor.",
    "tk": "Prag–Dubai dönüşü, Çekya–Körfez ötesi trafikte IST aktarmalı TK ürünü için ek rekabet oluşturuyor.",
    "act": "Çekya–BAE ve Çekya–Asya O&D'lerinde TK pay değişiminin izlenmesi.",
-   "added": "2026-11-29T09:18:32Z"
+   "added": "2026-11-29T09:18:32Z",
+   "hidden": true
   },
   {
    "id": "2026-11-24-arajet-venezuela",
@@ -4096,7 +4219,8 @@
    "strat": "Venezuela pazarının açılmasıyla bölgesel LCC'ler hub bağlantılı kapasite ekliyor.",
    "tk": "TK'nın Karakas seferleri için Karayip–Venezuela rekabeti artıyor; Venezuela pazarına ilgi yükseliyor.",
    "act": "Venezuela pazarında TK CCS seferlerinin doluluk ve ücret eğiliminin izlenmesi.",
-   "added": "2026-11-29T09:18:32Z"
+   "added": "2026-11-29T09:18:32Z",
+   "hidden": true
   },
   {
    "id": "2026-11-24-oman-five-asas",
@@ -4112,7 +4236,8 @@
    "strat": "Körfez ülkeleri ikili anlaşma ağlarını genişleterek taşıyıcılarına uzun vadeli trafik hakları güvence altına alıyor.",
    "tk": "Türkiye'nin ikili anlaşma ağıyla karşılaştırma için referans; Afrika ve Amerika'da hak rekabeti sürüyor.",
    "act": "Türkiye'nin Batı Afrika ve Karayipler'deki ikili anlaşma kapsamının gözden geçirilmesi.",
-   "added": "2026-11-29T09:18:32Z"
+   "added": "2026-11-29T09:18:32Z",
+   "hidden": true
   },
   {
    "id": "2026-11-24-frontier-mci-mco",
@@ -4128,7 +4253,8 @@
    "strat": "ABD iç pazarında ULCC'ler tatil hatlarında rekabeti sürdürüyor.",
    "tk": "TK'ya doğrudan etkisi yok; ABD iç pazar bilgisi.",
    "act": "Doğrudan aksiyon gerekmemesi.",
-   "added": "2026-11-29T09:18:32Z"
+   "added": "2026-11-29T09:18:32Z",
+   "hidden": true
   },
   {
    "id": "2026-11-24-swire-cathay-stake-35",
@@ -4208,7 +4334,8 @@
    "strat": "Sidney'nin yeni havalimanında ilk hamle avantajı; Avustralya–Avrupa aktarmasında SIN hub'ı güçleniyor.",
    "tk": "Avustralya–Avrupa pazarında SIA rekabeti artıyor; TK'nın SYD/MEL ağı için yeni havalimanı fırsatı değerlendirilebilir.",
    "act": "Western Sydney (WSI) havalimanına giriş fizibilitesinin Avustralya ağ stratejisi kapsamında incelenmesi.",
-   "added": "2026-11-27T12:00:00Z"
+   "added": "2026-11-27T12:00:00Z",
+   "hidden": true
   },
   {
    "id": "2026-11-24-qatar-malta-resume",
@@ -4224,7 +4351,8 @@
    "strat": "QR kriz döneminde kapattığı noktaları kademeli olarak geri açıyor.",
    "tk": "Malta–Asya aktarma pazarında QR'nin dönüşü TK için rekabet.",
    "act": "MLA O&D'lerinde TK fiyatının ve payının izlenmesi.",
-   "added": "2026-11-27T12:00:00Z"
+   "added": "2026-11-27T12:00:00Z",
+   "hidden": true
   },
   {
    "id": "2026-11-24-belgian-atc-strike",
@@ -4272,7 +4400,8 @@
    "strat": "Brezilya–ABD Batı Kıyısı bağlantılarında ittifak dışı interline ağları güçleniyor.",
    "tk": "TK'ya doğrudan etkisi sınırlı; Alaska'nın uluslararası ortaklık stratejisine dair sinyal.",
    "act": "Alaska Airlines ile interline/codeshare olanaklarının TK'nın ABD Batı Kıyısı ağı için incelenmesi.",
-   "added": "2026-11-29T09:18:32Z"
+   "added": "2026-11-29T09:18:32Z",
+   "hidden": true
   },
   {
    "id": "2026-11-23-saudi-flight-cancellations-status",
@@ -4352,7 +4481,8 @@
    "strat": "ABD–İsrail pazarı toparlanırken yerel taşıyıcılar ABD ortaklarıyla ağ genişletiyor.",
    "tk": "ABD–İsrail aktarma trafiğinde direkt ürün güçleniyor.",
    "act": "TLV O&D'lerinde TK durumunun izlenmesi.",
-   "added": "2026-11-27T12:00:00Z"
+   "added": "2026-11-27T12:00:00Z",
+   "hidden": true
   },
   {
    "id": "2026-11-22-tk-december-schedule-cut",
@@ -4448,7 +4578,8 @@
    "strat": "Southwest uluslararası besleme ortaklıklarını hızla çoğaltıyor; ABD iç pazarına erişim için yeni bir kanal.",
    "tk": "Southwest ile benzer bir interline anlaşması TK'nın ABD iç hat besleme ağını genişletebilir.",
    "act": "Southwest ile interline anlaşması fizibilitesinin değerlendirilmesi.",
-   "added": "2026-11-27T12:30:00Z"
+   "added": "2026-11-27T12:30:00Z",
+   "hidden": true
   },
   {
    "id": "2026-11-18-oman-air-salamair-codeshare",
@@ -4464,7 +4595,8 @@
    "strat": "Umman, tam hizmet ve LCC ağını birleştirerek Maskat'ı bölgesel aktarma noktası olarak güçlendiriyor.",
    "tk": "Umman–Güney Asya/Doğu Afrika aktarmasında küçük ölçekli rekabet.",
    "act": "MCT bağlantılı O&D'lerin takip listesine alınması.",
-   "added": "2026-11-27T12:30:00Z"
+   "added": "2026-11-27T12:30:00Z",
+   "hidden": true
   },
   {
    "id": "2026-11-17-airfrance-riyadh-suspension",
@@ -4496,7 +4628,8 @@
    "strat": "Çinli taşıyıcılar Kuzey Amerika ağını yeniden kuruyor.",
    "tk": "Kanada–Çin trafiğinde IST aktarmasına direkt rekabet.",
    "act": "YUL–Çin O&D'lerinde TK payının izlenmesi.",
-   "added": "2026-11-27T12:30:00Z"
+   "added": "2026-11-27T12:30:00Z",
+   "hidden": true
   },
   {
    "id": "2026-11-17-dxb-9m-traffic",
@@ -4640,7 +4773,8 @@
    "strat": "Afrikalı taşıyıcılar kalıcı filo yerine kış sezonu için ACMI ile esnek kapasite ekliyor; Dubai talebi yeniden canlanıyor.",
    "tk": "Doğu Afrika–Körfez trafiğinde rekabet; KGL hattında TK'nın aktarma akışına sınırlı etki.",
    "act": "KGL ve Doğu Afrika O&D'lerinde Körfez rotalı rakip kapasitenin izlenmesi.",
-   "added": "2026-11-27T11:00:00Z"
+   "added": "2026-11-27T11:00:00Z",
+   "hidden": true
   },
   {
    "id": "2026-11-11-tk-codeshare-sichuan-airchina",
@@ -5200,7 +5334,8 @@
    "strat": "Avrupa LCC'lerinde büyüme sürüyor ama teslimat ve maliyet kısıtları hedefleri aşağı çekiyor.",
    "tk": "Avrupa–Türkiye leisure pazarında LCC rekabeti; AJet konumlandırması için referans.",
    "act": "Ryanair'in Türkiye ve Doğu Akdeniz kapasite planlarının izlenmesi.",
-   "added": "2026-11-27T12:00:00Z"
+   "added": "2026-11-27T12:00:00Z",
+   "hidden": true
   },
   {
    "id": "2026-08-12-air-india-resume-international",
@@ -5696,7 +5831,8 @@
    "strat": "Qantas, Avustralya'dan ikincil uzun menzil noktalara direkt bağlantıyla ağını genişletiyor.",
    "tk": "Doğrudan etkisi sınırlı; Qantas'ın direkt ağ stratejisinin bir parçası olarak izlenmeli.",
    "act": "Bu hattın Avustralya ağ stratejisi takibinde not edilmesi.",
-   "added": "2026-11-27T12:00:00Z"
+   "added": "2026-11-27T12:00:00Z",
+   "hidden": true
   },
   {
    "id": "2026-02-19-air-canada-pegasus-interline",
@@ -5808,7 +5944,8 @@
    "strat": "ABD'de leisure/ULCC segmentinde konsolidasyon hızlanıyor; ağ çakışmasının az olması onay sürecini kolaylaştırabilir.",
    "tk": "Doğrudan etkisi sınırlı; ABD iç hat besleme ortaklıkları açısından izlenmeli.",
    "act": "ABD'deki interline/codeshare besleme ortaklarının konsolidasyonunun takip edilmesi.",
-   "added": "2026-11-27T12:00:00Z"
+   "added": "2026-11-27T12:00:00Z",
+   "hidden": true
   },
   {
    "id": "2026-01-07-indigo-a321xlr-athens",
