@@ -1,6 +1,6 @@
 {
- "lastRun": "2026-12-04T04:34:38Z",
- "note": "15 yeni haber eklendi · arşivde toplam 243",
+ "lastRun": "2026-12-04T12:12:16Z",
+ "note": "1 yeni haber eklendi · arşivde toplam 244",
  "items": [
   {
    "id": "2026-12-04-jfk-terminal-6-acildi",
@@ -33,6 +33,22 @@
    "tk": "TK'nın Star Alliance ortağı Asiana ile olan codeshare ve aktarma bağlantıları (İstanbul–Seul ve Kore–Avrupa/Orta Doğu akışları) sona eriyor; Kore pazarında rekabet ve ortaklık yapısı değişiyor.",
    "act": "Asiana codeshare'lerinin sona ermesinin İstanbul–Seul ve Kore bağlantılı gelir üzerindeki etkisinin ölçülmesi; Kore pazarında satış ve dağıtım stratejisinin entegre KE yapısına göre güncellenmesi.",
    "added": "2026-12-04T04:34:38Z"
+  },
+  {
+   "id": "2026-12-04-bae-tasiyicilari-aralik-51-sefer",
+   "d": "2026-12-04",
+   "src": "Gulf News",
+   "srcType": "Medya",
+   "topic": "Utilizasyon & Kapasite",
+   "pri": "D",
+   "impact": "-",
+   "url": "https://gulfnews.com/business/aviation/uae-airlines-to-add-51-weekly-flights-to-14-destinations-in-december-1.500771068",
+   "title": "BAE havayolları Aralık'ta 14 noktaya haftada 51 ek sefer koyuyor",
+   "sum": "Gulf News'e göre BAE taşıyıcıları (Emirates, Etihad, flydubai, Air Arabia) Aralık 2026'da 14 noktaya toplam haftada 51 ek sefer ekliyor. Artış, bölgedeki Suudi Arabistan iptalleri ve gerginliklere rağmen Körfez taşıyıcılarının kış sezonunda kapasite büyütmeyi sürdürdüğünü gösteriyor.",
+   "strat": "Körfez taşıyıcılarının yüksek talep dönemi olan Aralık'ta frekans eklemesi, aktarma pazarında (Avrupa–Asya, Afrika, Güney Asya) fiyat ve kapasite baskısını artırabilir.",
+   "tk": "TK'nın Dubai/Abu Dabi üzerinden rekabet ettiği Avrupa–Güney Asya, Avrupa–Doğu Afrika ve Orta Asya aktarma O&D'lerinde ek kapasite baskısı oluşabilir; TK'nın Aralık'ta bazı Avrupa frekanslarını azalttığı dönemde rakip kapasite artışı pay kaybı riski taşıyor.",
+   "act": "Eklenen 14 noktanın ve frekansların TK'nın aktarma O&D'leriyle çakışmasının incelenmesi; çakışan pazarlarda Aralık–Ocak rezervasyon ve fiyat eğilimlerinin rakip kapasiteye göre karşılaştırılması.",
+   "added": "2026-12-04T12:12:16Z"
   },
   {
    "id": "2026-12-03-flydubai-tel-aviv-seferleri-basladi",
