@@ -1,7 +1,39 @@
 {
- "lastRun": "2026-12-05T09:20:00Z",
- "note": "12 yeni haber eklendi · arşivde toplam 256",
+ "lastRun": "2026-12-06T09:16:21Z",
+ "note": "4 yeni haber eklendi · arşivde toplam 260",
  "items": [
+  {
+   "id": "2026-12-06-husi-suudi-hava-sahasi-uyarisi",
+   "d": "2026-12-06",
+   "src": "Gulf News / The Contrail",
+   "srcType": "Medya",
+   "topic": "Regülasyon & Hava Sahası",
+   "pri": "Y",
+   "impact": "±",
+   "url": "https://gulfnews.com/uae/middle-east-war-5-things-uae-residents-need-to-know-today-dec-6-2026-1.500772934",
+   "title": "Husiler havayollarını uyardı: Mekke ve Medine dışında Suudi hava sahası 'güvensiz'",
+   "sum": "Husi sözcüsü 5 Aralık'ta Suudi hava sahasının Mekke ve Medine hariç önümüzdeki saatlerde askeri operasyon alanı olacağını açıkladı; 6 Aralık sabahı Riyad bölgesine atılan iki İHA düşürüldü. Gulf News uyarının resmi bir hava sahası kapanması olmadığını vurguluyor; 1 Aralık'ta Riyad ve Dammam'a inişler geçici olarak durdurulmuştu. EASA'nın Suudi hava sahası için çatışma bölgesi bülteni 31 Ocak 2027'ye kadar geçerli.",
+   "strat": "Suudi hava sahası riskinin tırmanması Körfez–Avrupa ve Asya–Avrupa geçiş rotalarını, Riyad/Dammam talebini ve sigorta maliyetlerini doğrudan etkiliyor; pek çok Avrupa ve Asya taşıyıcısı Riyad seferlerini Ocak 2027'ye kadar askıya almış durumda.",
+   "tk": "TK'nın Riyad, Dammam, Cidde, Medine seferleri ile Suudi hava sahasını kullanan Körfez/Hint Okyanusu–Afrika hatları (ör. İstanbul–Doğu Afrika, Maldivler) için operasyonel ve güvenlik riski; buna karşılık rakiplerin askıya almaları İstanbul aktarmalı Suudi O&D'lerinde pay fırsatı da yaratıyor.",
+   "act": "Suudi hava sahasından kaçınan alternatif rotaların blok süre ve yakıt etkisinin hesaplanması; Riyad/Dammam seferleri için güvenlik değerlendirmesinin güncellenmesi ve Mekke/Medine (Umre) trafiğinin ayrı senaryo ile planlanması.",
+   "added": "2026-12-06T09:16:21Z"
+  },
+  {
+   "id": "2026-12-06-air-india-bengaluru-heathrow-787-premium",
+   "d": "2026-12-06",
+   "src": "Asian Aviation",
+   "srcType": "Medya",
+   "topic": "Kabin & Ürün",
+   "pri": "O",
+   "impact": "-",
+   "url": "https://asianaviation.com/posts/airline-news-in-brief-06-december-2026",
+   "title": "Air India, 1 Ocak'tan Bengaluru–Heathrow'da yenilenmiş 787-8 kullanacak; tüm Hindistan–Heathrow seferleri yeni kabinli",
+   "sum": "Air India, 1 Ocak 2027'den haftalık 7 Bengaluru–Londra Heathrow seferinde 20 business, 25 premium ekonomi ve 205 ekonomi koltuklu yenilenmiş 787-8 kullanacak; hatta premium ekonomi ilk kez sunuluyor. Delhi, Mumbai ve Bengaluru'dan Heathrow'a haftalık 49 seferin tamamı Ocak 2027'den yeni ya da yenilenmiş kabinle uçacak.",
+   "strat": "Air India, Hindistan–Birleşik Krallık direkt pazarında ürün açığını kapatarak aktarmalı taşıyıcılardan pay geri almayı hedefliyor; premium ekonomi segmenti öne çıkıyor.",
+   "tk": "İstanbul üzerinden Hindistan–Londra/Avrupa aktarma akışında (Bengaluru, Delhi, Mumbai) TK'nın fiyat ve ürün avantajı daralabilir; özellikle kurumsal ve premium yolcuda baskı artabilir.",
+   "act": "Hindistan–İngiltere O&D'lerinde TK aktarma payı ve getiri eğiliminin izlenmesi; Hindistan hatlarında premium ekonomi/Business ürün konumlandırmasının ve fiyat farkının gözden geçirilmesi.",
+   "added": "2026-12-06T09:16:21Z"
+  },
   {
    "id": "2026-12-05-iba-yakit-soku-2027-iflas",
    "d": "2026-12-05",
@@ -241,6 +273,22 @@
    "tk": "Almanya ve Avrupa çıkışlı Asya/Orta Doğu aktarma pazarlarında LH'nin maliyet baskısı, TK'nın İstanbul üzerinden fiyat rekabetinde avantajını koruyor.",
    "act": "Lufthansa'nın yeniden yapılanma adımlarının ve olası kapasite kesintilerinin Almanya–Asya O&D'lerindeki etkisinin takip edilmesi.",
    "added": "2026-12-05T09:20:00Z"
+  },
+  {
+   "id": "2026-12-04-klm-aralik-92-uzun-menzil-iptal",
+   "d": "2026-12-04",
+   "src": "The Brussels Times",
+   "srcType": "Medya",
+   "topic": "Utilizasyon & Kapasite",
+   "pri": "O",
+   "impact": "+",
+   "url": "https://www.brusselstimes.com/2436457/klm-cancels-almost-100-holiday-season-flights",
+   "title": "KLM, uçak sıkıntısı nedeniyle Aralık'ın son iki haftasında 92 uzun menzil seferi iptal ediyor",
+   "sum": "KLM, hasarlı uçaklar ve yedek parça eksikliği nedeniyle bakımların uzaması sonucu Aralık'ın son iki haftasında 92 uzun menzil seferini iptal ediyor. İptaller yolcuların yeniden rezervasyonunun kolay olduğu, günde birden fazla sefer yapılan hatlara yoğunlaştırıldı.",
+   "strat": "Tedarik zinciri ve MRO darboğazı Avrupa ağ taşıyıcılarının en yoğun dönemde kapasite sunmasını kısıtlıyor; Aravel (AF-KLM) grubunda uzun menzil kapasitesi sıkışıyor.",
+   "tk": "Yılbaşı döneminde Amsterdam aktarmalı uzun menzil (Kuzey Amerika, Asya, Afrika) talebinin bir kısmı İstanbul aktarmasına kayabilir; Hollanda/Benelüks çıkışlı satışlarda kısa vadeli getiri fırsatı.",
+   "act": "Benelüks çıkışlı uzun menzil O&D'lerinde yılbaşı dönemi doluluk ve fiyat seviyelerinin gözden geçirilmesi; uygun hatlarda envanter açılımı ve ek kapasite imkanının değerlendirilmesi.",
+   "added": "2026-12-06T09:16:21Z"
   },
   {
    "id": "2026-12-03-flydubai-tel-aviv-seferleri-basladi",
@@ -865,6 +913,22 @@
    "tk": "Air India'nın finansal desteği, Hindistan–Avrupa ve Hindistan–Kuzey Amerika pazarlarında THY'nin İstanbul aktarmalı payına karşı direkt rekabeti kalıcılaştırıyor.",
    "act": "Hindistan–Avrupa/Kuzey Amerika pazarında Air India kapasite planlarının 2027 için izlenmesi; Hindistan çıkışlı aktarma fiyatlamasında rekabetçi konumun korunması.",
    "added": "2026-12-02T04:25:52Z"
+  },
+  {
+   "id": "2026-12-02-flynas-libya-qatar-trablus",
+   "d": "2026-12-02",
+   "src": "Libya Herald",
+   "srcType": "Medya",
+   "topic": "Yeni Hatlar",
+   "pri": "D",
+   "impact": "-",
+   "url": "https://libyaherald.com/2026/12/saudis-low-cost-carrier-flynas-to-launch-flights-between-the-kingdom-and-libya-from-15-december",
+   "title": "flynas 15 Aralık'tan Suudi Arabistan–Libya seferlerine başlıyor; Qatar Airways ve flydubai de Trablus'a dönmeye hazırlanıyor",
+   "sum": "Libya Ulaştırma Bakanlığı'na göre flynas 15 Aralık'tan Suudi Arabistan ile Libya arasında ilk seferlerini başlatıyor. flydubai Mitiga Havalimanı için değerlendirme ve Trablus'ta ofis açma talebinde bulunurken, Qatar Airways heyetinin 7 Aralık'ta Trablus–Doha seferlerinin yeniden başlatılması için Trablus'a gelmesi bekleniyor.",
+   "strat": "Körfez taşıyıcılarının Libya'ya dönüşü, bugüne kadar sınırlı rekabetle İstanbul'un domine ettiği Libya–dünya aktarma pazarını açıyor.",
+   "tk": "TK'nın Trablus (Mitiga), Bingazi ve Misrata hatlarında Libya–Körfez/Asya ve Umre O&D'lerinde rekabet artabilir; özellikle Doha ve Dubai aktarmalı Asya akışlarında getiri baskısı.",
+   "act": "Libya pazarında Körfez taşıyıcılarının olası tarife ve frekanslarının takip edilmesi; Libya–Asya ve Libya–Suudi O&D'lerinde TK fiyat ve bağlantı avantajlarının korunmasına yönelik kurumsal anlaşmaların güçlendirilmesi.",
+   "added": "2026-12-06T09:16:21Z"
   },
   {
    "id": "2026-12-01-onur-air-yeniden-iflas",
