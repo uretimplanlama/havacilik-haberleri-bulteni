@@ -1,6 +1,6 @@
 {
- "lastRun": "2026-12-11T12:16:04Z",
- "note": "13 yeni haber eklendi · arşivde toplam 338",
+ "lastRun": "2026-12-11T12:17:00Z",
+ "note": "14 yeni haber eklendi · arşivde toplam 339",
  "items": [
   {
    "id": "2026-12-11-oleary-avrupa-dort-grup-ucret-15",
@@ -401,6 +401,22 @@
    "tk": "İskandinavya–Phuket/Krabi/Bangkok akışlarında İstanbul aktarmalı TK satışları direkt SAS seferlerinden etkilenebilir.",
    "act": "Kopenhag, Oslo ve Stockholm çıkışlı Tayland rezervasyonlarının kış sezonu boyunca izlenmesi; fiyat konumlandırmasının buna göre gözden geçirilmesi.",
    "added": "2026-12-11T04:23:55Z"
+  },
+  {
+   "id": "2026-12-09-airbus-yangin-anahtari-13651-ucak",
+   "d": "2026-12-09",
+   "src": "Euronews (TAIC raporu)",
+   "srcType": "Medya",
+   "topic": "Regülasyon & Hava Sahası",
+   "pri": "Y",
+   "impact": "-",
+   "url": "https://euronews.com/2026/12/09/faulty-switches-could-shut-down-engines-on-thousands-of-airbus-jets-investigators-warn",
+   "title": "Yeni Zelanda TAIC: Kusurlu motor yangın anahtarları 13.651 Airbus uçağında istem dışı motor kapanması riski taşıyor",
+   "sum": "TAIC, 2024'te bir Air New Zealand A320neo'sunda 36.000 fitte yaşanan motor kapanmasının neredeyse kesin olarak motor yangın anahtarının istem dışı devreye girmesinden kaynaklandığını açıkladı ve anahtarda dört tasarım zayıflığı tespit etti. Airbus'a göre A320, A330, A340, A350 ve A380 ailelerinde 13.651 uçakta bu anahtar takılı; son on yılda dünyada yedi benzer kapanma görüldü. Mevcut EASA muayeneleri dışarıdan hasarı görünmeyen panellerdeki bükülmüş pimi yakalayamıyor; Airbus ve Safran yeniden tasarım üzerinde çalışıyor.",
+   "strat": "Görsel muayeneyle tespit edilemeyen kusur, EASA'nın kapsamı genişletilmiş zorunlu muayene veya parça değişimi kararı almasına yol açabilir; bu da tüm Airbus operatörleri için bakım yükü ve yedek parça talebi demek.",
+   "tk": "THY'nin A320/A321neo, A330 ve A350 filosu etkilenen tipler arasında; olası genişletilmiş muayene veya değişim kararı bakım kapasitesi, yer süresi ve yoğun kış/bahar tarifesinde uçak müsaitliği açısından risk.",
+   "act": "THY Teknik tarafından etkilenen kuyrukların ve panel geçmişinin envanterinin çıkarılması; EASA ve Airbus'tan gelecek yeni direktiflere karşı muayene/değişim senaryolarının tarife planına etkisinin önceden hesaplanması.",
+   "added": "2026-12-11T12:17:00Z"
   },
   {
    "id": "2026-12-09-thy-filo-610-yakit-butcesi-9-5-milyar",
