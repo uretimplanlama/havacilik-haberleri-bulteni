@@ -1,7 +1,39 @@
 {
- "lastRun": "2026-12-13T09:19:24Z",
- "note": "14 yeni haber eklendi · arşivde toplam 363",
+ "lastRun": "2026-12-14T04:27:54Z",
+ "note": "7 yeni haber eklendi · arşivde toplam 370",
  "items": [
+  {
+   "id": "2026-12-14-riyadh-air-5-nokta-1c-2027",
+   "d": "2026-12-14",
+   "src": "CAPA",
+   "srcType": "Medya",
+   "topic": "Yeni Hatlar",
+   "pri": "O",
+   "impact": "±",
+   "url": "https://centreforaviation.com/news/riyadh-air-to-resume-services-to-five-destinations-from-1q2027-1383332",
+   "title": "Riyadh Air, 15 Aralık'ta Riyad'a dönüyor; 2027 1. çeyrekte Kuala Lumpur, Bangkok, Cidde, Madrid ve Manchester seferlerini yeniden başlatıyor",
+   "sum": "Riyadh Air, Ekim sonunda Riyad'daki saldırılar nedeniyle taşındığı geçici Gassim üssünden 15 Aralık'ta King Khalid Havalimanı'na dönüyor; Kahire, Dakka, İslamabad ve Lahor seferleri Riyad'a aktarılıyor. Kuala Lumpur 5 Ocak, Bangkok 11 Ocak, Cidde 17 Ocak, Madrid ve Manchester ise 5 Mart 2027'de yeniden başlayacak. Şirket Mart 2027'ye kadar 22 noktalı ağ hedefliyor.",
+   "strat": "Körfez'deki çatışma ortamına rağmen Suudi Arabistan'ın yeni ağ taşıyıcısı Riyad hub'ını yeniden kuruyor; Avrupa–Güneydoğu Asya ve Güney Asya aktarma akışlarında yeni bir rakip 2027 başından itibaren yeniden devreye giriyor.",
+   "tk": "Riyadh Air'in dönüşü TK'nın Riyad ve Suudi pazarındaki geçici avantajını azaltabilir; Madrid/Manchester–Riyad–Bangkok/Kuala Lumpur bağlantıları ile Kahire, Dakka, İslamabad ve Lahor akışlarında İstanbul aktarmasıyla doğrudan rekabet artacak.",
+   "act": "Riyadh Air'in yeniden açılış takviminin Suudi Arabistan, Pakistan, Bangladeş ve Güneydoğu Asya O&D'lerindeki TK fiyat ve kapasite planıyla karşılaştırılması; Ocak–Mart 2027 dönemi için Riyad pazarında rekabetçi fiyat aksiyonlarının hazırlanması.",
+   "added": "2026-12-14T04:27:44Z"
+  },
+  {
+   "id": "2026-12-14-hurmuz-tanker-iddiasi-bae-ucuslar",
+   "d": "2026-12-14",
+   "src": "Gulf News",
+   "srcType": "Medya",
+   "topic": "Regülasyon & Hava Sahası",
+   "pri": "Y",
+   "impact": "-",
+   "url": "https://gulfnews.com/world/mena/middle-east-conflict-what-uae-residents-need-to-know-today-dec-14-2026-1.500782579",
+   "title": "Hürmüz'de beş tankerin mayına çarptığı iddiası; BAE uçuşları sürüyor ancak Suudi hatlarında aksama devam ediyor",
+   "sum": "İran Devrim Muhafızları, Hürmüz Boğazı'nda pazar günü beş tankerin mayına çarptığını öne sürdü; ABD CENTCOM iddiayı yalanladı. Gulf News'e göre BAE merkezli ve yabancı havayollarının çoğu seferlerini sürdürüyor, bazı İran taşıyıcılarının BAE seferleri askıda, seçili Suudi hatlarında iptal ve azaltmalar devam ediyor; Brent pazar günü 84,92 $ civarındaydı. Dubai Havalimanı 19 Aralık'ta 262 bin yolcuyla yılın en yoğun gününü bekliyor.",
+   "strat": "Körfez'de deniz güvenliği riskinin yeniden tırmanması hava sahası kısıtlamaları, kısa süreli iptaller ve yakıt fiyatında oynaklık riskini canlı tutuyor; Körfez hub'larının toparlanması kırılgan kalıyor.",
+   "tk": "Gerilim tırmanırsa Körfez hub'larından İstanbul'a kayan Avrupa–Asya/Orta Doğu aktarma talebi güçlenebilir; buna karşılık TK'nın Körfez ve İran seferlerinde operasyonel risk ve jet yakıtı maliyetinde artış baskısı oluşabilir.",
+   "act": "Körfez ve İran hatları için operasyon ve hava sahası senaryolarının güncellenmesi; yakıt hedge pozisyonunun Brent oynaklığına karşı gözden geçirilmesi ve Körfez'den yeniden yönlenebilecek aktarma talebi için kapasite esnekliğinin hazır tutulması.",
+   "added": "2026-12-14T04:27:44Z"
+  },
   {
    "id": "2026-12-13-swiss-cenevre-pristine-cikis",
    "d": "2026-12-13",
@@ -33,6 +65,22 @@
    "tk": "Durban–Avrupa/Orta Doğu bağlantılı trafikte EK (Dubai) ve ET (Addis) ile rekabet artıyor; TK'nın İstanbul–Johannesburg–Durban akışlarında ürün ve fiyat baskısı oluşabilir.",
    "act": "Durban O&D'lerinde rakip kapasite ve ürün değişikliklerinin Yaz 2027 fiyatlama ve kapasite kararlarına yansıtılması; Güney Afrika ağında hat performansının yeniden değerlendirilmesi.",
    "added": "2026-12-13T09:19:18Z"
+  },
+  {
+   "id": "2026-12-13-ryanair-max10-mart-2027-dub-stn",
+   "d": "2026-12-13",
+   "src": "AeroRoutes",
+   "srcType": "Medya",
+   "topic": "Filo & Uçak",
+   "pri": "D",
+   "impact": "±",
+   "url": "https://www.aeroroutes.com/eng/261213-frns277m1",
+   "title": "Ryanair, 230 koltuklu 737 MAX 10'u 28 Mart 2027'de Dublin ve Londra Stansted'den devreye alıyor",
+   "sum": "Ryanair'in güncel planına göre 230 koltuklu 737 MAX 10, 28 Mart 2027'den itibaren Dublin ve Londra Stansted üslerinden uçmaya başlayacak. Plan Dublin'den yaklaşık 38, Stansted'den yaklaşık 57 hattı kapsıyor; Stansted–Tiran gibi bazı hatlar da listede yer alıyor.",
+   "strat": "Avrupa'nın en büyük düşük maliyetli taşıyıcısı koltuk başı maliyeti daha da düşüren MAX 10 ile 2027 yazına giriyor; Avrupa kısa-orta menzil pazarında fiyat baskısı artacak.",
+   "tk": "İrlanda ve Birleşik Krallık çıkışlı kısa-orta menzil pazarlarda ve Balkanlar'da fiyat baskısı yükselebilir; TK ve AJet'in Londra ve Dublin'den Türkiye ve Balkan pazarlarındaki birim gelirleri etkilenebilir.",
+   "act": "MAX 10 koltuk maliyetinin TK/AJet A321neo ve 737 MAX 8 maliyetleriyle kıyaslanması; Londra, Dublin ve Balkan pazarlarında Yaz 2027 fiyatlama stratejisinin Ryanair kapasitesi dikkate alınarak hazırlanması.",
+   "added": "2026-12-14T04:27:44Z"
   },
   {
    "id": "2026-12-12-hava-sen-thy-isten-cikarma-hedef-12",
@@ -755,6 +803,22 @@
    "added": "2026-12-13T09:19:18Z"
   },
   {
+   "id": "2026-12-10-jpmorgan-thy-hedef-585",
+   "d": "2026-12-10",
+   "src": "Foreks",
+   "srcType": "Medya",
+   "topic": "Finansal Sonuçlar",
+   "pri": "D",
+   "impact": "+",
+   "url": "https://www.foreks.com/haber/detay/6b1a6e586e0b5121d8579357/FRKS/tr/jpmorgan-turkiye-de-tuketim-ve-sanayi-sektorunde-2027-icin-bim-thy-ve-tofas-i-one-cikardi-10-12-26/",
+   "title": "JPMorgan, THY hedef fiyatını 502 TL'den 585 TL'ye yükseltti; 'ağırlığını artır' tavsiyesi sürüyor",
+   "sum": "JPMorgan, Türkiye tüketim ve sanayi şirketlerine ilişkin 2027 görünüm raporunda THY'yi öne çıkan hisseler arasında saydı ve hedef fiyatı 502 TL'den 585 TL'ye çıkardı. Banka, 2027'de Brent'in ortalama 72 $/varil, jet yakıtının 112 $/varil olmasını bekliyor ve THY'yi düşen yakıt fiyatlarından fayda sağlayacak şirketler arasında gösteriyor.",
+   "strat": "Uluslararası yatırımcılar 2027'de yakıt maliyetindeki gevşemeyi THY kârlılığı için ana katalizör olarak görüyor.",
+   "tk": "Yakıt varsayımı TK'nın 2027 bütçesinin üzerinde bir maliyet avantajına işaret ediyor; yatırımcı beklentisi yakıt fiyatı tahminlerine duyarlı.",
+   "act": "2027 bütçesindeki yakıt varsayımının JPMorgan'ın 72 $ Brent ve 112 $ jet yakıtı tahminiyle karşılaştırılması; yatırımcı iletişiminde yakıt duyarlılığı ve hedge politikasının net biçimde aktarılması.",
+   "added": "2026-12-14T04:27:44Z"
+  },
+  {
    "id": "2026-12-09-airbus-yangin-anahtari-13651-ucak",
    "d": "2026-12-09",
    "src": "Euronews (TAIC raporu)",
@@ -1009,6 +1073,22 @@
    "tk": "TK ve AJet'in 737 MAX siparişlerinin teslimat takvimi açısından Everett hattı olumlu sinyal; 737-10 sertifikasyonu ve üretim hızındaki gecikmeler ise 2027–2028 kapasite planı için risk olmaya devam ediyor.",
    "act": "Boeing ile 2027–2028 737 MAX teslimat slotlarının teyit edilmesi; gecikme senaryosuna karşı kiralama/ACMI yedek planının güncel tutulması.",
    "added": "2026-12-13T09:19:18Z"
+  },
+  {
+   "id": "2026-12-09-ab-parlamento-ets-oylama-erteleme",
+   "d": "2026-12-09",
+   "src": "S&P Global",
+   "srcType": "Medya",
+   "topic": "Regülasyon & Hava Sahası",
+   "pri": "O",
+   "impact": "±",
+   "url": "https://www.spglobal.com/energy/en/news-research/latest-news/energy-transition/120926-eu-parliament-delays-ets-reform-vote-to-january-or-february-spokesperson",
+   "title": "Avrupa Parlamentosu ETS reformu oylamasını Ocak veya Şubat'a erteledi",
+   "sum": "Avrupa Parlamentosu'nun bu hafta yapması beklenen AB Emisyon Ticaret Sistemi (ETS) revizyonu genel kurul oylaması, siyasi grupların büyük çoğunluğunun kararıyla Ocak veya Şubat 2027 oturumuna ertelendi. Üçlü müzakerelerin yeni yıldan önce başlaması beklenmiyor; AB'nin 2027 1. çeyrek sonuna kadar siyasi uzlaşı hedefi baskı altında. Dönem Başkanı İrlanda'nın taslağı ise Frankfurt'a 5.000 km mesafedeki üçüncü ülkelere giden uçuşları kapsayan hükmün çıkarılmasını öneriyor.",
+   "strat": "ETS'nin AB dışına giden orta menzil uçuşlara genişletilmesi tartışması uzuyor; düzenleyici belirsizlik 2027 boyunca sürebilir.",
+   "tk": "Genişleme hükmü kalırsa AB–İstanbul uçuşları maliyet yükü altına girebilir, AB taşıyıcılarının İstanbul aktarmasına karşı rekabet konumu değişebilir; erteleme TK'ya lobi ve hazırlık için ek zaman sağlıyor.",
+   "act": "ETS genişlemesinin AB–İstanbul hatlarındaki maliyet etkisinin senaryolar halinde hesaplanması; IATA ve Türk otoriteleriyle Ocak–Şubat oylaması öncesinde ortak pozisyonun güçlendirilmesi.",
+   "added": "2026-12-14T04:27:44Z"
   },
   {
    "id": "2026-12-08-ab-ets-5000km-istanbul-dubai-ayrisma",
@@ -1331,6 +1411,22 @@
    "added": "2026-12-11T04:23:55Z"
   },
   {
+   "id": "2026-12-08-air-europa-a350-40-ucak",
+   "d": "2026-12-08",
+   "src": "Air Journal",
+   "srcType": "Medya",
+   "topic": "Sipariş & Teslimat",
+   "pri": "Y",
+   "impact": "+",
+   "url": "https://www.air-journal.fr/en/2026-12-09-air-europa-has-exercised-its-options-on-20-a350-900s-bringing-its-total-order-to-40-aircraft-5280431.html",
+   "title": "TK'nın hisse aldığı Air Europa, 20 A350-900 opsiyonunu kullanarak kesin siparişi 40 uçağa çıkardı",
+   "sum": "Air Europa, 3 Aralık'ta imzaladığı ve 7 Aralık'ta duyurduğu anlaşmayla 20 A350-900 satın alma opsiyonunun tamamını kullandı ve kesin siparişini 40 uçağa çıkardı. İlk teslimat 2028'de bekleniyor; 2030'dan önce yalnızca 5 uçak gelecek, kalan 35 uçak 2032'den itibaren teslim edilecek. A350'ler esas olarak 787-8'lerin yerini alacak; TK'nın yaklaşık 300 milyon € karşılığında yaklaşık %26 hisse aldığı işlemin AB incelemesi sonrası 2027 başında tamamlanması bekleniyor.",
+   "strat": "Air Europa uzun menzil filosunu Latin Amerika büyümesi için Airbus'a geçiriyor; TK'nın ortağı olacağı taşıyıcının filo yapısı TK'nın A350 filosuyla ortaklaşıyor.",
+   "tk": "TK ile Air Europa arasında A350 bakım, yedek parça, pilot eğitimi ve kiralama sinerjisi doğuyor; Madrid hub'ı üzerinden TK'nın İstanbul–Madrid–Latin Amerika bağlantılı ağ stratejisi güçlenebilir.",
+   "act": "Air Europa ile A350 teknik destek, MRO ve eğitim sinerjilerinin hisse devri tamamlanmadan önce ön çalışma olarak planlanması; Madrid üzerinden Latin Amerika ortak ağ ve codeshare kapsamının hisse kapanışı sonrası için hazırlanması.",
+   "added": "2026-12-14T04:27:44Z"
+  },
+  {
    "id": "2026-12-07-lufthansa-kazakistan-787-donus",
    "d": "2026-12-07",
    "src": "Aviation News EU",
@@ -1521,6 +1617,22 @@
    "tk": "Star Alliance ortağı SQ'nun ABD Batı Kıyısı'nda geri çekilmesi ve Delta'nın girişi, Seattle–Asya akışlarında rekabeti değiştiriyor; TK'nın İstanbul–Seattle hattı ve Seattle çıkışlı Orta Doğu/Güney Asya aktarma trafiği için sınırlı ama izlenmesi gereken bir dinamik.",
    "act": "TK'nın A350 Crystal Business yenileme takviminde (2027) uçak dışı kalma dönemlerinin hangi hatlarda frekans azaltımıyla karşılanacağının, hat karlılığı ve rekabet yoğunluğu esas alınarak önceden planlanması.",
    "added": "2026-12-07T04:25:35Z"
+  },
+  {
+   "id": "2026-12-07-thy-lima-karakas-agustos-2027",
+   "d": "2026-12-07",
+   "src": "Simple Flying",
+   "srcType": "Medya",
+   "topic": "Yeni Hatlar",
+   "pri": "Y",
+   "impact": "+",
+   "url": "https://simpleflying.com/turkish-airlines-unveils-unusual-new-17-hour-route/",
+   "title": "THY'nin İstanbul–Karakas–Lima seferi 11 Ağustos 2027'de satışa çıktı; haftada 4 sefer A350-900 ile",
+   "sum": "THY internet sitesine göre İstanbul–Karakas–Lima hattının ilk seferi 11 Ağustos 2027'de İstanbul'dan kalkacak; Karakas ayağı TK223/TK224 numaralarıyla Çarşamba, Perşembe, Cumartesi ve Pazar günleri planlanıyor. Haziran 2026'da alınan beşinci serbestlik haklarıyla Karakas–Lima arasında yerel yolcu taşınabilecek; seferin 329 koltuklu A350-900 ile yapılması ve tek yön 16-17 saat sürmesi bekleniyor. Lima ile TK'nın uçtuğu noktalar arasında yılda yaklaşık 100 bin gidiş-dönüş yolcu bulunuyor.",
+   "strat": "TK Latin Amerika'daki 10. noktasıyla Avrupa–Güney Amerika pazarındaki yaklaşık %3'lük payını artırmayı hedefliyor; beşinci serbestlik ayağı uzun menzil ekonomisini destekliyor.",
+   "tk": "Lima, ITA Airways'in Roma/Milano–Lima ve Avrupa ağ taşıyıcılarının Peru seferleriyle rekabet edecek; Orta Doğu, Hindistan ve Afrika'dan Peru'ya İstanbul aktarmalı yeni O&D'ler açılıyor.",
+   "act": "Lima satış lansmanı için Peru'da kurumsal ve seyahat acentesi kanallarının erken devreye alınması; Karakas–Lima yerel trafiği ve Lima transit ücreti dikkate alınarak fiyat yapısının ve ITA rekabetinin analiz edilmesi.",
+   "added": "2026-12-14T04:27:44Z"
   },
   {
    "id": "2026-12-06-iag-avios-kdv-davasi",
