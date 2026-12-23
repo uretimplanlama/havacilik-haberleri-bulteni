@@ -1,6 +1,6 @@
 {
- "lastRun": "2026-12-23T04:29:20Z",
- "note": "31 yeni haber eklendi · arşivde toplam 637",
+ "lastRun": "2026-12-23T12:15:19Z",
+ "note": "5 yeni haber eklendi · arşivde toplam 642",
  "items": [
   {
    "id": "2026-12-23-brent-9390-bes-gunde-yuzde-13",
@@ -81,6 +81,54 @@
    "tk": "Avrupa–Dubai/Doha ve Avrupa–Riyad direkt arzındaki boşluk İstanbul aktarmalı satışlar için fırsat; THY'nin Suudi seferlerinde güvenlik kaynaklı iptal riski sürüyor.",
    "act": "Rakiplerin askıda olduğu Avrupa–Dubai, Avrupa–Doha ve Avrupa–Riyad O&D'lerinde İstanbul bağlantılı fiyat ve envanter açılımının incelenmesi; Riyad seferleri için güvenlik değerlendirmesinin günlük güncellenmesi.",
    "added": "2026-12-23T04:28:08Z"
+  },
+  {
+   "id": "2026-12-23-tumodo-suudi-is-seyahati-zirve",
+   "d": "2026-12-23",
+   "src": "Khaleej Times / Avi-Go",
+   "srcType": "Medya",
+   "topic": "Fiyat & Talep",
+   "pri": "O",
+   "impact": "±",
+   "url": "https://avi-go.com/news/articles/dabb17bf3ebbb80acee4193e7ae77bc2",
+   "title": "Tumodo raporu: Suudi Arabistan, BAE'yi geçerek bölgenin en büyük kurumsal seyahat pazarı oldu; Türkiye'ye iş seyahati %90 arttı",
+   "sum": "Tumodo verisine göre Suudi Arabistan'ın kurumsal seyahat payı %23,6'dan %38,9'a çıktı; BAE ikinci sırada (+%34,4). Türkiye'ye iş seyahati %90,3, Mısır'a %78,1 arttı; ortalama bilet fiyatı %8 artışla 577,70 dolara yükseldi. Havayolu bazında ortalama ücret Emirates'te 1.178, THY'de 939, flydubai'de 529, Saudia'da 467 dolar.",
+   "strat": "Körfez'deki güvenlik krizine rağmen Suudi kurumsal talebi hızla büyüyor (Riyad ve Dammam'a seyahat 1 Ekim–13 Aralık'ta %53, Cidde'ye rezervasyonlar 3,9 kat). Türkiye, bölge çıkışlı kurumsal akışta öne çıkan hedeflerden biri.",
+   "tk": "Riyad, Cidde ve Dammam O&D'lerinde ve Körfez–İstanbul–Avrupa kurumsal aktarma akışında THY için yüksek getirili talep var; THY'nin ortalama ücreti Emirates'in altında, flydubai'nin üzerinde konumlanıyor.",
+   "act": "Suudi Arabistan çıkışlı kurumsal satış ve SME anlaşmalarının 2027 için genişletilmesi; Riyad/Dammam hatlarında yabancı rakiplerin askıya alma döneminde business kabin fiyatlamasının ve kapasitenin gözden geçirilmesi.",
+   "added": "2026-12-23T12:15:19Z"
+  },
+  {
+   "id": "2026-12-23-pegasus-nane-konsolidasyon-2027",
+   "d": "2026-12-23",
+   "src": "Airport Gündem (Bloomberg HT)",
+   "srcType": "Medya",
+   "topic": "Anlaşmalar & Ortaklık",
+   "pri": "O",
+   "impact": "±",
+   "url": "https://www.airportgundem.com/pegasus-baskani-mehmet-naneden-havacilikta-birlesme-sinyali/",
+   "title": "Pegasus Başkanı Mehmet Nane: 2027'de havayolları arasında birleşmeler görülebilir",
+   "sum": "Pegasus Yönetim Kurulu Başkanı Mehmet Nane, Bloomberg HT'ye yaptığı açıklamada şubattaki İran–ABD savaşıyla başlayan yakıt krizinin havayollarını zorladığını, bazı yabancı taşıyıcıların pazardan çekildiğini ve 2027'de sektörde konsolidasyon yaşanabileceğini söyledi. Somut bir işlem adı verilmedi.",
+   "strat": "Avrupa'da Lufthansa, AF-KLM (Aravel) ve Ryanair yönetimlerinin de dile getirdiği konsolidasyon beklentisine Türk düşük maliyetli tarafından da destek geldi; zayıflayan küçük taşıyıcılar satın alma veya pazar çıkışı adayı haline geliyor.",
+   "tk": "Pegasus'un olası satın alma/ortaklık hamleleri Sabiha Gökçen merkezli Avrupa, Orta Asya ve Körfez pazarlarında THY ve AJet ile rekabeti değiştirebilir; pazardan çekilen yabancı taşıyıcıların bıraktığı Türkiye trafik hakları ve slotlar fırsat yaratıyor.",
+   "act": "Zorda olan bölgesel/yabancı taşıyıcıların (filo, slot, trafik hakkı) bir listesinin çıkarılması; Pegasus'un olası konsolidasyon hamlelerinin AJet ağı üzerindeki etkisinin senaryo bazında modellenmesi.",
+   "added": "2026-12-23T12:15:19Z"
+  },
+  {
+   "id": "2026-12-23-saw-jazeera-kuveyt-2027",
+   "d": "2026-12-23",
+   "src": "AirlineHaber",
+   "srcType": "Medya",
+   "topic": "Anlaşmalar & Ortaklık",
+   "pri": "D",
+   "impact": "-",
+   "url": "https://www.airlinehaber.com/sabiha-gokcen-ve-jazeera-airways-2027-hedeflerini-gorustu/",
+   "title": "Sabiha Gökçen ve Jazeera Airways, Kuveyt pazarında 2027 beklentilerini acentelerle görüştü",
+   "sum": "İstanbul Sabiha Gökçen Havalimanı, Kuveyt'in İstanbul Başkonsolosu'nun da katıldığı bir toplantıda Jazeera Airways yetkilileri ve seyahat acenteleriyle Kuveyt hattındaki kapasite, yolcu trafiği ve 2027 beklentilerini ele aldı. Haberde rakamsal hedef paylaşılmadı.",
+   "strat": "Körfez krizinde Kuveyt hava trafiği daralırken Sabiha Gökçen, Kuveyt kaynaklı turizm talebini Jazeera ile korumaya ve büyütmeye çalışıyor; yabancı düşük maliyetli taşıyıcının İstanbul'daki pazarlama faaliyeti artıyor.",
+   "tk": "Kuveyt–İstanbul O&D'sinde ve Kuveyt çıkışlı İstanbul aktarmalı Avrupa trafiğinde THY ve AJet için düşük maliyetli rekabet baskısı sürebilir.",
+   "act": "Kuveyt–İstanbul hattında Jazeera ve Pegasus'un 2027 yaz kapasitesinin ve fiyatlarının takip edilmesi; Kuveyt pazarında acente teşviklerinin ve AJet'in Sabiha Gökçen frekanslarının gözden geçirilmesi.",
+   "added": "2026-12-23T12:15:19Z"
   },
   {
    "id": "2026-12-22-thy-seker-2027-deger-odakli-buyume",
@@ -577,6 +625,38 @@
    "tk": "Kuzey Amerika–Orta Doğu, Kuzey Amerika–Güney Asya ve Avrupa–Körfez akışlarında İstanbul aktarmasına talep kayması devam edebilir; THY'nin Körfez ve Suudi seferlerinde ani kesinti riski var.",
    "act": "Körfez ve Suudi seferleri için anlık yeniden yönlendirme ve yolcu koruma senaryolarının hazır tutulması; ABD çıkışlı Hindistan, Pakistan ve Körfez O&D'lerinde fiyat ve kapasite fırsatının takip edilmesi.",
    "added": "2026-12-23T04:28:08Z"
+  },
+  {
+   "id": "2026-12-22-easa-epas-2027-on-guvenlik-konusu",
+   "d": "2026-12-22",
+   "src": "EASA",
+   "srcType": "Kurum",
+   "topic": "Regülasyon & Hava Sahası",
+   "pri": "O",
+   "impact": "±",
+   "url": "https://www.easa.europa.eu/en/newsroom-and-events/press-releases/easa-publishes-new-european-plan-aviation-safety-strengthening-link-between-strategy-risks-and",
+   "title": "EASA 2027 Avrupa Havacılık Emniyeti Planı'nı yayımladı: GNSS karıştırması ve lityum pil yangınları ilk 10 emniyet konusu arasında",
+   "sum": "EASA, 2027 Avrupa Havacılık Emniyeti Planı'nda (EPAS) ilk kez 10 'öncelikli emniyet konusu' belirledi: GNSS karıştırması, olumsuz hava ve lityum pil kaynaklı kabin yangınları, yaklaşma yolu yönetimi, hatalı kalkış parametreleri, kuş çarpması, pist ihlalleri, havada çarpışma ve izinsiz dronlar bunlar arasında. Planda ayrıca 31 emniyet konusu daha listeleniyor.",
+   "strat": "GNSS karıştırma/sahteleme artık Avrupa'nın en üst emniyet önceliği; bu, Karadeniz, Doğu Akdeniz ve Orta Doğu koridorlarında uçan operatörler için yeni kural ve denetim beklentisi anlamına geliyor. Lityum pil konusu 1 Ocak 2027 powerbank kısıtlamalarıyla birlikte değerlendirilmeli.",
+   "tk": "THY'nin GNSS karıştırmasının yoğun olduğu Karadeniz, Kafkasya, Doğu Akdeniz ve Körfez rotalarındaki operasyonları, EASA TCO kapsamında yeni beklentilerle karşılaşabilir; kabin pil yangını prosedürleri AB çıkışlı tüm seferleri ilgilendiriyor.",
+   "act": "EPAS 2027 eylem listesinin THY emniyet yönetim sistemiyle karşılaştırılması; GNSS karıştırma raporlama ve prosedürlerinin ve kabin pil yangını eğitimlerinin EASA beklentilerine göre gözden geçirilmesi.",
+   "added": "2026-12-23T12:15:19Z"
+  },
+  {
+   "id": "2026-12-22-southwest-air-china-interline",
+   "d": "2026-12-22",
+   "src": "AirportHaber",
+   "srcType": "Medya",
+   "topic": "Anlaşmalar & Ortaklık",
+   "pri": "D",
+   "impact": "±",
+   "url": "https://www.airporthaber2.com/havacilik-haberleri/southwest-ile-air-china-arasinda-is-birligi.html",
+   "title": "Star Alliance ortağı Air China, Southwest ile interline anlaşması yaptı; bağlantı noktaları Los Angeles ve San Francisco",
+   "sum": "Air China ile Southwest Airlines arasındaki interline anlaşması 22 Aralık 2026'da yürürlüğe girdi. Yolcular iki şirketin uçuşlarını Air China satış kanalları, acenteler ve online platformlar üzerinden tek biletle alabiliyor; aktarma noktaları Los Angeles ve San Francisco.",
+   "strat": "Çinli taşıyıcılar ABD iç hat beslemesini, ABD'li büyük taşıyıcılarla JV olmadan düşük maliyetli bir ortakla interline yoluyla sağlıyor. Southwest'in uluslararası ortaklık açılımı sürüyor.",
+   "tk": "THY'nin Çin–ABD aktarma trafiğinde (İstanbul üzerinden) rakip Air China'nın ABD batı kıyısı ötesi erişimi genişliyor; THY için de ABD'de Star dışı iç hat ortaklarıyla interline modelinin örnek alınabileceğini gösteriyor.",
+   "act": "ABD iç hat beslemesi için Star Alliance dışındaki taşıyıcılarla (Southwest, Alaska, JetBlue vb.) interline/özel prorate anlaşma seçeneklerinin incelenmesi.",
+   "added": "2026-12-23T12:15:19Z"
   },
   {
    "id": "2026-12-21-klm-delhi-a330-200-ocak",
