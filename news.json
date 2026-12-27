@@ -1,7 +1,39 @@
 {
- "lastRun": "2026-12-26T09:15:24Z",
- "note": "8 yeni haber eklendi · arşivde toplam 673",
+ "lastRun": "2026-12-27T09:16:26Z",
+ "note": "7 yeni haber eklendi · arşivde toplam 680",
  "items": [
+  {
+   "id": "2026-12-27-suudi-askilari-lh-af-delta-ba",
+   "d": "2026-12-27",
+   "src": "The National",
+   "srcType": "Medya",
+   "topic": "Utilizasyon & Kapasite",
+   "pri": "Y",
+   "impact": "±",
+   "url": "https://www.thenationalnews.com/travel/2026/12/27/saudi-arabia-flight-cancellations-riyadh-dammam/",
+   "title": "Suudi Arabistan askıları 2027'ye uzuyor: BA Riyad'ı 11 Ocak'a, Delta Atlanta–Riyad açılışını Mart 2027'ye erteledi; Lufthansa Grubu Riyad'ı 7 Ocak'a kadar kapalı tutuyor",
+   "sum": "Husi saldırıları nedeniyle Etihad Riyad ve Dammam'ı 20 Ocak 2027'ye, Air France Paris–Riyad'ı 4 Ocak'a, KLM Riyad/Dammam'ı 26 Mart'a, Cathay Riyad'ı 27 Mart'a, Philippine Airlines Riyad'ı 28 Şubat'a kadar askıya aldı. BA Londra–Riyad dönüşünü 11 Ocak'a erteledi ve Londra–Cidde'yi kalıcı kapattı; Lufthansa Grubu (LH, Eurowings, Austrian, Swiss, ITA) Riyad'ı 7 Ocak dahil durdurdu. Qatar Airways ve Oman Air Riyad/Dammam/Cidde'ye azaltılmış frekansla döndü; flydubai ve Air Arabia Riyad ve Dammam'ı yeniden açtı.",
+   "strat": "Avrupa ve Asya taşıyıcılarının Riyad/Dammam çekilmesi 2027 ilk çeyreğine sarkıyor; Körfez taşıyıcıları ise kademeli dönüşle boşluğu doldurmaya başladı. Suudi O&D'lerinde arz açığı en az mart sonuna kadar sürecek.",
+   "tk": "Avrupa–Riyad/Dammam (LHR, CDG, AMS, FRA, ZRH, VIE, FCO) ve Kuzey Amerika–Riyad akışlarında İstanbul aktarmasına talep kayması; Delta'nın ATL–RUH ertelemesi ABD–Suudi trafiğinde TK'ya alan bırakıyor. Rakip Körfez hub'larının (DOH, MCT) dönüşü bu avantajı daraltabilir.",
+   "act": "Ocak–Mart 2027 için Avrupa–Riyad/Dammam O&D'lerinde IST üzerinden ücret ve envanter açılışlarının gözden geçirilmesi; operasyonel risk eşiklerinin günlük takibi ve gerekirse geniş gövde kapasite ayarlamasının hazırlanması.",
+   "added": "2026-12-27T09:16:26Z"
+  },
+  {
+   "id": "2026-12-27-beyrut-havalimani-53-iptal-thy-ajet",
+   "d": "2026-12-27",
+   "src": "The National / Khaleej Times (AFP)",
+   "srcType": "Medya",
+   "topic": "Regülasyon & Hava Sahası",
+   "pri": "O",
+   "impact": "-",
+   "url": "https://thenationalnews.com/travel/2026/12/27/beirut-airport-resumes-operations-after-protests-force-at-least-53-flight-cancellations",
+   "title": "Beyrut havalimanı yolu protestosu 53 seferi iptal ettirdi; THY ve AJet seferleri de etkilendi, operasyon 27 Aralık öğlen yeniden başladı",
+   "sum": "Hizbullah destekçilerinin yaklaşık 18 saat süren yol kapatması nedeniyle Beyrut Refik Hariri Havalimanı'nda operasyonlar 27 Aralık'ta yerel saatle 06:00–12:00 arası durduruldu; en az 53 sefer iptal edildi, MEA 36 sefer iptal etti. Emirates 27–28 Aralık'ta 8 Dubai–Beyrut seferini iptal etti; Qatar Airways, Lufthansa, Swiss, THY, EgyptAir, Aegean, AJet ve Royal Jordanian seferleri de iptal listesindeydi. Protesto komitesi yeni eylem uyarısı yaptı.",
+   "strat": "Beyrut'ta güvenlik kaynaklı ani kapanma riski artıyor; yılbaşı yoğunluğunda bölgesel taşıyıcılar planlı askı (AJet ANK–BEY) ve ad hoc iptaller arasında kalıyor.",
+   "tk": "İstanbul–Beyrut ve aktarmalı Avrupa/Kuzey Amerika–Beyrut akışlarında düzensizlik; yeniden koruma ve konaklama maliyeti riski. Kleyat (René Mouawad) havalimanı alternatif kapı olarak gündeme gelebilir.",
+   "act": "Beyrut seferleri için kısa süreli iptal/rötar senaryolarına ilişkin operasyon ve yolcu yeniden koruma prosedürlerinin güncellenmesi; yılbaşı dönemi BEY rezervasyonlarında esnek değişiklik politikasının değerlendirilmesi.",
+   "added": "2026-12-27T09:16:26Z"
+  },
   {
    "id": "2026-12-26-qatar-virgin-avustralya-35-sefer",
    "d": "2026-12-26",
@@ -49,6 +81,22 @@
    "tk": "AJet ve THY'nin 737-8 teslimatlarıyla artan pilot ihtiyacında İstanbul'da eğitim slotu artıyor; döviz bazlı yurt dışı simülatör kiralama giderleri düşebilir.",
    "act": "Yeni simülatörlerin 2027 pilot eğitim planına dahil edilmesi ve yurt dışı simülatör kiralama sözleşmelerinin azaltılması olanaklarının incelenmesi.",
    "added": "2026-12-26T09:15:24Z"
+  },
+  {
+   "id": "2026-12-26-shgm-genel-mudur-pasaoglu",
+   "d": "2026-12-26",
+   "src": "Resmi Gazete / AirportHaber",
+   "srcType": "Kurum",
+   "topic": "Regülasyon & Hava Sahası",
+   "pri": "Y",
+   "impact": "±",
+   "url": "https://www.airporthaber2.com/havacilik-haberleri/kemal-yuksekin-uluslararasi-gorevleri-ne-olacak.html",
+   "title": "SHGM'de görev değişikliği: Kemal Yüksek görevden alındı, Sivil Havacılık Genel Müdürlüğüne DHMİ Genel Müdür Yardımcısı Cengiz Paşaoğlu atandı",
+   "sum": "26 Aralık 2026 tarihli Resmi Gazete'de (sayı 33472, karar 2026/442) yaklaşık altı yıldır SHGM Genel Müdürü olan Kemal Yüksek görevden alındı, yerine Cengiz Paşaoğlu atandı. Yüksek'in ECAC Başkan Yardımcılığı görevinin otomatik olarak Paşaoğlu'na geçmediği, yeni seçim gerekebileceği belirtiliyor; Paşaoğlu EUROCONTROL Geçici Konsey Başkan Yardımcılığı gibi uluslararası görevler yürütüyor.",
+   "strat": "Türkiye'nin havacılık otoritesinde liderlik değişimi; ikili hava ulaştırma anlaşmaları, trafik hakları, slot ve ECAC/ICAO temsilinde öncelikler yeniden şekillenebilir.",
+   "tk": "Rusya %20 kapasite artışı, Körfez ve Afrika trafik hakları müzakereleri, Yaz 2027 slot/frekans onayları ve yabancı taşıyıcı izinleri gibi TK'nın gündemindeki dosyalarda muhatap değişiyor.",
+   "act": "Yeni Genel Müdür ile erken dönemde tanışma toplantısı yapılması; bekleyen ikili anlaşma, trafik hakkı ve frekans taleplerinin öncelik listesinin SHGM'ye sunulmak üzere hazırlanması.",
+   "added": "2026-12-27T09:16:26Z"
   },
   {
    "id": "2026-12-25-thy-maldivler-haftada-7-agustos27",
@@ -145,6 +193,38 @@
    "tk": "İtalya–Uzak Doğu, Afrika ve Güney Amerika aktarma akışlarında TK'nın İstanbul üzerinden rekabet ettiği Lufthansa Grubu'nun İtalya ayağı güçleniyor.",
    "act": "ITA'nın 2027 uzun menzil planlarının (özellikle Malpensa ve Fiumicino çıkışlı Asya/Afrika) TK İtalya pazar payı açısından takip edilmesi.",
    "added": "2026-12-26T09:15:24Z"
+  },
+  {
+   "id": "2026-12-25-thy-erivan-haftada-24-28",
+   "d": "2026-12-25",
+   "src": "AeroRoutes",
+   "srcType": "Medya",
+   "topic": "Utilizasyon & Kapasite",
+   "pri": "O",
+   "impact": "+",
+   "url": "https://www.aeroroutes.com/eng/261225-tkns27evn",
+   "title": "THY, İstanbul–Erivan seferlerini 28 Mart 2027'de haftada 17'den 24'e, 1 Mayıs 2027'de 28'e çıkarıyor",
+   "sum": "Yaz 2027 tarifesinde İstanbul–Erivan hattında sefer sayısı 28 Mart'tan itibaren haftada 24'e, 1 Mayıs'tan itibaren günde 4 sefer (haftada 28) seviyesine yükseliyor. Hatta Boeing 737 varyantları ve A321neo kullanılacak; TK360, TK1158, TK1160 ve TK358 ile gece, sabah, öğle ve akşam dalgalarına bağlantı sağlanıyor.",
+   "strat": "Türkiye–Ermenistan normalleşme sürecinde Erivan, dar gövdeyle yüksek frekanslı bir aktarma besleme noktasına dönüşüyor.",
+   "tk": "Erivan–Avrupa/Kuzey Amerika diaspora akışlarında (LAX, BOS, CDG, MOW alternatifleri) İstanbul aktarma payının artması; Pegasus/AJet ve Körfez rakiplerine karşı frekans üstünlüğü.",
+   "act": "Yeni frekansların bağlantı bankalarıyla uyumunun ve diaspora pazarlarına yönelik aktarma ücretlerinin gözden geçirilmesi; Erivan çıkışlı kurumsal satış kampanyasının planlanması.",
+   "added": "2026-12-27T09:16:26Z"
+  },
+  {
+   "id": "2026-12-25-thai-airways-ceo-varangkana",
+   "d": "2026-12-25",
+   "src": "Reuters",
+   "srcType": "Medya",
+   "topic": "Anlaşmalar & Ortaklık",
+   "pri": "D",
+   "impact": "±",
+   "url": "https://www.reuters.com/sustainability/boards-policy-regulation/thai-airways-appoints-first-female-ceo-2026-12-25/",
+   "title": "Star Alliance ortağı Thai Airways, Varangkana Luerojvong'u 1 Şubat 2027'den itibaren CEO olarak atadı",
+   "sum": "Thai Airways, yolcu yer hizmetleri kökenli Varangkana Luerojvong'u şirketin ilk kalıcı kadın CEO'su olarak atadı; görev 1 Şubat 2027'de başlıyor.",
+   "strat": "Yeniden yapılanma sonrası Thai'de yönetim sürekliliği sağlanıyor; ağ ve ortaklık önceliklerinin yeni dönemde netleşmesi bekleniyor.",
+   "tk": "İstanbul–Bangkok/Phuket hatlarında Star ortağı Thai ile codeshare ve ortak ticari çalışmalar için yeni muhatap.",
+   "act": "Yeni CEO göreve başladıktan sonra Thai ile codeshare kapsamının (Bangkok ötesi iç hat ve bölgesel noktalar) genişletilmesine ilişkin görüşme planlanması.",
+   "added": "2026-12-27T09:16:26Z"
   },
   {
    "id": "2026-12-24-hurmuz-gecis-yuzde-80-brent-92",
@@ -337,6 +417,22 @@
    "tk": "Riyad ve Dammam'dan Avrupa (Londra, Amsterdam, Frankfurt, Paris) ile Uzak Doğu (Hong Kong, Manila) O&D'lerinde İstanbul aktarmalı TK ürünü için talep artışı bekleniyor; Londra–Cidde'de TK aktarması doğrudan alternatif haline geliyor.",
    "act": "Suudi Arabistan çıkışlı Avrupa ve Asya O&D'lerinde fiyat kademelerinin ve kapasite tahsisinin mart sonuna kadar güncellenmesi; kurumsal müşteriler ve acenteler için hedefli satış kampanyasının değerlendirilmesi.",
    "added": "2026-12-26T09:15:24Z"
+  },
+  {
+   "id": "2026-12-24-trablus-uluslararasi-havalimani-yeniden-acildi",
+   "d": "2026-12-24",
+   "src": "Reuters",
+   "srcType": "Medya",
+   "topic": "Regülasyon & Hava Sahası",
+   "pri": "O",
+   "impact": "+",
+   "url": "https://www.reuters.com/world/africa/libyan-authorities-reopen-tripoli-international-airport-after-12-years-closure-2026-12-24/",
+   "title": "Libya, 2014'ten beri kapalı olan Trablus Uluslararası Havalimanı'nı yeniden açtı",
+   "sum": "Yeniden inşa edilen terminal 24 Aralık'ta açıldı; 60.000 m² alan ve yıllık 6 milyon yolcu tasarım kapasitesine sahip. İlk sefer 25 Aralık'ta Libyan Airlines'ın Bingazi–Trablus uçuşu oldu. Libya taşıyıcılarına yönelik AB operasyon kısıtlamaları sürüyor ve tam uluslararası tarife henüz yok.",
+   "strat": "Trablus'ta Mitiga'ya alternatif, daha büyük bir kapı açılıyor; AB kısıtları sürdükçe Libya'nın Avrupa bağlantısı aktarma merkezlerine bağımlı kalacak.",
+   "tk": "Trablus–Avrupa/Kuzey Amerika trafiğinde İstanbul aktarması için büyüme fırsatı; ITA ve Aeroitalia'nın Trablus planlarıyla rekabet.",
+   "act": "Trablus Uluslararası Havalimanı'na olası taşınma veya ek operasyon için güvenlik, yer hizmetleri ve slot koşullarının incelenmesi; Libya pazarı kapasite planının güncellenmesi.",
+   "added": "2026-12-27T09:16:26Z"
   },
   {
    "id": "2026-12-23-brent-9390-bes-gunde-yuzde-13",
@@ -625,6 +721,22 @@
    "tk": "Doğu Avrupa, Baltık ve Ukrayna diasporası pazarlarından Kuzey Amerika'ya giden akışta THY'nin İstanbul aktarmalı ürünüyle rekabet artıyor; Star Alliance ortaklığı kapsamında ortak kapasitenin koordinasyonu fırsat da sunabiliyor.",
    "act": "Doğu Avrupa–Kuzey Amerika O&D'lerinde LOT'un yaz artışlarının THY getirisine etkisinin incelenmesi; Star Alliance ortaklığı çerçevesinde LOT ile interline/codeshare fırsatlarının değerlendirmeye alınması.",
    "added": "2026-12-25T04:26:14Z"
+  },
+  {
+   "id": "2026-12-23-lubnan-rene-mouawad-kleyat-havalimani",
+   "d": "2026-12-23",
+   "src": "Al Jazeera",
+   "srcType": "Medya",
+   "topic": "Yeni Hatlar",
+   "pri": "D",
+   "impact": "±",
+   "url": "https://www.aljazeera.com/news/2026/12/23/first-commercial-flight-departs-from-rene-mouawad-airport-in-lebanon",
+   "title": "Lübnan'ın ikinci uluslararası havalimanı René Mouawad (Kleyat) Kahire seferiyle ticari operasyona başladı; İstanbul hedef noktalar arasında",
+   "sum": "Kuzey Lübnan'daki havalimanı altı aylık rehabilitasyonun ardından 23 Aralık'ta ilk ticari seferini Kahire'ye yaptı; işletme dört yıllık KÖİ imtiyazıyla Sky Lounge'a verildi. Hükümet Kahire, Dubai ve İstanbul gibi noktalara uçuş hedefliyor; İstanbul'u hangi taşıyıcının uçacağı açıklanmadı.",
+   "strat": "Beyrut'taki güvenlik kaynaklı kesintiler ikinci bir kapının değerini artırıyor; Kuzey Lübnan ve Trablusşam havzası doğrudan erişilebilir hale geliyor.",
+   "tk": "Kuzey Lübnan–İstanbul pazarında Pegasus/AJet'in erken girişi riski; Beyrut kesintilerinde alternatif kapı olarak TK için yedek opsiyon.",
+   "act": "Kleyat havalimanının teknik yeterlilik, güvenlik ve talep potansiyelinin incelenmesi; AJet ile olası İstanbul/Ankara seferi için ön fizibilite çalışması yapılması.",
+   "added": "2026-12-27T09:16:26Z"
   },
   {
    "id": "2026-12-22-thy-seker-2027-deger-odakli-buyume",
