@@ -1,7 +1,23 @@
 {
- "lastRun": "2026-12-27T09:16:26Z",
- "note": "7 yeni haber eklendi · arşivde toplam 680",
+ "lastRun": "2026-12-28T04:27:28Z",
+ "note": "6 yeni haber eklendi · arşivde toplam 686",
  "items": [
+  {
+   "id": "2026-12-28-brent-911-abd-iran-dogrudan-gorusme",
+   "d": "2026-12-28",
+   "src": "HDFC Sky (Reuters/oilprice.com)",
+   "srcType": "Medya",
+   "topic": "Regülasyon & Hava Sahası",
+   "pri": "Y",
+   "impact": "±",
+   "url": "https://hdfcsky.com/news/brent-crude-oil-price-today-december-28-2026-brent-crude-rises-0-3percent-to-91-1-as-middle-east-supply-risks-persist-despite-us-iran-diplomatic-push",
+   "title": "Brent bayram tatili sonrası ilk işlem gününde %0,3 artışla 91,1 dolar; ABD'nin İran'a doğrudan görüşme teklif ettiği bildirildi",
+   "sum": "Brent vadeli 28 Aralık sabahı %0,3 yükselerek varil başına 91,1 dolara, WTI 81,2 dolara çıktı; fiyatlar, ABD'nin Tahran'la doğrudan görüşme istediğine dair haberlerle önce gerilemişti. Kıdemli bir İranlı yetkili Reuters'a, ABD Başkan Yardımcısı Vance'in bu ay doğrudan görüşme önerdiğini ve Tahran'ın henüz yanıt vermediğini söyledi; İran, koşulları karşılanmadan Hürmüz kısıtlamalarını kaldırmayacağını belirtiyor. Hafta sonu Umman açıklarında tankerlere yeni saldırılar yaşandı; 2027 için küresel arz fazlası beklentisi fiyatları sınırlıyor.",
+   "strat": "Diplomasi kanalının açılması Hürmüz ve Körfez hava sahası riskinde ilk kez somut bir gevşeme senaryosu yaratıyor; ancak saldırılar sürdükçe yakıt fiyatı 90 dolar bandında kalıyor.",
+   "tk": "Yakıt maliyeti 2027 bütçesi ve hedge oranları açısından kritik; olası bir ABD–İran uzlaşması İran, Irak ve Körfez hatlarının (IKA, BGW, RUH, DMM) normalleşmesini hızlandırabilir, ama aynı zamanda Körfez hub'larının (DXB, DOH) aktarma rekabetini de güçlendirir.",
+   "act": "2027 ilk çeyrek yakıt varsayımlarının 85–95 dolar bandında senaryolanması; ABD–İran görüşme sürecine bağlı olarak İran ve Körfez hatları için hızlı yeniden açılış planının hazır tutulması.",
+   "added": "2026-12-28T04:27:28Z"
+  },
   {
    "id": "2026-12-27-suudi-askilari-lh-af-delta-ba",
    "d": "2026-12-27",
@@ -33,6 +49,38 @@
    "tk": "İstanbul–Beyrut ve aktarmalı Avrupa/Kuzey Amerika–Beyrut akışlarında düzensizlik; yeniden koruma ve konaklama maliyeti riski. Kleyat (René Mouawad) havalimanı alternatif kapı olarak gündeme gelebilir.",
    "act": "Beyrut seferleri için kısa süreli iptal/rötar senaryolarına ilişkin operasyon ve yolcu yeniden koruma prosedürlerinin güncellenmesi; yılbaşı dönemi BEY rezervasyonlarında esnek değişiklik politikasının değerlendirilmesi.",
    "added": "2026-12-27T09:16:26Z"
+  },
+  {
+   "id": "2026-12-27-af-klm-yakit-maliyeti-sas-sonraki",
+   "d": "2026-12-27",
+   "src": "Terminair",
+   "srcType": "Medya",
+   "topic": "Finansal Sonuçlar",
+   "pri": "O",
+   "impact": "±",
+   "url": "https://terminair.com/story/256353-air-france-klm-to-adopt-aravel-group-name",
+   "title": "Air France-KLM: 2026 ek yakıt maliyeti 1,2–2 milyar dolar, bunun %60–80'i bilet fiyatlarına yansıtıldı; gruba katılacak sıradaki havayolu SAS",
+   "sum": "Air France-KLM'in İspanya ve Portekiz genel müdürü Manuel Flahault, grubun 14 Nisan'daki hissedar oylamasıyla Aravel Group adını alacağını, Air France, KLM ve Transavia markalarının korunacağını söyledi. Yakıtın maliyetlerin %20–30'unu oluşturduğunu, 2026 ek yakıt maliyetinin 1,2–2 milyar dolar tahmin edildiğini ve bunun %60–80'inin müşterilere yansıtıldığını belirtti; gruba katılacak sıradaki havayolunun SAS olduğunu ifade etti. Grubun İspanya kapasitesi bu kış %9 arttı (ağ geneli %2–3).",
+   "strat": "Avrupa'nın büyük ağ taşıyıcıları yakıt şokunu büyük ölçüde fiyata yansıtabiliyor; AF-KLM SAS ile İskandinavya'da konsolidasyonu tamamlıyor ve güney Avrupa'da kapasite artırıyor.",
+   "tk": "İskandinavya (CPH, ARN, OSL) çıkışlı Asya/Orta Doğu akışlarında SAS'ın AF-KLM ağına (CDG/AMS) bağlanması TK'nın IST aktarma payını baskılayabilir; Avrupa rakiplerinin yüksek ücret seviyesi ise İspanya ve İskandinavya pazarlarında TK'ya fiyat alanı bırakıyor.",
+   "act": "İskandinavya ve İspanya çıkışlı uzak doğu/Afrika O&D'lerinde AF-KLM-SAS ücret seviyelerinin karşılaştırılması; yakıt maliyeti yansıtma oranının TK fiyatlamasıyla kıyaslanması.",
+   "added": "2026-12-28T04:27:28Z"
+  },
+  {
+   "id": "2026-12-27-ingiltere-gps-sahteleme-2355-olay",
+   "d": "2026-12-27",
+   "src": "The Mirror / AOL",
+   "srcType": "Medya",
+   "topic": "Regülasyon & Hava Sahası",
+   "pri": "D",
+   "impact": "-",
+   "url": "https://www.aol.co.uk/articles/thousands-british-flights-hit-gps-100115000.html",
+   "title": "İngiliz havayollarında son bir yılda 2.355 GPS sahteleme (spoofing) olayı; 1.500'ü Rusya sınırı yakınında",
+   "sum": "SkAI Data Services analizine göre BA, easyJet, Jet2, Virgin Atlantic, Wizz Air ve Ryanair UK uçuşlarında son bir yılda 2.355 GPS sahteleme olayı kaydedildi; yaklaşık 1.500'ü Doğu Avrupa'da Rusya sınırına yakın bölgelerde yaşandı. Olaylar ortalama 5 dakika, en fazla 45 dakika sürdü; bir BA uçağının konumu 500 mil sapmış, Bulgaristan üzerindeki bir Virgin Atlantic uçağı Kırım'da görünmüş. Yolcu güvenliğinin tehlikeye girmediği belirtildi.",
+   "strat": "GNSS karıştırma/sahteleme EASA'nın 2027 emniyet planında öncelikli konu; Karadeniz, Doğu Akdeniz ve Baltık hattında operasyonel yük artıyor.",
+   "tk": "TK'nın Karadeniz, Kafkasya, Doğu Avrupa ve Orta Doğu üzerinden geçen yoğun uçuşları aynı riske maruz; uçuş planlama, alternatif seyrüsefer ve ekip eğitimi maliyetleri etkilenebilir.",
+   "act": "TK uçuşlarındaki GNSS kesinti verilerinin bölge bazında derlenmesi; EASA önerileri doğrultusunda prosedür ve eğitim güncellemelerinin gözden geçirilmesi.",
+   "added": "2026-12-28T04:27:28Z"
   },
   {
    "id": "2026-12-26-qatar-virgin-avustralya-35-sefer",
@@ -97,6 +145,38 @@
    "tk": "Rusya %20 kapasite artışı, Körfez ve Afrika trafik hakları müzakereleri, Yaz 2027 slot/frekans onayları ve yabancı taşıyıcı izinleri gibi TK'nın gündemindeki dosyalarda muhatap değişiyor.",
    "act": "Yeni Genel Müdür ile erken dönemde tanışma toplantısı yapılması; bekleyen ikili anlaşma, trafik hakkı ve frekans taleplerinin öncelik listesinin SHGM'ye sunulmak üzere hazırlanması.",
    "added": "2026-12-27T09:16:26Z"
+  },
+  {
+   "id": "2026-12-26-rusya-abd-ucus-kisitlari-karsilikli-kaldirma",
+   "d": "2026-12-26",
+   "src": "Terminair",
+   "srcType": "Medya",
+   "topic": "Regülasyon & Hava Sahası",
+   "pri": "Y",
+   "impact": "-",
+   "url": "https://terminair.com/story/252601-russia-submits-us-proposal-to-lift-flight-restrictions",
+   "title": "Rusya, ABD'ye karşılıklı uçuş kısıtlamalarının kaldırılması için öneri sundu: doğrudan seferlerin dönüşü gündemde",
+   "sum": "Rusya Dışişleri Bakan Yardımcısı Ryabkov, ABD'ye iki ülke arasındaki 'hava ablukasının' karşılıklı olarak kaldırılması için bir algoritma önerisi sunulduğunu ve doğrudan uçuşların dönüşünün 'ciddi bir adım' olacağını söyledi. Moskova bu konuyu Şubat 2025'ten beri Washington'la gündeme getiriyor. Rusya ayrıca jet yakıtı ihracat yasağını Mart 2027'ye kadar uzattı.",
+   "strat": "ABD–Rusya doğrudan uçuşları ve hava sahası açılımı gerçekleşirse, 2022'den beri üçüncü ülke hub'ları üzerinden akan Rusya–Kuzey Amerika trafiği doğrudan seferlere kayabilir.",
+   "tk": "Moskova/St. Petersburg–New York/Miami/Los Angeles O&D'lerinde IST aktarması TK'nın önemli gelir kalemlerinden biri; Aeroflot'un ABD'ye dönmesi bu akışı daraltır. Rus hava sahasının ABD taşıyıcılarına açılması Asya–ABD rotalarında da rekabeti değiştirebilir.",
+   "act": "Rusya–ABD O&D'lerinin TK gelir ve aktarma yolcu payının ölçülmesi; doğrudan uçuşların dönüşü senaryosunda etkilenecek IST bağlantı bankalarının ve frekansların önceden analiz edilmesi.",
+   "added": "2026-12-28T04:27:28Z"
+  },
+  {
+   "id": "2026-12-26-riyad-fuze-enkazi-iki-olu",
+   "d": "2026-12-26",
+   "src": "Al Jazeera",
+   "srcType": "Medya",
+   "topic": "Regülasyon & Hava Sahası",
+   "pri": "O",
+   "impact": "-",
+   "url": "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies",
+   "title": "Riyad'da önlenen Husi füzesinin enkazı iki kişiyi öldürdü, 24 kişiyi yaraladı; ekimden bu yana başkentte ilk can kaybı",
+   "sum": "Suudi yetkililere göre Husilere atfedilen ve önlenen bir füzenin enkazı 26 Aralık'ta Riyad'da iki kadını öldürdü, 24 kişiyi yaraladı; bu, ekimden bu yana Riyad'da bu tür saldırılardan bildirilen ilk ölümler. Yemen'de çatışmaların yeniden şiddetlendiği, BM'ye göre yaklaşık 440 bin kişinin yerinden edildiği belirtildi.",
+   "strat": "Riyad'a yönelik saldırıların can kaybına yol açması, Avrupa ve Asya taşıyıcılarının Suudi askılarını 2027 ilk çeyreğinin ötesine uzatma ihtimalini artırıyor; EASA Suudi uyarısı 31 Ocak 2027'ye kadar geçerli.",
+   "tk": "TK'nın Riyad ve Dammam operasyonları ile Avrupa–Suudi aktarma akışları için risk; rakiplerin çekilmesi IST'ye talep kazandırsa da operasyonel güvenlik eşiği belirleyici olacak.",
+   "act": "Riyad operasyonları için risk değerlendirmesinin güncellenmesi; olası kısa süreli askı senaryosunda yolcu yeniden yönlendirme planının (CDE, MED, JED) hazır tutulması.",
+   "added": "2026-12-28T04:27:28Z"
   },
   {
    "id": "2026-12-25-thy-maldivler-haftada-7-agustos27",
@@ -225,6 +305,22 @@
    "tk": "İstanbul–Bangkok/Phuket hatlarında Star ortağı Thai ile codeshare ve ortak ticari çalışmalar için yeni muhatap.",
    "act": "Yeni CEO göreve başladıktan sonra Thai ile codeshare kapsamının (Bangkok ötesi iç hat ve bölgesel noktalar) genişletilmesine ilişkin görüşme planlanması.",
    "added": "2026-12-27T09:16:26Z"
+  },
+  {
+   "id": "2026-12-25-ajet-ankara-orta-asya-2q27-azaltma",
+   "d": "2026-12-25",
+   "src": "AeroRoutes",
+   "srcType": "Medya",
+   "topic": "Utilizasyon & Kapasite",
+   "pri": "O",
+   "impact": "±",
+   "url": "https://www.aeroroutes.com/eng/261225-vf2q27as2",
+   "title": "AJet, Nisan–Mayıs 2027'de Ankara çıkışlı Orta Asya ve Orta Doğu seferlerini azaltıyor: Almatı ve Astana haftada 5'ten 2'ye",
+   "sum": "AJet, 29 Mart–26 Mayıs 2027 arasında Ankara–Almatı seferlerini haftada 5'ten 2'ye, 29 Mart–31 Mayıs arasında Ankara–Astana'yı 5'ten 2'ye, Ankara–Amman'ı 3'ten 2'ye ve Ankara–Bişkek'i 4'ten 3'e indiriyor. AJet ayrıca 5 ve 7 Ocak 2027'de Sabiha Gökçen–Almatı ve Sabiha Gökçen–Astana hatlarını haftada 2'şer seferle açıyor.",
+   "strat": "AJet Orta Asya kapasitesini Ankara'dan İstanbul Sabiha Gökçen'e kaydırıyor; Ankara noktadan noktaya talebi bahar döneminde zayıf görülüyor.",
+   "tk": "Grup içinde Kazakistan ve Kırgızistan pazarlarında Ankara bağlantısı zayıflarken IST–ALA/NQZ/FRU hatlarında TK'ya ek yük ve fiyat fırsatı doğabilir; Amman'da Ankara kapasitesinin düşmesi IST üzerinden talebi artırabilir.",
+   "act": "Nisan–Mayıs 2027 için Ankara çıkışlı Almatı, Astana, Bişkek ve Amman yolcularının IST üzerinden TK bağlantılarına yönlendirilmesi; AJet ile grup içi kapasite koordinasyonunun gözden geçirilmesi.",
+   "added": "2026-12-28T04:27:28Z"
   },
   {
    "id": "2026-12-24-hurmuz-gecis-yuzde-80-brent-92",
