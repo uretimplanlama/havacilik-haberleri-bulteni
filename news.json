@@ -1,7 +1,39 @@
 {
- "lastRun": "2026-12-30T12:15:05Z",
- "note": "8 yeni haber eklendi · arşivde toplam 711",
+ "lastRun": "2026-12-31T04:24:42Z",
+ "note": "5 yeni haber eklendi · arşivde toplam 716",
  "items": [
+  {
+   "id": "2026-12-31-faa-kuba-kisiti-guneydogu-daraltma",
+   "d": "2026-12-31",
+   "src": "Airport Gündem",
+   "srcType": "Medya",
+   "topic": "Regülasyon & Hava Sahası",
+   "pri": "D",
+   "impact": "±",
+   "url": "https://www.airportgundem.com/faa-kuba-ucus-kisitlamalarini-guneydoguya-daraltti/",
+   "title": "FAA Küba kısıtlamasını gevşetti: yasak Havana FIR'ının tamamından Santiago de Cuba–Guantánamo çevresine daraltıldı",
+   "sum": "FAA, 29 Aralık'ta Küba uçuş kısıtlamasını tüm Havana uçuş bilgi bölgesinden yalnızca Santiago de Cuba ve Guantánamo çevresindeki alana daralttı. Buna rağmen American ve Delta Küba seferlerini yıl sonuna kadar iptal etti ve 2 Ocak 2027'de dönüş bekliyor; Southwest de 1 Ocak'a kadar seferleri durdurdu.",
+   "strat": "ABD saldırıları sonrası Karayip hava sahasındaki daralma kısmen giderildi; ancak EASA'nın 4 Ocak'a kadar geçerli Havana FIR uyarısı ve taşıyıcıların temkinli tutumu belirsizliğin sürdüğünü gösteriyor.",
+   "tk": "TK'nın Latin Amerika ve Karayip seferlerinde (Havana FIR geçişleri ve Küba bağlantıları dahil) rota/yakıt planlamasında rahatlama ihtimali; Avrupa taşıyıcılarının Küba seferlerine dönüş hızı rekabet dengesini belirleyecek.",
+   "act": "EASA CZIB'in 4 Ocak sonrası durumunun ve FAA kısıt alanının takip edilmesi; Havana FIR üzerinden geçen uçuşlarda alternatif rota ve ek yakıt gereksiniminin yeniden gözden geçirilmesi.",
+   "added": "2026-12-31T04:24:42Z"
+  },
+  {
+   "id": "2026-12-31-bae-havalimanlari-yilbasi-961-kalkis",
+   "d": "2026-12-31",
+   "src": "Emirates 24|7",
+   "srcType": "Medya",
+   "topic": "Utilizasyon & Kapasite",
+   "pri": "D",
+   "impact": "-",
+   "url": "https://www.emirates247.com/uae/uae-airports-on-new-years-eve-2026-961-scheduled-departures-with-a-flight-every-90-seconds/9402",
+   "title": "BAE havalimanlarında yılbaşı gecesi 961 tarifeli kalkış: Dubai DXB 534 kalkışla payın %55,6'sını alıyor",
+   "sum": "FlightsFrom tarife verisine göre BAE'deki beş havalimanından 31 Aralık'ta 961 kalkış planlandı (saatte ortalama ~40). Dubai International 534 kalkışla toplamın %55,6'sını, Abu Dabi Zayed %27,2'sini, Şarja %16,2'sini oluşturuyor.",
+   "strat": "Bölgesel çatışmaya rağmen Körfez hub'larının yoğun sezonda yüksek operasyon hacmine döndüğü görülüyor; Emirates, Etihad ve flydubai'nin aktarma kapasitesi pazara geri geliyor.",
+   "tk": "Avrupa–Asya, Avrupa–Hint Altkıtası ve Afrika aktarma akışlarında İstanbul'un savaş döneminde kazandığı payın Dubai ve Abu Dabi tarafından geri alınma riski.",
+   "act": "Kış zirvesinde Körfez hub'larının kapasite toparlanmasının O&D bazında (özellikle Hindistan, Güneydoğu Asya ve Doğu Afrika) izlenmesi; İstanbul aktarmalı fiyat ve bağlantı sürelerinin rakip hub'larla karşılaştırılması.",
+   "added": "2026-12-31T04:24:42Z"
+  },
   {
    "id": "2026-12-30-thy-egyptair-hurgada-seyh-codeshare",
    "d": "2026-12-30",
@@ -65,6 +97,38 @@
    "tk": "Önceki günlerdeki 90–94 dolar bandına göre yakıt maliyetinde rahatlama; ek yakıt ücreti ve 2027 hedge zamanlaması açısından fırsat penceresi.",
    "act": "Brent'in 86 dolar seviyesinin 2027 ilk çeyrek hedge alımları için değerlendirilmesi; bütçe yakıt varsayımlarının 86–95 dolar aralığında senaryolandırılması.",
    "added": "2026-12-30T12:15:05Z"
+  },
+  {
+   "id": "2026-12-30-thy-a350-1000-25-a350f-10-kesin",
+   "d": "2026-12-30",
+   "src": "Bloomberg HT (KAP)",
+   "srcType": "Medya",
+   "topic": "Sipariş & Teslimat",
+   "pri": "Y",
+   "impact": "+",
+   "url": "https://www.bloomberght.com/thy-den-airbus-siparislerinde-degisiklik-3799285",
+   "title": "THY Airbus siparişini revize etti: 25 A350-900 A350-1000'e dönüşüyor, 10 A350F kesin siparişe geçiyor",
+   "sum": "THY, KAP'a yaptığı açıklamada 25 adet A350-900 siparişini A350-1000'e çevirdiğini duyurdu. Ayrıca 5 A350F satın alma hakkı ile A350F'ye dönüştürülen 5 A350-900 hakkı kesin siparişe bağlandı; böylece toplam 10 A350F kesinleşti. Yönetim kurulu kararı 17 Aralık 2026'da alınmış, açıklama süreçteki belirsizlik nedeniyle ertelenmişti.",
+   "strat": "Geniş gövde siparişinde daha büyük gövdeye (A350-1000) kayış, yüksek talepli uzun menzil hatlarda koltuk başı maliyeti düşürme ve slot kısıtlı havalimanlarında kapasite artırma hedefini gösteriyor; 10 A350F ile kargo filosunun yeni nesil çekirdeği netleşiyor.",
+   "tk": "777-300ER halefi olarak A350-1000; New York JFK, Londra, Uzak Doğu (Tokyo, Seul, Şanghay) ve olası Avustralya doğrudan seferleri gibi yoğun uzun menzil hatlarda kapasite artışı; Turkish Cargo'nun 777F/A330F ağında A350F ile verimlilik kazanımı.",
+   "act": "A350-1000 için hat bazında koltuk/kabin konfigürasyonu ve devreye alma takviminin ağ planı ile eşleştirilmesi; 777-300ER çıkış planının teslimat takvimine göre güncellenmesi; A350F'nin hangi kargo pazarlarında 777F yerine konumlandırılacağının analiz edilmesi.",
+   "added": "2026-12-31T04:24:42Z"
+  },
+  {
+   "id": "2026-12-30-icelandair-4-ek-a321xlr-17",
+   "d": "2026-12-30",
+   "src": "Aviation24.be",
+   "srcType": "Medya",
+   "topic": "Sipariş & Teslimat",
+   "pri": "D",
+   "impact": "±",
+   "url": "https://www.aviation24.be/airlines/icelandair/icelandair-orders-four-additional-airbus-a321xlr-aircraft/",
+   "title": "Icelandair dört ek A321XLR siparişiyle kesin XLR siparişini 17'ye çıkardı; ilk teslimat 2029'da",
+   "sum": "Icelandair, 2023 anlaşmasındaki satın alma haklarından dördünü kullanarak kesin A321XLR siparişini 17'ye yükseltti; ek uçaklar 2031–2032'de teslim edilecek. Şirket ilk A321XLR'ını 2029'da bekliyor ve uçağın menzilinin ABD'nin batısı ile Orta Doğu'da yeni pazarlar açacağını belirtiyor.",
+   "strat": "XLR teslim slotlarının 2029 sonrasına kayması, dar gövde uzun menzil uçak arzının on yılın sonuna kadar kısıtlı kalacağını gösteriyor.",
+   "tk": "Airbus A321neo/XLR teslim slotlarında rekabet ve uzun bekleme süreleri TK/AJet'in dar gövde büyüme takvimini etkiliyor; Icelandair'in Orta Doğu ilgisi uzun vadede Kuzey Atlantik–Orta Doğu akışlarında küçük ölçekli rekabet unsuru.",
+   "act": "Airbus dar gövde teslim slotlarının 2029–2032 dönemindeki doluluğunun ve TK'nın opsiyon/hak kullanım zamanlamasının gözden geçirilmesi.",
+   "added": "2026-12-31T04:24:42Z"
   },
   {
    "id": "2026-12-29-brent-911-iran-gorusme-reddi-hurmuz",
@@ -241,6 +305,22 @@
    "tk": "Ryanair'in Türkiye'ye uçmaması nedeniyle doğrudan etki sınırlı; ancak Avrupa içi kısa mesafe fiyat seviyelerini ve İstanbul aktarmalı Avrupa besleme hatlarındaki getiriyi baskılıyor.",
    "act": "Ryanair'in 2027'de yeni üs açtığı Doğu Avrupa ve Balkan şehirlerinde THY besleme hatlarının getiri trendinin izlenmesinin sürdürülmesi.",
    "added": "2026-12-30T12:15:05Z"
+  },
+  {
+   "id": "2026-12-29-lot-ns27-ikinci-el-787-bangkok-delhi-tokyo",
+   "d": "2026-12-29",
+   "src": "AeroRoutes",
+   "srcType": "Medya",
+   "topic": "Filo & Uçak",
+   "pri": "D",
+   "impact": "-",
+   "url": "https://www.aeroroutes.com/eng/261229-lons27787",
+   "title": "LOT, Yaz 2027'de ex-THAI 787-8 ve ex-Virgin Atlantic 787-9 ile uzun menzil ağını büyütüyor: Bangkok, Delhi, Tokyo, ABD",
+   "sum": "Star Alliance ortağı LOT, Yaz 2027 tarifesinde ikinci el 787'leri devreye alıyor: 256 koltuklu 787-8 Varşova–Delhi (27 Mart'tan), Varşova–Toronto ve yaz döneminde Varşova–Bangkok'ta; 258 koltuklu 787-9 ise Chicago, Los Angeles, San Francisco ve Tokyo Narita'da (3 Haziran'dan) kullanılacak.",
+   "strat": "Yeni uçak teslimat gecikmeleri karşısında ikinci el geniş gövde edinimi, Orta Avrupa taşıyıcılarının uzun menzil büyümesinde hızlı bir araç olarak öne çıkıyor.",
+   "tk": "Polonya ve Orta-Doğu Avrupa çıkışlı Delhi, Bangkok ve Tokyo O&D'lerinde İstanbul aktarmalı TK trafiğine doğrudan sefer rekabeti; Varşova–Kuzey Amerika hatlarında da kapasite artışı.",
+   "act": "Varşova, Krakov, Budapeşte ve Prag çıkışlı Delhi/Bangkok/Tokyo pazarlarında TK pay ve fiyat seviyesinin izlenmesi; ikinci el 787 piyasasındaki arz ve kira seviyelerinin TK geçici kapasite ihtiyacı açısından incelenmesi.",
+   "added": "2026-12-31T04:24:42Z"
   },
   {
    "id": "2026-12-28-brent-911-abd-iran-dogrudan-gorusme",
