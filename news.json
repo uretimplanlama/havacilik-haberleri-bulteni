@@ -1,6 +1,6 @@
 {
- "lastRun": "2027-01-01T04:18:17Z",
- "note": "8 yeni haber eklendi · arşivde toplam 727",
+ "lastRun": "2027-01-01T12:14:59Z",
+ "note": "3 yeni haber eklendi · arşivde toplam 730",
  "items": [
   {
    "id": "2027-01-01-orta-dogu-hub-durumu-riyad-askilari",
@@ -17,6 +17,38 @@
    "tk": "Avrupa–Riyad ve Asya–Riyad O&D'lerinde rakip doğrudan kapasitenin Ocak–Mart boyunca eksik kalması, İstanbul aktarmalı Riyad/Dammam akışları için fırsat; Riyad operasyonunda güvenlik riskinin sürmesi ise TK için de belirsizlik.",
    "act": "Riyad ve Dammam seferlerinde Ocak–Mart doluluk ve getiri verisinin rakip dönüş tarihlerine göre izlenmesi; AF, BA, KLM dönüş tarihlerine göre fiyat ve kapasite ayarının hazırlanması.",
    "added": "2027-01-01T04:18:17Z"
+  },
+  {
+   "id": "2027-01-01-fr24-2026-faaliyeti-biten-havayollari",
+   "d": "2027-01-01",
+   "src": "Flightradar24",
+   "srcType": "Medya",
+   "topic": "Utilizasyon & Kapasite",
+   "pri": "O",
+   "impact": "+",
+   "url": "https://www.flightradar24.com/blog/aviation-news/airlines-that-ended-operations-in-2026",
+   "title": "Flightradar24: 2026'da 30'u aşkın havayolu veya iştiraki faaliyetini durdurdu — Spirit, Norse, Plus Ultra, Lufthansa CityLine, SpiceJet ve Asiana markası listede",
+   "sum": "Flightradar24'ün 1 Ocak 2027 tarihli derlemesine göre 2026'da 31 havayolu veya iştirak uçuşlarını durdurdu. Aralarında Spirit (2 Mayıs), Norse Atlantic (27 Kasım iflas, 12 adet 787-9 kiralayıcılara döndü), Plus Ultra (23 Kasım), Lufthansa CityLine (Nisan), Aer Lingus UK (31 Mart), SpiceJet (Aralık), Flybondi (6 Ağustos), Bamboo Airways ve Korean Air'e katılan Asiana (16 Aralık son sefer) bulunuyor.",
+   "strat": "Yakıt şoku ve yüksek maliyetlerle zayıf bilançolu taşıyıcılar piyasadan çıkarken uzun menzilli geniş gövde (787-9) ve dar gövde arzı ikinci el/kiralama piyasasına dönüyor; kapasite güçlü ağ taşıyıcılarına konsolide oluyor.",
+   "tk": "Norse ve Plus Ultra'nın çıkışı transatlantik ve Güney Amerika'da (Buenos Aires, Lima) düşük maliyetli uzun menzil rekabetini azaltıyor; TK'nın 2027'de açacağı Lima hattı ve İspanya–Güney Amerika aktarma akışları için fırsat. SpiceJet'in durması Hindistan–Körfez pazarında boşluk yaratıyor. Serbest kalan 787-9'lar TK'nın geniş gövde açığı için kısa vadeli kiralama kaynağı olabilir.",
+   "act": "Norse ve Plus Ultra'dan boşalan 787-9/A330 gövdelerinin kiralama koşullarının incelenmesi; Plus Ultra'nın bıraktığı İspanya–Güney Amerika talebinin TK Lima ve Buenos Aires aktarma ürünüyle karşılanabilirliğinin değerlendirilmesi.",
+   "added": "2027-01-01T12:14:59Z"
+  },
+  {
+   "id": "2027-01-01-turkish-technic-qap-chapter-11-alacak",
+   "d": "2027-01-01",
+   "src": "AirportHaber",
+   "srcType": "Medya",
+   "topic": "Finansal Sonuçlar",
+   "pri": "D",
+   "impact": "-",
+   "url": "https://www.airporthaber2.com/havacilik-haberleri/abdli-sirket-iflas-korumasi-istedi-en-buyuk-alacakli-turkish-technic.html",
+   "title": "ABD'li parça tedarikçisi Quality Aircraft Parts Chapter 11 başvurusu yaptı: en büyük teminatsız alacaklı 7,5 milyon dolarla Turkish Technic",
+   "sum": "Florida merkezli uçak parçası bakım-onarım ve tedarik şirketi Quality Aircraft Parts, Florida Güney Bölgesi İflas Mahkemesi'nde Chapter 11 yeniden yapılanma başvurusunda bulundu. Mahkeme kayıtlarına göre en büyük teminatsız alacaklı 7,5 milyon dolarla Turkish Technic; şirketin yükümlülükleri 10–50 milyon dolar, varlıkları 1–10 milyon dolar aralığında gösteriliyor.",
+   "strat": "Yakıt ve maliyet baskısının havayolları dışında MRO/parça tedarik zincirine de yayıldığını ve küçük tedarikçilerde kredi riskinin arttığını gösteriyor.",
+   "tk": "THY grubunun MRO iştiraki Turkish Technic için 7,5 milyon dolarlık alacağın tahsili belirsizleşiyor; grup bilançosu açısından sınırlı ama tedarikçi kredi riski yönetimi açısından uyarı niteliğinde.",
+   "act": "Turkish Technic'in alacaklı komitesi sürecine katılımının ve ABD'li küçük parça tedarikçilerine yönelik açık alacak limitleri ile teminat şartlarının gözden geçirilmesi.",
+   "added": "2027-01-01T12:14:59Z"
   },
   {
    "id": "2026-12-31-faa-kuba-kisiti-guneydogu-daraltma",
@@ -161,6 +193,22 @@
    "tk": "TK'nın Tahran ve diğer İran noktaları ile İran üzerinden Körfez/Asya akışları için teknik açılış olumlu; ancak operasyon kararı güvenlik değerlendirmesine bağlı.",
    "act": "İran noktalarında yer hizmeti, kule ve terminal kapasitesinin yerinde teyit edilmesi; güvenlik ve sigorta değerlendirmesiyle birlikte kademeli frekans senaryolarının hazırlanması.",
    "added": "2027-01-01T04:18:17Z"
+  },
+  {
+   "id": "2026-12-31-ist-saw-2026-137-5-milyon-rekor",
+   "d": "2026-12-31",
+   "src": "Anadolu Ajansı",
+   "srcType": "Medya",
+   "topic": "Utilizasyon & Kapasite",
+   "pri": "Y",
+   "impact": "±",
+   "url": "https://www.aa.com.tr/tr/ekonomi/istanbuldaki-havalimanlari-2026yi-rekorlarla-bitirdi/4176598",
+   "title": "İstanbul'un iki havalimanı 2026'yı 137,5 milyon yolcuyla rekorla kapattı: İST 86 milyon (+%1,8), SAW 51,5 milyon (+%7,3)",
+   "sum": "AA'ya göre İstanbul Havalimanı 2026'da yaklaşık 86 milyon yolcu (2025: 84,5 milyon) ve 560 binin üzerinde uçuşa, Sabiha Gökçen ise 51,5 milyon yolcu (2025: 48 milyon) ve 290 binden fazla uçuşa ulaştı. İST 30 Ağustos'ta 1.787 uçuşla Avrupa'nın günlük uçuş rekorunu kırdı, 121 tarifeli havayoluna (13'ü yeni) hizmet verdi ve OAG Megahubs 2026'da dünyanın en bağlantılı havalimanı seçildi; 2027 hedefi 90 milyon yolcu, SAW Terminal 3 ise 2031'de tamamlanacak.",
+   "strat": "SAW'ın büyümesi İST'nin yaklaşık dört katı; İstanbul'daki büyümenin ağırlığı düşük maliyetli tarafa (Pegasus/AJet) kayıyor. İST'de dördüncü ana pistin devreye girmesi 2027'de slot/kapasite kısıtını gevşetirken 13 yeni yabancı havayolu rekabeti artırıyor.",
+   "tk": "TK'nın İST hub payı ve aktarma akışları için 2027'de 90 milyon hedefi ek bank/slot fırsatı sunuyor; SAW'daki %7 büyüme AJet–Pegasus rekabetini ve İstanbul O&D yolcusunun SAW'a kaymasını gösteriyor; İST'ye yeni giren 13 yabancı taşıyıcı Avrupa ve Orta Doğu point-to-point pazarlarında fiyat baskısı yaratabilir.",
+   "act": "2027 yaz tarifesinde dördüncü pistin sağladığı ek kapasiteyle İST dalga (bank) yapısının güçlendirilmesi; SAW'da AJet–Pegasus pay gelişiminin ve İST'ye yeni giren yabancı taşıyıcıların TK O&D'lerine etkisinin aylık takip edilmesi.",
+   "added": "2027-01-01T12:14:59Z"
   },
   {
    "id": "2026-12-30-thy-egyptair-hurgada-seyh-codeshare",
